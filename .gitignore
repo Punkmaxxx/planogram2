@@ -1,0 +1,34 @@
+# Virtualenv
+.venv/
+
+# Python bytecode / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local config
+.env
+
+# The database is a build artifact. data/catalogue.csv + `make seed` are truth.
+planogram.db
+planogram.db.before-*
+
+# Generated enrichment QA artifacts
+data/enrich_qa/*
+!data/enrich_qa/reviewed-*.csv
+!data/enrich_qa/report-*.txt
+
+# Deliberately NOT ignored (tracked, must stay tracked):
+#   data/catalogue.csv
+#   data/formats.csv
+#   data/recovery-pre-*.csv
+#   data/legacy/
+#   data/vendor/
+#   data/vendor_staging/

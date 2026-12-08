@@ -1,0 +1,24 @@
+action,product_code,product_upc,db_brand,db_description,legacy_code,legacy_upc,legacy_brand,legacy_description,match_key,brand_agree,fill_category,fill_format,format_in_presets,note
+FILL,KEH0191,860008806406,My Cookie Deal,CHOCOLATE CHIP,TAT010,11876403,Tate's Bake Shop,Chocolate Chip,desc35,no,Cookies,boxCookie,yes,
+FILL,KEH0194,819898010745,Back to Nature,CHOCOLATE CHUNK COOKIES,BTN031,819898010745,Back to Nature,Chocolate chunk cookies,upc,yes,Crackers,boxCookie,yes,
+FILL,KEH0197,819898010370,Back to Nature,Chocolate Creme Sandwich,BTN026,819898010370,Back to Nature,Classic creme sandwich cookies,upc,yes,Crackers,boxCookie,yes,
+FILL,KEH0370,819898010417,Back to Nature,FUDGE STRIPED COOKIES,BTN021,819898011094,Back to Nature,Fudge striped cookies,desc35,yes,Crackers,boxCookie,yes,
+FILL,KEH0395,815369012621,Cadia,Granola Honey Oat,BRM073,06040178,Bob's Red Mill,Granola Honey Oat,desc35-ambiguous,no,Baking,bagChip8,yes,resolved to one candidate
+FILL,KEH0558,072878275552,Herdez,MEDIUM SALSA,LJ21,042563100216,Late July,Medium Salsa,desc35,no,Salsa,jar24,yes,
+FILL,KEH0559,860003325902,Cat 5 Salsa,MEDIUM SALSA,LJ21,042563100216,Late July,Medium Salsa,desc35,no,Salsa,jar24,yes,
+FILL,KEH0642,815369010467,Cadia,ORGANIC CHICKEN BROTH LOW SODIUM,FD26,042563606596,Field Day,Organic Chicken Broth Low Sodium,desc35,no,Soups,cartonSoup,yes,
+FILL,KEH0664,815369010474,Cadia,ORGANIC VEGETABLE BROTH,FD28,042563606619,Field Day,Organic Vegetable Broth,desc35,no,Soups,cartonSoup,yes,
+FILL,KEH0714,071072012413,Alessi,PINE NUTS,W111,10816943,Woodstock,Pine Nuts,desc35,no,Grocery,bagPop3,yes,
+FILL,KEH0722,072368424552,DeLallo,Pizza Sauce,FD036,31363976,Field Day,Pizza Sauce,desc35,no,Pasta Sauce,bottle12,yes,
+FILL,KEH0739,049200051757,Domino,POWDERED SUGAR,FD258,042563605087,Field Day,Powdered Sugar,desc35,no,Canned Goods,bag16,yes,
+FILL,KEH0799,658249793438,Mazzone,RIGATONI BOLOGNESE,RA017,27198131,Rao's,Rigatoni Bolognese,desc35,no,Sauces,jar24,yes,
+FILL,KEH0807,850012028185,Biotic Fermented,ROOT BEER,NIX021,100130803462,Nixie,Root Beer,desc35,no,Beverages,can12std,yes,
+FILL,KEH1016,860012574414,Vandy,White Corn Tortilla Chips,MN026,544010042006,Mi Nina,White Corn Tortilla Chips,desc35,no,Salsas,bagChip5,yes,format corrected from jar13
+FILL,LIP0015,049646212927,Preserved Harvest,BLUEBERRIES,FD316,27578629,Field Day,Blueberries,desc35,no,Canned Goods,can28,yes,
+FILL,LIP0132,094776237678,Preserved Harvest,ORGANIC BEEF BROTH,FD27,042563606602,Field Day,Organic Beef Broth,desc35,no,Soups,cartonSoup,yes,
+FILL,LIP0133,094776237685,IO Brand,ORGANIC BEEF BROTH,FD27,042563606602,Field Day,Organic Beef Broth,desc35,no,Soups,cartonSoup,yes,
+FILL,LIP0134,094776237692,IO Brand,ORGANIC CHICKEN BROTH,FD25,042563606589,Field Day,Organic Chicken Broth,desc35-ambiguous,no,Soups,cartonSoup,yes,resolved to one candidate
+FILL,LIP0135,094776237708,IO Brand,ORGANIC CHICKEN BROTH,FD25,042563606589,Field Day,Organic Chicken Broth,desc35-ambiguous,no,Soups,cartonSoup,yes,resolved to one candidate
+FILL,RNF0368,892654002017,The Farm at Red Hill,MEDIUM SALSA,LJ21,042563100216,Late July,Medium Salsa,desc35,no,Salsa,jar24,yes,
+FILL,RNF0370,866878000425,Don Sebastiani & Sons,MILD SALSA,LJ22,042563100223,Late July,Mild Salsa,desc35,no,Salsa,jar24,yes,
+FILL,RNF0371,892654002000,The Farm at Red Hill,MILD SALSA,LJ22,042563100223,Late July,Mild Salsa,desc35,no,Salsa,jar24,yes,

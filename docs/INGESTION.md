@@ -84,3 +84,17 @@ Errors go to the queue file and never reach the DB. Warnings still import.
 only after `tools/check_upcs.py --csv` passes it. Rows with blank or
 invalid barcodes are not eligible to donate data. Anything copied from the
 legacy file remains `verified = 0`.
+
+## Enrichment rules (pass 1, legacy)
+
+11. Enrichment writes ONLY blank `category`, `format`, `brand`. It never
+    writes `verified`, `measured_at`, dimensions, weight, velocity or margin.
+12. Legacy brand is advisory, not authoritative: it agreed on 3 of 22
+    candidates. Never overwrite a populated brand from legacy.
+13. `format` is confirmed by a human during review. A wrong format is worse
+    than a blank one because formats resolve to dimension presets.
+14. Matching is GTIN first, then a unique 35-character description prefix.
+    Multiple prefix hits emit REVIEW rows that must be resolved by hand.
+15. `source_url` is not available from the legacy CSV and stays blank.
+16. Every commit backs up the DB to `planogram.db.before-enrich-<ts>` and
+    writes `data/recovery-pre-enrich-<ts>.csv` before writing.
