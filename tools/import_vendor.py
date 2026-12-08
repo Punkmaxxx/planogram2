@@ -1,10 +1,11 @@
 """Import a vendor list into the Planogram 2.0 catalogue.
 
 Dry run (default):
-    python tools/import_vendor.py data/vendor/kehe.csv --vendor KEHE
+    python tools/import_vendor.py data/vendor/kehe.xlsx --vendor KEHE
 
-Commit (takes a backup first, assigns stable codes, inserts clean rows):
-    python tools/import_vendor.py data/vendor/kehe.csv --vendor KEHE --commit
+Commit (takes a backup first, then: new products get codes and rows;
+overlapping products get a vendor listing, never a second row):
+    python tools/import_vendor.py data/vendor/kehe.xlsx --vendor KEHE --commit
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ from pathlib import Path
 from sqlalchemy.exc import IntegrityError
 from sqlmodel import Session, create_engine, select
 
-from planogram.models import Product
+from planogram.models import Product, VendorListing
 from planogram.vendor_ingest import (
     IngestError,
     IngestReport,
@@ -83,17 +84,42 @@ def load_existing_upcs(db_path: Path) -> set[str]:
         return {upc for upc in products if upc}
 
 
-def commit_rows(report: IngestReport, db_path: Path, data_dir: Path) -> int:
+def _upsert_listing(session: Session, product: Product, row: VendorRow) -> None:
+    listing = session.exec(
+        select(VendorListing).where(
+            VendorListing.product_id == product.id,
+            VendorListing.vendor == row.vendor,
+        )
+    ).first()
+    if listing is None:
+        listing = VendorListing(product_id=product.id or 0, vendor=row.vendor)
+    listing.vendor_code = row.vendor_code or listing.vendor_code
+    listing.location = row.location or listing.location
+    listing.vendor_description = row.description
+    listing.vendor_brand = row.brand_hint or None
+    session.add(listing)
+
+
+def commit_rows(
+    report: IngestReport, db_path: Path, data_dir: Path
+) -> tuple[int, int]:
     take_backup(db_path, data_dir)
     prefix = VENDOR_PREFIXES[report.vendor]
     engine = create_engine(f"sqlite:///{db_path}")
 
+    inserted = merged = 0
     with Session(engine) as session:
-        taken = set(session.exec(select(Product.code)).all())
-        codes = assign_codes(report.stageable, prefix, taken)
+        all_products = session.exec(select(Product)).all()
+        existing = {product.upc: product for product in all_products if product.upc}
+        taken = {product.code for product in all_products}
+
+        new_rows = [row for row in report.stageable if row.upc not in existing]
+        codes = assign_codes(new_rows, prefix, taken)
+
         for row in report.stageable:
-            session.add(
-                Product(
+            current = existing.get(row.upc) if row.upc else None
+            if current is None:
+                product = Product(
                     code=codes[row.source_row],
                     upc=row.upc,
                     brand=row.brand_hint,
@@ -108,15 +134,24 @@ def commit_rows(report: IngestReport, db_path: Path, data_dir: Path) -> int:
                     vendor_code=row.vendor_code or None,
                     needs_barcode=row.needs_barcode,
                 )
-            )
+                session.add(product)
+                session.flush()  # assigns product.id for the listing
+                _upsert_listing(session, product, row)
+                inserted += 1
+            else:
+                if not current.brand and row.brand_hint:
+                    current.brand = row.brand_hint  # fill blanks only
+                    session.add(current)
+                _upsert_listing(session, current, row)
+                merged += 1
         try:
             session.commit()
         except IntegrityError as exc:  # partial unique index backstop
             session.rollback()
             raise IngestError(
-                "duplicate barcode reached the DB; resolve the queue"
+                "constraint violation reached the DB; resolve the queue"
             ) from exc
-    return len(report.stageable)
+    return inserted, merged
 
 
 def write_stage_csv(rows: list[VendorRow], path: Path) -> None:
@@ -172,8 +207,11 @@ def main(argv: list[str] | None = None) -> int:
     if not report.stageable:
         print("nothing stageable; refusing to commit", file=sys.stderr)
         return 1
-    inserted = commit_rows(report, args.db, args.data_dir)
-    print(f"committed {inserted} rows with codes {VENDOR_PREFIXES[args.vendor]}0001+")
+    inserted, merged = commit_rows(report, args.db, args.data_dir)
+    print(
+        f"committed {inserted} new rows (codes {VENDOR_PREFIXES[args.vendor]}0001+) "
+        f"and {merged} vendor listings"
+    )
     return 0
 
 

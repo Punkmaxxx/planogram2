@@ -70,7 +70,7 @@ never a seed: no tool reads it unless it is a documented reference lookup.
 | `ZERO_RESTORED` | warn | leading zero restored, checksum-confirmed |
 | `NON_DIGIT_CHARS` | warn | stray characters stripped |
 | `DUPLICATE_IN_FILE` | error | same UPC twice in one file |
-| `DUPLICATE_IN_CATALOGUE` | error | UPC already in the DB |
+| `VENDOR_OVERLAP` | warn | UPC already in the DB; merges as a vendor listing |
 | `MISSING_DESCRIPTION` | error | cannot import a row with no description |
 | `BLANK_BRAND` | warn | brand needs a lookup |
 | `CASE_PACK` | warn | reads as a wholesale case; review before shelving |
