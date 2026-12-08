@@ -1,0 +1,1953 @@
+code,upc,brand,description,category,format,velocity,margin
+AHM001,28509981,Arrowhead Mills,Pancake & Waffle Mix Organic Oat Flour,Baking,bag16,3.6,0.334
+AHM002,12587896,Arrowhead Mills,Yellow Popcorn Organic Gluten Free,Baking,bag32,6.0,0.271
+AHM003,02664033,Arrowhead Mills,Puffed Rice Cereal Organic,Baking,bagChip8,4.8,0.33
+AHM004,28678441,Arrowhead Mills,Pancake & Waffle Mix Organic Buttermilk,Baking,box20,5.3,0.299
+AHM005,02247663,Arrowhead Mills,Cereal Organic Puffed Kamut,Cereal,box16,5.9,0.284
+AHM007,,Arrowhead Mills,Organic rye flour,Baking,bag32,5.9,0.272
+AHM008,,Arrowhead Mills,Organic yellow popcorn,Baking,bag32,2.9,0.304
+AHM009,,Arrowhead Mills,Flour organic bulgur wheat,Baking,bag32,7.4,0.284
+AHM010,,Arrowhead Mills,Organic gluten free tapioca flour,Baking,bag32,7.2,0.297
+AHM011,,Arrowhead Mills,Multigrain pancake waffle mix,Baking,box14,2.9,0.309
+AHM012,,Arrowhead Mills,Organic gluten free pancake and waffle mix,Baking,box14,7.0,0.267
+AHM013,,Arrowhead Mills,Buckwheat pancake and waffle mix,Baking,box14,5.8,0.311
+AHM014,,Arrowhead Mills,Organic gluten free oat pancake and waffle mix,Baking,box14,6.5,0.292
+AHM015,,Arrowhead Mills,Flour organic pearled barley,Baking,bagChip8,5.9,0.319
+AHM016,,Arrowhead Mills,Flour organic red lentils,Baking,bag32,5.5,0.285
+AHM017,,Arrowhead Mills,Flour organic green lentils,Baking,bag32,5.1,0.321
+AHM018,,Arrowhead Mills,Organic spelt flour,Baking,bag32,5.3,0.278
+AHM019,,Arrowhead Mills,Organic gluten free millet flour,Baking,bag32,6.8,0.296
+AHM020,,Arrowhead Mills,Arrowhead mills organic bread flour,Baking,bag32,4.7,0.308
+AHM021,,Arrowhead Mills,Flour organic flax seed,Baking,bag32,4.4,0.33
+AHM022,,Arrowhead Mills,Organic unbleached purpose flour,Baking,bag32,2.7,0.312
+AHM023,,Arrowhead Mills,Organic gluten free brown rice flour,Baking,bag32,4.6,0.277
+AHM024,,Arrowhead Mills,Organic gluten free purpose flour,Baking,bag32,2.7,0.28
+AHM025,,Arrowhead Mills,Organic whole wheat flour stone ground,Baking,bag32,2.6,0.318
+AHM026,,Arrowhead Mills,Organic gluten free buckwheat flour,Baking,bag32,6.2,0.317
+AHM027,,Arrowhead Mills,Puffed corn cereal,Baking,bag32,2.5,0.271
+AHM028,,Arrowhead Mills,Puffed millet cereal,Baking,bag32,2.5,0.303
+AHM029,,Arrowhead Mills,Puffed rice cereal,Baking,bag32,3.6,0.285
+AHM030,,Arrowhead Mills,Puffed wheat cereal,Baking,bag32,5.8,0.305
+AHM031,,Arrowhead Mills,Buttermilk pancake waffle mix,Baking,box14,6.9,0.327
+AHM032,,Arrowhead Mills,Organic oat flour,Baking,bag32,5.5,0.326
+AHM038,743334762458,Arrowhead Mills,Organic green lentils,Rice & Grains,bag16,24.2,0.334
+AHM039,743336842684,Arrowhead Mills,Organic Coconut Flour,Baking,bag16,18.2,0.32
+AHM040,743333743052,Arrowhead Mills,Quinoa Rice & Shine Hot Cereal Gluten Free,Cereal,cereal14,31.7,0.284
+AHM041,743333755314,Arrowhead Mills,Organic sprouted corn flakes,Beverages,bottle32,29.1,0.303
+AM001,03137758,Amy's,Nacho Cheese & Bean,Frozen Meals,fbox8,10.1,0.252
+AM002,31331708,Amy's,Mac Cheese Snack,Frozen Meals,fbox8,9.4,0.305
+AM003,30780118,Amy's,Vegetable Jambalaya Red Beans,Frozen Meals,fbox16,17.3,0.282
+AM004,30466791,Amy's,Mushroom Spinach Penne Bowl,Frozen Meals,fbox10,8.1,0.274
+AM005,30780453,Amy's,Dal Makhani Creamy Lentil Bean,Frozen Meals,fbox16,11.4,0.257
+AM006,30780293,Amy's,Gumbo Blackeyedpeas Kale Rice,Frozen Meals,fbox16,13.4,0.262
+AM007,30780033,Amy's,Pasta Fagioli Classic Italian,Frozen Meals,fbox12,11.2,0.253
+AM008,29845323,Amy's,Burrito Bean Rice & Cheese 4 Pack,Frozen Meals,fbox16,17.4,0.292
+AM009,03539873,Amy's,Tamale Verde Black Bean,Frozen Meals,fbox10,11.7,0.295
+AM01,042563700010,Amy's,Organic Bean & Cheese Burrito,Frozen Entrees,fbox10,13.0,0.293
+AM010,15786401,Amy's,Thai Green Curry,Frozen Meals,fbox10,16.3,0.309
+AM011,25214901,Amy's,Broccoli & Cheeze Bake Vegan,Frozen Meals,fbox10,17.2,0.259
+AM013,26917986,Amy's,Soups Sweet Potato Lentil Thai Curry,Frozen Meals,fbox12,8.1,0.302
+AM014,09712348,Amy's,Chili Organic Medium,Canned Goods,can15,13.1,0.306
+AM015,02135953,Amy's,Baked Beans Traditional Organic Vegetarian,Frozen Meals,can15,10.8,0.256
+AM016,10735688,Amy's,Breakfast Wrap Gluten Free Tofu Scramble,Frozen Meals,fbox8,9.2,0.254
+AM017,24897976,Amy's,Veggie Burger Organic California,Frozen Meals,fbox10,17.1,0.309
+AM018,09737358,Amy's,Soup Organic Black Bean Vegetable,Frozen Meals,fbox12,10.2,0.257
+AM019,22835475,Amy's,Spinach & Cheeze Ravioli Vegan,Frozen Meals,fbox8,10.8,0.296
+AM02,042563700027,Amy's,Organic Bean & Rice Burrito,Frozen Entrees,fbox10,16.9,0.283
+AM020,05545018,Amy's,Samosa Wrap Indian,Frozen Meals,fbox8,9.3,0.283
+AM021,28672326,Amy's,Rice Mac & Cheeze Vegan,Frozen Meals,fbox8,8.8,0.298
+AM022,03196731,Amy's,Refried Beans Organic Mild,Frozen Meals,can15,16.8,0.255
+AM023,04494058,Amy's,Pot Pie Broccoli,Frozen Meals,fbox8,16.3,0.278
+AM024,17371131,Amy's,Bowls Chili Mac,Frozen Meals,fbox10,9.0,0.279
+AM025,05699964,Amy's,Soups Organic Low Fat Chunky Vegetable,Frozen Meals,fbox12,11.3,0.305
+AM026,05748631,Amy's,Soup Organic Hearty Rustic Italian Vegetable,Frozen Meals,fbox12,17.8,0.248
+AM027,02459691,Amy's,Mattar Paneer Indian,Frozen Meals,fbox10,12.3,0.293
+AM028,07289729,Amy's,Soups Organic Chunky Tomato Bisque,Frozen Meals,fbox12,14.0,0.298
+AM029,02462981,Amy's,Soup Organic Chunky Tomato Bisque,Frozen Meals,fbox12,10.4,0.265
+AM03,042563700034,Amy's,Organic Cheese Enchilada,Frozen Entrees,fbox10,11.3,0.275
+AM030,07934551,Amy's,Refried Beans Organic Traditional,Frozen Meals,can15,17.1,0.294
+AM031,01583526,Amy's,Black Bean Organic Chili Medium,Frozen Meals,can15,7.9,0.263
+AM032,07289644,Amy's,Soups Organic Minestrone,Frozen Meals,fbox12,11.2,0.313
+AM033,09712423,Amy's,Chili Organic Spicy,Frozen Meals,can15,13.8,0.255
+AM034,09339521,Amy's,No Chicken Noodle Soup Organic,Frozen Meals,fbox12,15.0,0.282
+AM035,03788691,Amy's,Enchilada,Frozen Meals,fbox10,16.8,0.294
+AM036,07185366,Amy's,Burrito Jack Cheese Southwestern,Frozen Meals,fbox8,14.4,0.272
+AM037,11366133,Amy's,Mushroom Risotto,Frozen Meals,fbox10,9.8,0.255
+AM038,05748891,Amy's,Soups Organic French Country Vegetable Hearty,Frozen Meals,fbox12,17.6,0.281
+AM039,09887589,Amy's,Soups Organic Low Fat Vegetable Barley,Frozen Meals,fbox12,8.5,0.268
+AM04,042563700041,Amy's,Organic Vegetable Lasagna,Frozen Entrees,fbox12,14.3,0.266
+AM040,05972944,Amy's,Ravioli,Frozen Meals,fbox10,12.0,0.299
+AM041,02491448,Amy's,Enchilada Black Bean/Vegetable,Frozen Meals,fbox10,15.1,0.248
+AM042,02462721,Amy's,Soups Organic Lentil Vegetable,Frozen Meals,fbox12,13.6,0.282
+AM043,05114108,Amy's,Tofu Scramble,Frozen Meals,fbox10,10.7,0.296
+AM044,21814105,Amy's,Lasagna Vegan Gf Vegetable,Frozen Meals,fbox10,14.5,0.278
+AM045,05776689,Amy's,Enchilada Dinner Cheese Gluten Free,Frozen Meals,fbox10,8.7,0.302
+AM046,05700363,Amy's,Soups Organic Southwestern Vegetable Fire Roasted,Frozen Meals,fbox12,9.3,0.247
+AM047,09737273,Amy's,Soups Low Fat Organic Split Pea,Frozen Meals,fbox12,17.3,0.249
+AM048,11998433,Amy's,Soup Mushroom Bisque With Porcini,Frozen Meals,fbox12,15.8,0.263
+AM049,08954176,Amy's,Cheese Pizza,Frozen Meals,fbox8,12.7,0.278
+AM05,042563700058,Amy's,Organic Cheese Lasagna,Frozen Entrees,fbox12,8.2,0.312
+AM050,03983881,Amy's,Burrito Black Bean,Frozen Meals,fbox8,10.2,0.281
+AM051,17220576,Amy's,Soup Organic Quinoa Kale & Red Lentil,Frozen Meals,fbox12,17.1,0.247
+AM052,05751594,Amy's,Soup Indian Dal Golden Lentil,Frozen Meals,fbox12,16.7,0.311
+AM053,03196991,Amy's,Black Beans Organic Refried,Frozen Meals,can15,10.9,0.282
+AM054,08080974,Amy's,Soups Thai Coconut,Frozen Meals,fbox12,12.0,0.272
+AM055,19891361,Amy's,Enchilada Roasted Poblano,Frozen Meals,fbox10,14.2,0.294
+AM056,21782183,Amy's,Pizza Vegan Margherita,Frozen Meals,fbox12,13.3,0.312
+AM057,07289569,Amy's,Soups Low Fat Organic Split Pea Can,Frozen Meals,fbox12,12.4,0.289
+AM058,01649703,Amy's,Rice Mac & Cheese Gluten Free Cheddar Cheese,Frozen Meals,fbox10,15.1,0.288
+AM059,07289491,Amy's,Soups Organic Lentil,Frozen Meals,fbox12,9.0,0.27
+AM06,042563700065,Amy's,Organic Macaroni & Cheese Bowl,Frozen Entrees,fbox10,14.8,0.294
+AM060,03818558,Amy's,Mexican Casserole,Frozen Meals,fbox10,9.4,0.298
+AM061,05229611,Amy's,Pizza Roasted Vegetable No Cheese Hand-Stretched Crust,Frozen Meals,fbox12,10.4,0.281
+AM062,01888881,Amy's,Burrito Non-Dairy,Frozen Meals,fbox8,13.7,0.271
+AM063,05229208,Amy's,Pizza Hand-Stretched Crust Spinach,Frozen Meals,fbox12,8.5,0.255
+AM064,04291756,Amy's,Burrito Gluten Free Cheddar Cheese,Frozen Meals,fbox8,14.0,0.263
+AM065,17276689,Amy's,3 Cheese & Kale Bake,Frozen Meals,fbox8,9.0,0.291
+AM066,03137345,Amy's,Pesto Tortellini,Frozen Meals,fbox10,9.1,0.294
+AM067,04293811,Amy's,Burrito Gluten Free Non-Dairy,Frozen Meals,fbox8,8.3,0.304
+AM068,10736340,Amy's,Broccoli & Cheddar Bake,Frozen Meals,fbox10,17.0,0.307
+AM069,18515008,Amy's,Pad Thai Thai,Frozen Meals,fbox10,16.6,0.249
+AM07,042563700072,Amy's,Organic Broccoli & Cheddar Bake,Frozen Entrees,fbox10,8.5,0.306
+AM070,01611663,Amy's,Lasagna Vegetable,Frozen Meals,fbox10,12.1,0.268
+AM071,02491288,Amy's,Enchilada Cheese,Frozen Meals,fbox10,15.5,0.268
+AM072,01888621,Amy's,Burrito Cheddar Cheese,Frozen Meals,fbox8,8.7,0.312
+AM073,02485003,Amy's,Macaroni & Cheese,Frozen Meals,fbox10,9.5,0.262
+AM074,05229468,Amy's,Pizza Hand-Stretched Crust Cheese,Frozen Meals,fbox12,8.0,0.256
+AM075,09546776,Amy's,Pizza Hand-Stretched Crust Margherita,Frozen Meals,fbox12,8.2,0.263
+AM08,042563700089,Amy's,Organic Spinach Feta Wrap,Frozen Entrees,fbox10,14.9,0.26
+AM09,042563700096,Amy's,Organic Tofu Scramble Breakfast Wrap,Frozen Entrees,fbox10,16.6,0.281
+AM10,042563700102,Amy's,Organic Black Bean Vegetable Enchilada,Frozen Entrees,fbox10,16.8,0.312
+AM11,042563700119,Amy's,Organic Margherita Pizza,Frozen Pizza,fbox12,7.5,0.275
+AM12,042563700126,Amy's,Organic Cheese Pizza,Frozen Pizza,fbox12,8.5,0.312
+AM13,042563700133,Amy's,Organic Spinach Pizza,Frozen Pizza,fbox12,17.7,0.293
+AM14,042563700140,Amy's,Organic Mushroom Pizza,Frozen Pizza,fbox12,8.1,0.303
+AM15,042563700157,Amy's,Organic Lentil Soup,Canned Goods,cartonSoup,26.6,0.259
+AM16,042563700164,Amy's,Organic Lentil Vegetable Soup,Canned Goods,cartonSoup,33.1,0.268
+AM17,042563700171,Amy's,Organic Minestrone Soup,Canned Goods,cartonSoup,17.3,0.293
+AM18,042563700188,Amy's,Organic Tomato Bisque,Canned Goods,can15,31.6,0.263
+AM19,042563700195,Amy's,Organic Chunky Tomato Bisque,Canned Goods,can15,29.6,0.313
+AM20,042563700201,Amy's,Organic Black Bean Chili,Canned Goods,can15,15.2,0.274
+AM22,042563700225,Amy's,Organic Vegetable Barley Soup,Canned Goods,cartonSoup,18.9,0.279
+AM23,042563700232,Amy's,Organic Split Pea Soup,Canned Goods,cartonSoup,15.9,0.268
+AM24,09339293,Amy's,Organic Cream of Tomato Soup,Canned Goods,cartonSoup,25.7,0.251
+AM25,042563700256,Amy's,Organic Quinoa & Black Bean Bowl,Frozen Entrees,fbox10,10.7,0.28
+AM26,042563700263,Amy's,Organic Brown Rice & Vegetables Bowl,Frozen Entrees,fbox10,8.9,0.249
+AM27,042563700270,Amy's,Organic Pad Thai,Frozen Entrees,fbox10,13.4,0.309
+AM28,042563700287,Amy's,Organic Vegetable Pot Pie,Frozen Entrees,fbox12,7.9,0.298
+AM29,042563700294,Amy's,Organic Cheese Ravioli,Frozen Entrees,fbox10,12.0,0.257
+AM30,042563700300,Amy's,Organic Cheese Tortellini,Frozen Entrees,fbox10,17.6,0.251
+AN001,19898704,Annie's,Homegrown Bunny Grahams Chocolate Chip,Grocery,bagChip8,10.0,0.311
+AN002,25754704,Annie's,Homegrown Bunny Grahams Neapolitan Vanilla/Strawberry/Chocolate,Grocery,bagChip8,6.1,0.322
+AN003,29931293,Annie's,Homegrown Dsp 3 Flv Frtsnk,Grocery,bag7,5.0,0.286
+AN004,32635713,Annie's,Homegrown Dsp Chs Puf Ched Chs,Grocery,bagPop3,9.4,0.302
+AN005,31165488,Annie's,Jack & Annies Classic Burger,Grocery,bag8,10.8,0.333
+AN006,32383003,Annie's,Homegrown Wht Chd Cheesy Smile Corn Puf,Grocery,bagPop3,4.4,0.328
+AN007,32638523,Annie's,Homegrown White Cheddar & Sour Cream,Grocery,bag7,4.7,0.278
+AN008,31982153,Annie's,Homegrown Original Cheddar Crackers,Grocery,boxCracker,7.6,0.295
+AN009,31843553,Annie's,Homegrown Super! Mac Pasta & Cheddar,Grocery,bagPop3,4.9,0.312
+AN01,042563500016,Annie's,Organic Shells & White Cheddar,Pasta,box6,8.0,0.286
+AN010,31857093,Annie's,Homegrown Disney Mac Cheese Pasta,Grocery,bag7,9.6,0.303
+AN011,31860468,Annie's,Homegrown Pasta Chddar Disney Moana,Grocery,bagPop3,8.0,0.268
+AN012,29403103,Annie's,Homegrown Macaroni & Cheese White Cheddar,Grocery,bag8,8.0,0.27
+AN013,22021175,Annie's,Homegrown Bunny Friends Family Size,Grocery,bag12,10.2,0.304
+AN014,29252534,Annie's,Homegrown Pasta & Cheddar Disney Pixar,Grocery,bagPop3,5.6,0.322
+AN015,29403028,Annie's,Homegrown Macaroni & Cheese Real Aged Cheddar,Grocery,bag8,8.1,0.271
+AN016,26815183,Annie's,Homegrown Pasta & Cheese Puppies & Kitties & White Cheddar,Grocery,bagPop3,4.3,0.33
+AN017,29725113,Annie's,Jack & Annies Jack Meatballs Classic,Grocery,bag9,11.3,0.328
+AN018,22021335,Annie's,Homegrown Baked Graham Snacks Honey/Chocolate Chip/Chocolate Bunny Grahams 4/,Grocery,bagPop3,7.8,0.273
+AN019,24149938,Annie's,Homegrown Pasta & Cheese Sauce Shells & White Cheddar Deluxe,Grocery,bottle8,10.8,0.33
+AN02,042563500023,Annie's,Organic Shells & Real Aged Cheddar,Pasta,box6,13.0,0.272
+AN020,31049405,Annie's,Jack & Annies Jack Steak Shaved Classic,Grocery,bag7,10.3,0.274
+AN021,03102848,Annie's,Homegrown Graham-Style Snacks Cocoa & Vanilla,Grocery,bag7,6.1,0.277
+AN022,29930128,Annie's,Homegrown Pasta & Cheese Wheat And Pea Shells & White Cheddar Super Mac,Grocery,bagPop3,5.9,0.268
+AN023,21006340,Annie's,Homegrown Cookie Bites Chocolate Chip,Grocery,boxCookie,7.8,0.275
+AN024,06933418,Annie's,Homegrown Macaroni & Classic Cheddar Family Size,Grocery,bag10,10.6,0.304
+AN025,29930043,Annie's,Homegrown Pasta & Cheese Wheat And Pea Shells & Real Aged Cheddar,Grocery,bagPop3,9.2,0.316
+AN026,06891336,Annie's,Homegrown Macaroni & Cheese Shells & White Cheddar Family Size,Grocery,bag10,8.8,0.275
+AN027,24149778,Annie's,Homegrown Pasta & Cheese Sauce Shells & Classic Cheddar Deluxe,Grocery,bottle12,4.9,0.3
+AN028,30721395,Annie's,Homegrown Soup Gluten Free Chicken & Pasta,Grocery,cartonSoup,9.2,0.298
+AN029,29252619,Annie's,Homegrown Pasta & Cheddar,Grocery,bagPop3,7.6,0.283
+AN03,042563500030,Annie's,Organic Macaroni & White Cheddar,Pasta,box6,7.1,0.264
+AN030,29727018,Annie's,Jack & Annies Jackfruit Sausage Links Vegan Maple Breakfast,Grocery,bag7,8.5,0.291
+AN031,02742663,Annie's,Homegrown Shells & Cheddar Gluten Free Rich & Creamy Deluxe,Grocery,bag10,11.0,0.327
+AN032,06450694,Annie's,Homegrown Pasta In Tomato & Cheese Sauce Organic,Grocery,bottle12,7.8,0.327
+AN033,30721050,Annie's,Homegrown Soup Organic Star Pasta & Chicken,Grocery,cartonSoup,9.9,0.312
+AN034,24149853,Annie's,Homegrown Macaroni & Cheese Sauce Deluxe Rich & Creamy Shells & Four Cheddar,Grocery,bottle12,10.7,0.271
+AN035,30720480,Annie's,Homegrown Soup Organic Bunny Pasta & Chicken Broth,Grocery,cartonSoup,10.0,0.269
+AN036,29602681,Annie's,Homegrown Bunny Fruit Snacks Summer Strawberry/Berry Patch Variety Pack,Grocery,bagChip12,8.3,0.3
+AN037,06757021,Annie's,Homegrown Macaroni & Cheddar,Grocery,bagPop3,11.0,0.307
+AN038,01019230,Annie's,Homegrown Pasta & Cheese Spirals With Butter & Parmesan,Grocery,bagPop3,4.4,0.323
+AN039,17224468,Annie's,Homegrown Shell Pasta & Creamy Sauce Organic,Grocery,bottle5,7.7,0.331
+AN04,042563500047,Annie's,Organic Macaroni & Real Aged Cheddar,Pasta,box6,10.7,0.31
+AN040,30720145,Annie's,Homegrown Soup Organic Chicken Noodle,Grocery,cartonSoup,5.3,0.299
+AN041,21371806,Annie's,Homegrown Snack Bars Original Crispy,Grocery,bagChip5,8.1,0.317
+AN042,22038340,Annie's,Homegrown Baked Crackers Original Cheddar Squares,Grocery,boxCracker,7.4,0.275
+AN043,15902726,Annie's,Homegrown Macaroni & Cheese Shells & White Cheddar,Grocery,bagPop3,4.7,0.298
+AN044,20882433,Annie's,Homegrown Baked Crackers White Cheddar Squares,Grocery,boxCracker,9.1,0.269
+AN045,15121691,Annie's,Homegrown Granola Bars Gluten Free Double Chocolate Chip Chewy,Grocery,bagChip5,7.2,0.317
+AN046,28508571,Annie's,Jack & Annies Jackfruit Tenders Vegan Crispy,Grocery,bagChip8,7.3,0.266
+AN047,10810743,Annie's,Homegrown Rice Shell Pasta Gluten Free Creamy White Cheddar,Grocery,bagChip8,9.2,0.302
+AN048,27829691,Annie's,Homegrown Bunny Fruit Flavored Snacks Organic Tropical Treat,Grocery,bag7,10.3,0.266
+AN049,28352709,Annie's,Homegrown Graham Sandwiches Organic S'Mores,Grocery,bag7,8.1,0.316
+AN05,042563500054,Annie's,Organic Bunny Pasta & White Cheddar,Pasta,box6,10.1,0.301
+AN050,29726288,Annie's,Jack & Annies Buffalo Wings Vegan Jackfruit,Grocery,bag9,4.9,0.287
+AN051,17223706,Annie's,Homegrown Rice Pasta & Sauce Gluten Free Cheddar Flavor,Grocery,bottle5,4.8,0.309
+AN052,22038005,Annie's,Homegrown Baked Crackers Original Cheddar Bunnies,Grocery,boxCracker,10.3,0.291
+AN053,15903068,Annie's,Homegrown Macaroni & Cheese Shells & Real Aged Cheddar,Grocery,bagPop3,5.7,0.297
+AN054,05982431,Annie's,Homegrown Pasta & Cheese Yummy Bunnies & Cheddar,Grocery,bagPop3,9.9,0.321
+AN055,22038678,Annie's,Homegrown Baked Crackers Original Cheddar Bunnies 4/,Grocery,boxCracker,6.0,0.283
+AN056,27829288,Annie's,Homegrown Fruit Flavored Snacks Organic Strawberry Raspberry & Apple Bees Bugs & Butterflies,Grocery,bagChip5,5.1,0.32
+AN057,11962113,Annie's,Homegrown Graham Crackers Organic Cinnamon,Grocery,boxCracker,6.5,0.304
+AN058,18823721,Annie's,Homegrown Fruit Tape Swirly Strawberry/Bendy Berry Variety Pack,Grocery,bagChip8,7.6,0.313
+AN059,21333538,Annie's,Homegrown Macaroni & Sauce Macaroni & Cheddar Flavor,Grocery,bottle5,6.5,0.336
+AN06,042563500061,Annie's,Gluten Free Rice Pasta & Cheddar,Pasta,box6,10.9,0.316
+AN060,21990731,Annie's,Homegrown Baked Crackers & Graham Snacks Honey Chocolate Chocolate Chip And Cheddar Snack Variety Pack,Grocery,boxCracker,8.8,0.266
+AN061,23327573,Annie's,Homegrown Fruit Tape Swirly Strawberry,Grocery,bagChip5,11.0,0.269
+AN062,29725038,Annie's,Jack & Annies Jackfruit Nuggets Crispy,Grocery,bagChip12,7.9,0.288
+AN063,17090131,Annie's,Homegrown Pasta & Cheese Penne & Four Cheese,Grocery,bagPop3,7.7,0.334
+AN064,27603383,Annie's,Homegrown Pizza Poppers Three Cheese,Grocery,bag7,7.2,0.313
+AN065,26807423,Annie's,Homegrown Crackers Cheesy Cheddar Baked Hidden Veggies,Grocery,boxCracker,5.2,0.301
+AN066,29558476,Annie's,Homegrown Fruit Flavored Snacks Organic Assorted Fruit Flavors Building Blocks,Grocery,bag7,9.0,0.288
+AN067,19757544,Annie's,Homegrown Bunny Grahams Chocolate,Grocery,bag7,9.6,0.335
+AN068,23371941,Annie's,Homegrown Baked Crackers Cheddar Bunnies Extra Cheddar,Grocery,boxCracker,7.2,0.292
+AN069,07570391,Annie's,Homegrown Snack Mix Original,Grocery,bag8,6.1,0.302
+AN07,042563500078,Annie's,Organic Star Pasta & Chicken Broth,Pasta,cartonSoup,11.5,0.297
+AN070,15903143,Annie's,Homegrown Macaroni & Classic Cheddar Grassfed,Grocery,bagPop3,5.7,0.27
+AN071,04157861,Annie's,Homegrown Pasta & Cheese Sauce Shells & Aged Cheddar Deluxe,Grocery,bottle8,4.2,0.303
+AN072,23542648,Annie's,Homegrown Bunny Grahams Organic Birthday Cake,Grocery,bag7,9.3,0.301
+AN073,27603208,Annie's,Homegrown Pizza Poppers Uncured Pepperoni,Grocery,bag7,7.1,0.319
+AN074,09379879,Annie's,Homegrown Baked Crackers Snack Mix Cheddar,Grocery,boxCracker,5.2,0.275
+AN075,18564426,Annie's,Homegrown Granola Bars Organic Chocolate Chip,Grocery,bagChip5,8.6,0.314
+AN076,16308961,Annie's,Homegrown Pizza Bagels Mini Uncured Pepperoni,Grocery,bag7,7.7,0.329
+AN077,19757704,Annie's,Homegrown Bunny Grahams Organic Honey,Grocery,bag7,11.4,0.269
+AN078,07136771,Annie's,Homegrown Pasta Gluten Free Rice Pasta & Cheddar,Grocery,bagChip8,6.2,0.27
+AN079,06450854,Annie's,Homegrown Macaroni & Cheese Organic Shells & White Cheddar,Grocery,bagPop3,9.3,0.288
+AN08,042563500085,Annie's,Organic Shells & Cheese Family Size,Pasta,box14,13.5,0.272
+AN080,02203195,Annie's,Homegrown Macaroni & Cheese Organic Shells & Real Aged Cheddar,Grocery,bagPop3,4.3,0.311
+AN081,27829776,Annie's,Homegrown Bunny Fruit Snacks Organic Summer Strawberry,Grocery,bagChip5,10.0,0.308
+AN083,16309043,Annie's,Homegrown Pizza Bagels Three Cheese Mini,Grocery,bag7,7.3,0.269
+AN084,09585126,Annie's,Homegrown Macaroni & Classic Cheddar Organic,Grocery,bagPop3,8.4,0.321
+AN085,27829448,Annie's,Homegrown Fruit Flavored Snacks Organic Berry Patch Bunny,Grocery,bag7,9.8,0.308
+AN086,20877736,Annie's,Homegrown Corn Puffs Organic Baked Cheddar Cheesy Smiles,Grocery,bagChip5,6.9,0.296
+AN087,11962038,Annie's,Homegrown Graham Crackers Organic Honey Grahams,Grocery,boxCracker,8.8,0.33
+AN088,06933333,Annie's,Homegrown Macaroni & Classic Cheddar,Grocery,bagPop3,9.7,0.315
+AN09,042563500092,Annie's,Organic Cheddar Bunnies,Crackers,boxCracker,18.1,0.31
+AN10,042563500108,Annie's,Organic Cheddar Bunnies Family Size,Crackers,box16,15.8,0.372
+AN11,042563500115,Annie's,Organic Bunny Grahams Cinnamon,Crackers,boxCracker,15.7,0.376
+AN12,042563500122,Annie's,Organic Bunny Grahams Chocolate,Crackers,boxCracker,7.8,0.323
+AN13,042563500139,Annie's,Organic Bunny Grahams Honey,Crackers,boxCracker,9.6,0.387
+AN14,042563500146,Annie's,Organic Snack Mix Cheddar,Crackers,boxCracker,7.7,0.314
+AN15,042563500153,Annie's,Organic Pizza Poppers,Crackers,boxCracker,15.8,0.353
+AN16,042563500160,Annie's,Organic Graham Crackers Honey,Crackers,boxCracker,15.2,0.358
+AN17,042563500177,Annie's,Organic Fruit Snacks Bunny Fruit,Snacks,bagChip5,22.9,0.299
+AN18,042563500184,Annie's,Organic Fruit Snacks Berry Patch,Snacks,bagChip5,21.5,0.33
+AN19,042563500191,Annie's,Organic Fruit Snacks Summer Strawberry,Snacks,bagChip5,23.0,0.318
+AN20,042563500207,Annie's,Organic Bunny Fruit Snacks Variety,Snacks,bagChip8,20.1,0.357
+AN21,042563500214,Annie's,Organic Cocoa Bunnies Cereal,Cereal,cereal10,11.5,0.283
+AN22,042563500221,Annie's,Organic Honey Bunny Grahams Cereal,Cereal,cereal10,15.4,0.306
+AN23,042563500238,Annie's,Organic Frosted Oat Flakes Cereal,Cereal,cereal12,20.0,0.286
+AN24,042563500245,Annie's,Organic Cinnamon Oat Rings Cereal,Cereal,cereal12,14.7,0.304
+AN25,042563500252,Annie's,Organic Chocolate Chip Bunny Cookies,Cookies,boxCookie,9.9,0.347
+AN26,042563500269,Annie's,Organic Oatmeal Raisin Bunny Cookies,Cookies,boxCookie,8.4,0.34
+AN27,042563500276,Annie's,Organic Snickerdoodle Bunny Cookies,Cookies,boxCookie,17.0,0.359
+AN28,042563500283,Annie's,Organic Birthday Cake Bunny Cookies,Cookies,boxCookie,18.0,0.308
+AN29,042563500290,Annie's,Organic Buttermilk Ranch Dressing,Condiments,bottle8,11.9,0.317
+AN30,042563500306,Annie's,Organic Cowgirl Ranch Dressing,Condiments,bottle8,4.3,0.355
+AN31,042563500313,Annie's,Organic Goddess Dressing,Condiments,bottle8,11.0,0.355
+AN32,042563500320,Annie's,Organic Woodstock Dressing,Condiments,cartonSoup,11.8,0.367
+AN33,042563500337,Annie's,Organic Ketchup,Condiments,bottle24,6.2,0.308
+AN34,042563500344,Annie's,Organic BBQ Sauce,Condiments,bottle17,5.3,0.354
+BCP001,187800100168,Boom Chicka Pop,SEA SALT POPCORN,Snacks,bagPop3,25.7,0.345
+BCP002,187800120890,Boom Chicka Pop,Sweet & Salty Kettle Corn,Snacks,bagChip5,17.8,0.338
+BCP003,187800100786,Boom Chicka Pop,STRAWBERRY ALMOND & CREAM BARS,Frozen,fbag8,8.0,0.282
+BCP004,927730000004,Boom Chicka Pop,Lightly Sweet & Salty Kettle Corn,Snacks,bagChip5,22.9,0.334
+BDC001,32693966,Boulder Canyon,Dill Pickles Wavy Chips,Snacks,bagChip5,28.2,0.318
+BDC002,11369936,Boulder Canyon,Totally Natural,Snacks,bagChip5,21.9,0.327
+BDC003,31439893,Boulder Canyon,3 Variation Avocado Oil Chips,Snacks,bag20,30.7,0.312
+BDC004,32693881,Boulder Canyon,Hickory Bbq Avo Oil Chips,Snacks,bagChip5,21.3,0.326
+BDC005,31067478,Boulder Canyon,Potato Chips Sea Salt Wavy,Snacks,bagChip5,24.5,0.32
+BDC006,31067546,Boulder Canyon,Potato Chips Cheddar Sour Cream Wavy,Snacks,bagChip5,30.2,0.336
+BDC007,30465053,Boulder Canyon,Potato Chips Hickory Barbeque Flavored Thin & Crispy,Snacks,bagChip5,25.6,0.31
+BDC008,30829305,Boulder Canyon,Corn Based Snack Aged White Cheddar,Snacks,bagChip5,26.6,0.29
+BDC009,28337133,Boulder Canyon,Potato Chips Jalapeno Thin & Crispy,Snacks,bagChip5,31.7,0.331
+BDC010,10894408,Boulder Canyon,Potato Chips Kettle Cooked Olive Oil,Snacks,bagChip5,30.6,0.335
+BDC011,28337058,Boulder Canyon,Potato Chips Buffalo Ranch Avocado Oil Kettle Style,Snacks,bagChip5,16.3,0.314
+BDC012,24663168,Boulder Canyon,Potato Chips Kettle Style Avocado Oil Classic Sea Salt 6 Pack 8/,Snacks,bagPop3,26.9,0.328
+BDC013,23402485,Boulder Canyon,Potato Chips Avocado Oil Classic Sea Salt Party Size,Snacks,bagChip12,15.7,0.326
+BDC014,15904966,Boulder Canyon,Potato Chips Sea Salt & Cracked Pepper Kettle Style Canyon Cut Avocado Oil,Snacks,bagChip5,25.1,0.318
+BDC015,15904621,Boulder Canyon,Potato Chips Kettle Style Malt Vinegar & Sea Salt Flavored Avocado Oil,Snacks,bagChip5,19.7,0.316
+BDC016,26278599,Boulder Canyon,Potato Chips Cheddar Sour Cream Thin & Crispy,Snacks,bagChip5,23.8,0.346
+BDC017,13096991,Boulder Canyon,Potato Chips Olive Oil Classic Sea Salt Kettle Style,Snacks,bagChip5,19.2,0.313
+BDC018,26278421,Boulder Canyon,Potato Chips Classic Sea Salt Thin & Crispy,Snacks,bagChip5,30.2,0.332
+BDC020,081631270147,Boulder Canyon,Sharp White Cheddar Kettle Cooked Chips,Snacks,bagChip5,26.3,0.323
+BDC021,081631081811,Boulder Canyon,Hickory Barbeque Kettle Cooked Potato Chips,Snacks,bagChip5,28.6,0.339
+BDC022,081631184017,Boulder Canyon,Lightly Salted 60% Less Sodium Kettle Style Potato Chips,Snacks,bagChip5,21.1,0.298
+BDC023,081631209925,Boulder Canyon,Avocado Oil Sea Salt & Cracked Pepper Kettle Style Potato Chips,Snacks,bagChip12,31.1,0.3
+BDC024,081631233999,Boulder Canyon,"Olive Oil Kettle Cooked Potato Chips, Classic Sea Salt",Snacks,bagChip5,28.6,0.287
+BDC025,081631156083,Boulder Canyon,Olive oil totally natural kettle potato chips,Snacks,bagChip5,17.0,0.324
+BDC026,081639720583,Boulder Canyon,Potato Chips,Snacks,bagChip5,25.7,0.315
+BDC027,081632606198,Boulder Canyon,Spicy green chili kettle style potato chips,Snacks,bagChip5,29.3,0.313
+BDC028,081632608659,Boulder Canyon,Avocado Oil Spicy Green Chili Kettle Style Potato Chips,Snacks,bagChip5,26.0,0.34
+BDC029,687937239248,Boulder Canyon,Avocado Oil Classic Sea Salt Kettle Style Potato Chips,Snacks,bagChip5,24.6,0.31
+BDC030,000764326750,Boulder Canyon,Thin & Crispy Cheddar Sour Cream Flavored Potato Chips,Snacks,bagChip5,31.1,0.288
+BDC031,228271314088,Boulder Canyon,Boulder Batch Avocado Oil Kettle Style Potato Chips,Snacks,bagChip5,31.3,0.336
+BDC032,001042612138,Boulder Canyon,Sea Salt Tortilla Chips,Snacks,bagChip5,28.8,0.338
+BDC033,081632607423,Boulder Canyon,Cheddar Sour Cream,Snacks,bagChip5,30.2,0.316
+BDC034,081632613745,Boulder Canyon,Grillo's Pickles Wavy Classic Dill Pickle Potato Chips,Snacks,bagPop3,31.6,0.294
+BDC035,081632614285,Boulder Canyon,Avocado Oil Malt Vinegar & Sea Salt,Snacks,bagChip5,28.5,0.348
+BDC036,081632613363,Boulder Canyon,Avocado Oil Buffalo Ranch Potato Chips,Snacks,bagChip5,24.6,0.283
+BRM001,30807853,Bob's Red Mill,Whole Wheat Flour Organic 100% Stone Ground,Baking,flour5,5.0,0.29
+BRM002,30806290,Bob's Red Mill,Artisan Bread Flour Unbleached Enriched,Baking,flour5,8.2,0.313
+BRM003,30806450,Bob's Red Mill,All-Purpose Flour Organic Unbleached White,Baking,flour5,7.9,0.273
+BRM004,32626230,Bob's Red Mill,Rolled Oats Gf Regular,Baking,bag16,8.5,0.334
+BRM005,21640445,Bob's Red Mill,Dsp Almond Flour,Baking,bag16,3.2,0.323
+BRM006,22861696,Bob's Red Mill,Dsp Baking Flour Gf 1To1,Baking,bag24,8.4,0.329
+BRM007,24244718,Bob's Red Mill,Dsp Gluten Free Pncake,Baking,box20,3.0,0.287
+BRM008,31666268,Bob's Red Mill,Apple Cinnamon Instant Oatmeal,Baking,bagChip8,4.1,0.29
+BRM009,31666428,Bob's Red Mill,Original Instant Oatmeal,Baking,bagChip8,3.0,0.295
+BRM01,042563400019,Bob's Red Mill,Old Fashioned Rolled Oats,Cereal,bag32,18.7,0.286
+BRM010,31666343,Bob's Red Mill,Maple Brown Sugar Instant Oatmeal,Baking,bagChip8,7.7,0.285
+BRM011,31666596,Bob's Red Mill,Blueberry Overnight Protein Oats,Baking,bagChip8,3.6,0.294
+BRM012,31666671,Bob's Red Mill,Vanilla Almond Overnight Protein Oats,Baking,pouch8,8.7,0.29
+BRM013,32539523,Bob's Red Mill,Brown Sugar Blondie,Baking,bagChip8,4.9,0.303
+BRM014,31861458,Bob's Red Mill,Baking Mix Coffee Cake,Baking,box20,7.6,0.3
+BRM015,30808843,Bob's Red Mill,Pancake & Waffle Mix Buttermilk Homestyle,Baking,box20,4.5,0.279
+BRM017,30412095,Bob's Red Mill,Cake Mix Decadent Chocolate,Baking,box16,7.7,0.321
+BRM018,30412170,Bob's Red Mill,Baking Mix Golden Cornbread,Baking,box12,7.1,0.279
+BRM019,30411913,Bob's Red Mill,Cake Mix Classic Yellow,Baking,box16,3.2,0.265
+BRM02,042563400026,Bob's Red Mill,Quick Cooking Rolled Oats,Cereal,bag32,9.5,0.315
+BRM020,21882258,Bob's Red Mill,Oatmeal Organic Cranberry Orange,Baking,bagPop3,4.7,0.278
+BRM021,21102035,Bob's Red Mill,Pancake & Waffle Mix Protein,Baking,box14,6.5,0.282
+BRM022,30320673,Bob's Red Mill,Baking Mix Fudgy Brownie,Baking,box14,3.2,0.269
+BRM023,24867771,Bob's Red Mill,Spelt Flour Organic Stone Ground Whole Grain,Baking,bag16,3.2,0.278
+BRM024,25971101,Bob's Red Mill,Lentils Brown,Baking,bag24,9.3,0.264
+BRM025,25327113,Bob's Red Mill,Hot Cereal Creamy Wheat,Baking,bag24,4.1,0.327
+BRM026,25332483,Bob's Red Mill,Lentils Green Petite French Style,Baking,bag24,3.8,0.268
+BRM027,24196468,Bob's Red Mill,Pancake & Waffle Mix Buckwheat,Baking,box20,3.1,0.311
+BRM029,25328516,Bob's Red Mill,Hot Cereal Mighty Tasty,Baking,bag24,6.1,0.332
+BRM03,042563400033,Bob's Red Mill,Steel Cut Oats,Cereal,bag24,15.7,0.284
+BRM030,24864541,Bob's Red Mill,Teff Whole Grain,Baking,bag24,5.5,0.276
+BRM031,24866781,Bob's Red Mill,Masa Harina,Baking,bag24,4.7,0.334
+BRM032,24196048,Bob's Red Mill,Pancake & Waffle Mix Organic Whole Grain 7 Grain,Baking,box20,8.5,0.321
+BRM033,24866941,Bob's Red Mill,Millet Flour Stone Ground,Baking,bag16,5.3,0.276
+BRM034,26887456,Bob's Red Mill,Guar Gum Premium,Baking,bagChip8,8.8,0.281
+BRM035,25330403,Bob's Red Mill,Wheat Bran,Baking,bagChip8,8.4,0.29
+BRM036,22702470,Bob's Red Mill,Hot Cereal Oat Bran,Baking,bag16,3.0,0.315
+BRM037,22859303,Bob's Red Mill,Baking Flour Paleo Grain Free,Baking,bag16,4.4,0.33
+BRM038,24864626,Bob's Red Mill,Corn Grits Gluten Free,Baking,bag24,5.8,0.325
+BRM039,24865388,Bob's Red Mill,Rice Flour Sweet White Stone Ground,Baking,bag24,4.9,0.336
+BRM04,042563400040,Bob's Red Mill,Thick Rolled Oats,Cereal,bag32,14.9,0.31
+BRM040,24864701,Bob's Red Mill,Couscous Traditional Pearl,Baking,bag16,3.7,0.268
+BRM041,25970524,Bob's Red Mill,Cookie Mix Gluten Free Chocolate Chip,Baking,box16,8.6,0.317
+BRM042,26887784,Bob's Red Mill,Flaxseed Organic Whole,Baking,pouch12,9.1,0.307
+BRM043,25960396,Bob's Red Mill,Hot Cereal Creamy Brown Rice Organic,Baking,bag24,7.4,0.265
+BRM044,25970371,Bob's Red Mill,Brownie Mix Gluten Free,Baking,box20,4.5,0.336
+BRM045,25962789,Bob's Red Mill,Oat Flour,Baking,bag16,8.4,0.301
+BRM046,21531538,Bob's Red Mill,Flaxseed Meal Organic Golden,Baking,bag32,4.3,0.302
+BRM047,26888514,Bob's Red Mill,Quinoa Organic Whole Grain,Baking,bagChip8,3.1,0.282
+BRM048,25963519,Bob's Red Mill,Textured Vegetable Protein,Baking,bagChip8,9.2,0.297
+BRM049,25973341,Bob's Red Mill,Sorghum Flour Stone Ground Whole Grain,Baking,bag24,8.9,0.305
+BRM05,042563400057,Bob's Red Mill,Organic Rolled Oats,Cereal,bag32,13.0,0.28
+BRM050,24865951,Bob's Red Mill,Rice Flour Organic White Stone Ground,Baking,bag24,8.4,0.333
+BRM051,24865043,Bob's Red Mill,Cornmeal Gluten Free Medium Grind,Baking,bag24,4.3,0.317
+BRM052,24864053,Bob's Red Mill,Hot Cereal Corn Grits Creamy White,Baking,bag24,4.3,0.29
+BRM053,17705936,Bob's Red Mill,Oatmeal Gluten Free Blueberry And Hazelnut,Baking,bagPop3,6.8,0.316
+BRM054,25970869,Bob's Red Mill,Pizza Crust Mix,Baking,box16,9.4,0.3
+BRM055,25971514,Bob's Red Mill,Polenta Yellow Corn,Baking,bag24,8.9,0.288
+BRM056,25332063,Bob's Red Mill,Soup Mix Vegi,Baking,cartonSoup,4.5,0.28
+BRM057,20316563,Bob's Red Mill,Golden Corn Flour Organic Masa Harina,Baking,bag24,7.4,0.266
+BRM058,30332485,Bob's Red Mill,Protein Oats,Baking,bag32,3.8,0.305
+BRM059,22701978,Bob's Red Mill,Rolled Oats Gluten Free Whole Grain Extra Thick,Baking,bag32,6.2,0.267
+BRM06,042563400064,Bob's Red Mill,Organic Steel Cut Oats,Cereal,bag24,12.9,0.276
+BRM060,21882418,Bob's Red Mill,Oatmeal Organic Classic,Baking,bagPop3,3.4,0.31
+BRM061,25323986,Bob's Red Mill,Wheat Germ Premium Quality,Baking,bagChip8,5.9,0.328
+BRM062,22151506,Bob's Red Mill,Coconut Flakes Unsweetened Unsulfured,Baking,bagChip8,8.7,0.297
+BRM063,22761866,Bob's Red Mill,Hot Cereal Oat Bran High Fiber,Baking,bag16,4.5,0.266
+BRM065,23430020,Bob's Red Mill,Cassava Flour Grain Free,Baking,bag16,4.0,0.334
+BRM066,22757661,Bob's Red Mill,Rolled Oats Organic Whole Grain Old Fashioned,Baking,bag16,7.1,0.289
+BRM067,25841008,Bob's Red Mill,Bob'S Bar Peanut Butter Chocolate & Oats,Baking,jar8,7.3,0.31
+BRM068,23193901,Bob's Red Mill,Popcorn Yellow,Baking,bag32,8.4,0.272
+BRM07,042563400071,Bob's Red Mill,5 Grain Rolled Cereal,Cereal,bag24,12.6,0.278
+BRM070,22701060,Bob's Red Mill,Rolled Oats Whole Grain Extra Thick,Baking,bag32,7.0,0.336
+BRM071,25331721,Bob's Red Mill,Soup Mix 13 Bean,Baking,cartonSoup,3.0,0.299
+BRM072,25961874,Bob's Red Mill,Bulgur Whole Grain Red,Baking,bag24,4.6,0.295
+BRM073,06040178,Bob's Red Mill,Granola Honey Oat,Baking,bagChip8,3.0,0.295
+BRM074,25330328,Bob's Red Mill,Hot Cereal Organic Creamy Wheat,Baking,bag24,4.1,0.322
+BRM075,26887111,Bob's Red Mill,Flaxseed Whole Premium,Baking,pouch12,6.2,0.286
+BRM076,25973181,Bob's Red Mill,Rice Flour White,Baking,bag24,6.5,0.299
+BRM077,25962451,Bob's Red Mill,Gluten Flour Vital Wheat,Baking,bag16,4.7,0.318
+BRM078,17706193,Bob's Red Mill,Oatmeal Gluten Free Classic,Baking,bagPop3,4.2,0.276
+BRM079,22859228,Bob's Red Mill,Baking Flour Gluten Free All-Purpose,Baking,bag24,6.4,0.322
+BRM08,042563400088,Bob's Red Mill,10 Grain Hot Cereal,Cereal,bag24,18.2,0.315
+BRM080,22152008,Bob's Red Mill,Cornstarch Premium Quality,Baking,bag16,7.2,0.3
+BRM081,26890166,Bob's Red Mill,Egg Replacer,Baking,bagChip8,7.6,0.321
+BRM082,24863636,Bob's Red Mill,Flour Organic Whole Grain Buckwheat,Baking,bag24,4.9,0.271
+BRM083,039978019028,Bob's Red Mill,Bob'S Better Bar Peanut Butter Jelly & Oats [UNFI-CARLISLE #2369478],Baking,jar4,8.8,0.266
+BRM084,24194716,Bob's Red Mill,Pancake & Waffle Mix Whole Grain Buttermilk,Baking,box20,4.9,0.294
+BRM085,22151766,Bob's Red Mill,Coconut Unsweetened Shredded,Baking,bagChip8,3.1,0.294
+BRM086,24864213,Bob's Red Mill,Potato Flakes,Baking,bag16,3.1,0.277
+BRM087,25972849,Bob's Red Mill,Brown Rice Flour Whole Grain Stone Ground,Baking,bag24,8.9,0.332
+BRM088,24865791,Bob's Red Mill,Cornmeal Organic Stone Ground Medium Grind,Baking,bag24,8.4,0.317
+BRM089,25964356,Bob's Red Mill,Oat Flour Gluten Free Whole Grain,Baking,bag16,3.9,0.274
+BRM09,042563400095,Bob's Red Mill,Muesli,Cereal,cereal15,17.9,0.295
+BRM090,26886954,Bob's Red Mill,Baking Powder Gluten Free Double Acting,Baking,bagChip8,3.8,0.299
+BRM091,26887609,Bob's Red Mill,Hemp Seed Hearts Premium Hulled,Baking,pouch8,5.7,0.28
+BRM092,039978179029,Bob's Red Mill,Bob'S Bar Peanut Butter Honey & Oats [UNFI-CARLISLE #2529204],Baking,jar4,8.7,0.287
+BRM093,17705776,Bob's Red Mill,Oatmeal With Flax & Chia Gluten Free Apple Pieces & Cinnamon,Baking,spice,8.7,0.292
+BRM094,27734063,Bob's Red Mill,Granola Peanut Butter Homestyle,Baking,jar8,7.3,0.282
+BRM095,29544028,Bob's Red Mill,Oo Flour Italian Style Premium,Baking,flour2,7.8,0.282
+BRM096,26887524,Bob's Red Mill,Xanthan Gum,Baking,bagChip8,2.9,0.289
+BRM097,039978099020,Bob's Red Mill,Bob'S Bar Peanut Butter Banana & Oats [UNFI-CARLISLE #2369452],Baking,jar4,4.5,0.272
+BRM098,24864138,Bob's Red Mill,Milk Powder Nonfat Dry Premium Quality,Baking,bag24,7.5,0.328
+BRM099,24864961,Bob's Red Mill,Couscous Tri-Color Pearl,Baking,bag16,4.3,0.301
+BRM10,042563400101,Bob's Red Mill,All Purpose Baking Flour,Baking,flour5,8.7,0.315
+BRM100,22701893,Bob's Red Mill,Steel Cut Oats Whole Grain,Baking,bag24,6.9,0.332
+BRM102,039978059024,Bob's Red Mill,Bob'S Bar Peanut Butter Coconut & Oats [UNFI-CARLISLE #2369486],Baking,jar4,9.4,0.332
+BRM103,25973266,Bob's Red Mill,Semolina Flour,Baking,bag24,8.4,0.32
+BRM104,22152183,Bob's Red Mill,Potato Starch Premium Quality Unmodified,Baking,bag24,5.3,0.28
+BRM105,26890081,Bob's Red Mill,Yeast Nutritional Large Flakes,Baking,bagPop3,3.0,0.302
+BRM106,21531873,Bob's Red Mill,Flaxseed Meal Premium Whole Ground,Baking,bag16,7.7,0.329
+BRM108,17706353,Bob's Red Mill,Oatmeal Gluten Free Brown Sugar And Maple,Baking,bagPop3,5.2,0.331
+BRM109,21639968,Bob's Red Mill,Coconut Flour Organic,Baking,bag16,4.2,0.313
+BRM11,042563400118,Bob's Red Mill,Organic All Purpose Flour,Baking,flour5,7.6,0.266
+BRM110,24867023,Bob's Red Mill,Dark Rye Flour Organic Stone Ground,Baking,bag16,7.2,0.298
+BRM111,25327298,Bob's Red Mill,Hot Cereal Organic Creamy Buckwheat,Baking,bag16,4.1,0.289
+BRM112,25970296,Bob's Red Mill,Cornbread Mix Gluten Free,Baking,box20,5.7,0.287
+BRM113,22858986,Bob's Red Mill,Baking Flour 1 To 1,Baking,bag24,6.2,0.332
+BRM114,26889924,Bob's Red Mill,Active Dry Yeast Gluten Free,Baking,bagChip8,4.1,0.309
+BRM115,26887036,Bob's Red Mill,Baking Soda Gluten Free,Baking,box16,7.9,0.285
+BRM116,22859068,Bob's Red Mill,Baking Flour 1 To 1 Gluten Free,Baking,flour2,6.4,0.295
+BRM117,24865616,Bob's Red Mill,Polenta Organic Yellow Corn,Baking,bag24,8.6,0.286
+BRM118,039978039026,Bob's Red Mill,Bob'S Better Bar Peanut Butter Chocolate & Oats [UNFI-CARLISLE #2369460],Baking,jar4,9.4,0.321
+BRM119,22153098,Bob's Red Mill,Tapioca Flour Finely Ground,Baking,bag16,5.9,0.306
+BRM12,042563400125,Bob's Red Mill,Whole Wheat Flour,Baking,flour5,5.7,0.308
+BRM120,24426060,Bob's Red Mill,Granola Lemon Blueberry Homestyle,Baking,bagChip8,8.3,0.323
+BRM122,22761453,Bob's Red Mill,Rolled Oats Organic Quick Cooking,Baking,bag32,4.9,0.269
+BRM123,22702395,Bob's Red Mill,Rolled Oats Whole Grain,Baking,bag24,4.4,0.286
+BRM124,22151278,Bob's Red Mill,Starch/Flour Premium Quality Arrowroot,Baking,bag16,5.5,0.27
+BRM125,24195706,Bob's Red Mill,Mix Pan Cake Gluten Free,Baking,box20,4.8,0.271
+BRM126,22761781,Bob's Red Mill,Rolled Oats Organic Whole Grain Extra Thick,Baking,bag32,8.4,0.303
+BRM127,21533365,Bob's Red Mill,Flax Seed Meal Organic Whole Ground,Baking,bag16,5.5,0.33
+BRM128,21640100,Bob's Red Mill,Almond Flour Natural Super-Fine,Baking,bag16,9.2,0.298
+BRM129,07068201,Bob's Red Mill,Muesli Whole Grain Old Country Style,Baking,bag16,3.6,0.297
+BRM13,042563400132,Bob's Red Mill,Organic Whole Wheat Flour,Baking,flour5,4.3,0.33
+BRM130,24426220,Bob's Red Mill,Granola Homestyle Cranberry Almond,Baking,pouch10,3.5,0.312
+BRM131,22756671,Bob's Red Mill,Rolled Oats Extra Thick Organic,Baking,bag32,7.3,0.326
+BRM132,24866293,Bob's Red Mill,Farro Organic,Baking,bag24,4.3,0.325
+BRM133,22051288,Bob's Red Mill,Muesli Old Country Style,Baking,bag32,7.7,0.33
+BRM134,26888934,Bob's Red Mill,Chia Seeds Organic Whole,Baking,pouch10,6.9,0.307
+BRM135,22997586,Bob's Red Mill,Muesli European Style,Baking,bag16,6.9,0.286
+BRM136,24425988,Bob's Red Mill,Granola Maple Sea Salt Homestyle,Baking,bagChip8,3.7,0.288
+BRM138,22702050,Bob's Red Mill,Rolled Oats Whole Grain Old Fashioned,Baking,bag32,4.0,0.303
+BRM139,21639708,Bob's Red Mill,Almond Flour Super-Fine,Baking,bag32,3.6,0.297
+BRM141,22756831,Bob's Red Mill,Rolled Oats Organic Old Fashioned,Baking,bag32,8.7,0.265
+BRM16,042563400163,Bob's Red Mill,Almond Flour,Baking,bag16,5.4,0.308
+BRM17,042563400170,Bob's Red Mill,Coconut Flour,Baking,bag16,8.4,0.3
+BRM18,042563400187,Bob's Red Mill,Tapioca Flour,Baking,bag16,5.8,0.299
+BRM19,042563400194,Bob's Red Mill,Arrowroot Flour,Baking,bag16,7.6,0.286
+BRM20,042563400200,Bob's Red Mill,Chickpea Flour,Baking,bag16,5.0,0.289
+BRM21,042563400217,Bob's Red Mill,Cornmeal,Baking,bag24,7.5,0.321
+BRM22,042563400224,Bob's Red Mill,Polenta,Baking,bag24,3.6,0.318
+BRM23,042563400231,Bob's Red Mill,Buckwheat Flour,Baking,bag16,4.9,0.269
+BRM24,042563400248,Bob's Red Mill,Spelt Flour,Baking,bag16,4.7,0.285
+BRM25,042563400255,Bob's Red Mill,Rye Flour,Baking,bag16,7.6,0.324
+BRM28,042563400286,Bob's Red Mill,Gluten Free Pizza Crust Mix,Baking,box16,8.7,0.306
+BRM29,042563400293,Bob's Red Mill,Gluten Free Pancake Mix,Baking,box16,9.4,0.286
+BRM30,042563400309,Bob's Red Mill,Golden Flaxseed Meal,Baking,bag16,7.8,0.301
+BRM31,042563400316,Bob's Red Mill,Chia Seeds,Nuts & Seeds,pouch12,6.8,0.283
+BRM32,042563400323,Bob's Red Mill,Hemp Hearts,Nuts & Seeds,pouch12,10.1,0.289
+BRM33,042563400330,Bob's Red Mill,Sunflower Seeds,Nuts & Seeds,pouch12,6.4,0.296
+BRM34,042563400347,Bob's Red Mill,Pumpkin Seeds,Nuts & Seeds,pouch12,7.8,0.302
+BRM35,042563400354,Bob's Red Mill,Sliced Almonds,Nuts & Seeds,pouch8,7.3,0.309
+BRM36,042563400361,Bob's Red Mill,Shredded Coconut,Nuts & Seeds,pouch8,7.0,0.33
+BRM37,042563400378,Bob's Red Mill,Red Lentils,Rice & Grains,bag16,3.9,0.308
+BRM38,042563400385,Bob's Red Mill,Green Split Peas,Rice & Grains,bag16,6.1,0.274
+BRM39,042563400392,Bob's Red Mill,Pearl Barley,Rice & Grains,bag16,9.6,0.288
+BRM40,042563400408,Bob's Red Mill,Quinoa Grain,Rice & Grains,bag16,7.4,0.308
+BRM41,042563400415,Bob's Red Mill,Black Beans,Rice & Grains,bag16,10.2,0.279
+BRM42,042563400422,Bob's Red Mill,Navy Beans,Rice & Grains,bag16,8.1,0.275
+BTN001,31381796,Back to Nature,Sandwich Cookies Peanut Butter Creme,Crackers,boxCookie,14.3,0.388
+BTN003,31380966,Back to Nature,Crackers Flatbread Multigrain,Crackers,boxCracker,11.8,0.378
+BTN007,31382298,Back to Nature,Sandwich Cookies Golden Creme,Crackers,boxCookie,7.3,0.337
+BTN008,31960946,Back to Nature,Sour Cream Onion Mini Crackers,Crackers,boxCracker,10.0,0.322
+BTN009,31955188,Back to Nature,Garlic And Herb Mini Crackers,Crackers,boxCracker,9.7,0.316
+BTN013,31381468,Back to Nature,Crackers Cheezy,Crackers,boxCracker,13.3,0.353
+BTN014,31381123,Back to Nature,Cracker Rosemary & Olive Oil Stoneground Wheat,Crackers,boxCracker,6.1,0.386
+BTN015,31418010,Back to Nature,Crackers Organic Classic Saltine,Crackers,boxCracker,6.5,0.363
+BTN016,31380881,Back to Nature,Crackers Stoneground Wheat,Crackers,boxCracker,10.4,0.353
+BTN021,819898011094,Back to Nature,Fudge striped cookies,Crackers,boxCookie,10.9,0.362
+BTN022,819898010394,Back to Nature,Double classic creme sandwich cookies,Crackers,boxCookie,13.7,0.331
+BTN023,819898010158,Back to Nature,Rosemary and olive oil stoneground wheat crackers,Crackers,boxCracker,14.2,0.363
+BTN024,819898010141,Back to Nature,Roasted garlic and herb stoneground wheat crackers,Crackers,boxCracker,13.8,0.316
+BTN025,,Back to Nature,White chedda cheezy crackers,Crackers,boxCracker,13.3,0.381
+BTN026,819898010370,Back to Nature,Classic creme sandwich cookies,Crackers,boxCookie,7.0,0.313
+BTN028,819898015252,Back to Nature,Garlic and herb mini seasoned crackers,Crackers,boxCracker,6.9,0.365
+BTN029,983080174567,Back to Nature,Pink himalayan salt flatbread crackers,Crackers,boxCracker,13.6,0.363
+BTN030,819898011025,Back to Nature,Fudge mint cookies,Crackers,boxCookie,11.1,0.347
+BTN031,819898010745,Back to Nature,Chocolate chunk cookies,Crackers,boxCookie,9.1,0.368
+BTN032,,Back to Nature,Hot and spicy cheezy crackers,Crackers,boxCracker,12.8,0.328
+BTN033,819898010226,Back to Nature,Classic round crackers,Crackers,boxCracker,8.4,0.355
+BTN034,,Back to Nature,Classic saltine crackers,Crackers,boxCracker,14.0,0.362
+BTN035,819898010011,Back to Nature,Multi seed rice thin crackers,Crackers,boxCracker,10.1,0.358
+BTN037,,Back to Nature,Almonds Cashews And Pistachios Dry Roasted,Snacks,boxCracker,7.3,0.37
+BTN038,819898010219,Back to Nature,Crispy wheat crackers,Crackers,boxCracker,12.5,0.377
+BTN039,,Back to Nature,Sweet and salty nut mix,Crackers,boxCracker,7.7,0.357
+BTN041,819898015269,Back to Nature,Sour cream and onion style mini seasoned crackers,Crackers,boxCracker,10.8,0.323
+BTN042,081989801314,Back to Nature,Whole Cashews Dry Roasted Sea Salt,Snacks,boxCracker,12.6,0.317
+BTN044,198980120464,Back to Nature,Vanilla Almond Agave Granola,Cereal,cereal10,23.6,0.266
+BTN046,198980102330,Back to Nature,Harvest whole wheat crackers ounces,Snacks,boxCracker,24.2,0.351
+BTN047,198980105782,Back to Nature,Pink himalayan salt multigrain flatbread,Snacks,bagChip5,26.4,0.358
+BTN050,198980149106,Back to Nature,Cheddalicious Cheese Flavored Crackers,Snacks,boxCracker,20.7,0.343
+BTN051,198980143098,Back to Nature,Dipper crisp,Crackers,boxCracker,9.8,0.331
+BTN052,198980120150,Back to Nature,Gluten Free Chocolate Delight Granola,Cereal,cereal10,19.2,0.312
+BTN053,198980100282,Back to Nature,Sesame seed rice thin crackers,Snacks,boxCracker,18.0,0.349
+BTN054,198980102026,Back to Nature,Organic Stoneground Wheat Crackers,Snacks,boxCracker,25.2,0.357
+BTN055,198980121768,Back to Nature,Peanut butter granola clusters,Cereal,cereal10,28.9,0.296
+BTN057,198980106222,Back to Nature,Beef & Barley Soup,Soups,cartonSoup,8.6,0.296
+BTN058,198980141490,Back to Nature,Mini Classic Creme Cookies,Crackers,boxCookie,10.1,0.37
+BTN059,198980186354,Back to Nature,Granola,Cereal,cereal10,27.1,0.283
+BTN060,198980107694,Back to Nature,CRACKED BLACK PEPPER HARVEST WHOLE WHEAT CRACKERS,Crackers,boxCracker,6.8,0.374
+BTN061,592830014871,Back to Nature,Organic Shortbread Cookies,Snacks,boxCookie,28.2,0.349
+CAS001,30729490,Cascadian Farm,Granola Bars Chewy Vanilla Chip,Frozen,fbag8,8.1,0.249
+CAS002,32551556,Cascadian Farm,Chocolate Chip Granola,Frozen,fbag12,11.8,0.285
+CAS003,32554038,Cascadian Farm,Chocolatey Sprinkles Cky Crnch,Frozen,fbag12,9.9,0.306
+CAS004,32551488,Cascadian Farm,Cookies N Creme Granola,Frozen,fbag12,6.9,0.296
+CAS005,31858656,Cascadian Farm,Cinnamon Apple Cereal,Frozen,fbag12,6.9,0.29
+CAS007,31399791,Cascadian Farm,Cereal Organic Vanilla Crisp,Frozen,fbag12,8.5,0.256
+CAS008,26586564,Cascadian Farm,Cereal Organic Cinnamon Crunch Family Size,Frozen,fbag16,8.1,0.278
+CAS009,30683013,Cascadian Farm,Cereal Organic Gluten Free Cookies 'N' Creme Mini,Frozen,fbag12,8.5,0.293
+CAS010,28069171,Cascadian Farm,Ready To Roast Organic,Frozen,fbag8,7.4,0.275
+CAS011,30683198,Cascadian Farm,Cereal Gluten Free Fruitfuls Mini,Frozen,fbag12,7.9,0.26
+CAS012,20855123,Cascadian Farm,Mirepox,Frozen,fbag8,13.1,0.291
+CAS013,30228115,Cascadian Farm,Cereal Organic Cinnamon Oat Clusters,Frozen,fbag16,10.3,0.262
+CAS014,15416223,Cascadian Farm,Cereal With Almonds Honey Oat Crunch,Frozen,fbag16,11.4,0.246
+CAS015,29419616,Cascadian Farm,Granola Cinnamon Raisin Organic,Frozen,fbag12,6.7,0.293
+CAS016,01517040,Cascadian Farm,Gardener'S Blend Organic,Frozen,fveg10,6.3,0.253
+CAS017,29419876,Cascadian Farm,Granola Dark Chocolate Almond,Frozen,fbag12,12.1,0.28
+CAS018,24080781,Cascadian Farm,Cereal Gluten Free Honey Vanilla Crunch,Frozen,fbag8,7.3,0.248
+CAS019,29418053,Cascadian Farm,Granola Cinnamon Apple Organic,Frozen,fbag12,9.8,0.261
+CAS022,14999383,Cascadian Farm,Cereal Graham Crunch,Frozen,fbag8,7.6,0.256
+CAS023,29419531,Cascadian Farm,Granola Organic French Vanilla Almond,Frozen,fbag12,10.0,0.255
+CAS024,03412060,Cascadian Farm,Green Beans Organic Cut,Frozen,fveg10,7.6,0.287
+CAS025,05234806,Cascadian Farm,Blackberries Premium Organic,Frozen,fbag8,11.7,0.283
+CAS027,19124926,Cascadian Farm,Harvest Berries Organic,Frozen,fbag32,12.9,0.284
+CAS028,219085041550,Cascadian Farm,Peas & Carrots Organic,Frozen,fveg10,6.7,0.312
+CAS029,19125183,Cascadian Farm,Mango & Strawberry Blend Organic,Frozen,fbag32,8.5,0.29
+CAS030,02828480,Cascadian Farm,French Fries Crinkle Cut,Frozen,fveg16,8.4,0.257
+CAS031,03443095,Cascadian Farm,Strawberries Organic,Frozen,fbag8,12.0,0.274
+CAS032,19124841,Cascadian Farm,Cherry Berry Blend,Frozen,fbag32,7.0,0.31
+CAS033,29566709,Cascadian Farm,Cereal Gluten Free Brownie Crunch,Frozen,fbag12,12.9,0.285
+CAS034,03309025,Cascadian Farm,Sweet Corn,Frozen,fveg10,9.8,0.309
+CAS035,01905953,Cascadian Farm,Mixed Vegetables Premium Organic,Frozen,fveg16,11.6,0.248
+CAS036,219085041000,Cascadian Farm,California-Style Blend Organic,Frozen,fveg10,9.8,0.312
+CAS037,12360741,Cascadian Farm,Cereal Hearty Morning Fiber,Frozen,fbag16,10.8,0.314
+CAS038,09080959,Cascadian Farm,Blueberries Organic,Frozen,fbag8,10.4,0.293
+CAS039,219084927664,Cascadian Farm,Hash Browns Root Vegetable,Frozen,fveg10,13.0,0.311
+CAS040,18461619,Cascadian Farm,Red Raspberries,Frozen,fbag8,10.1,0.285
+CAS041,01906110,Cascadian Farm,Broccoli Cuts,Frozen,fveg16,7.2,0.279
+CAS042,02426518,Cascadian Farm,Peaches Sliced Premium,Frozen,fveg10,8.5,0.288
+CAS043,05426881,Cascadian Farm,Stirfry Blend Organic Chinese-Style,Frozen,fveg10,11.8,0.251
+CAS044,17025478,Cascadian Farm,Strawberries,Frozen,fbag32,13.1,0.275
+CAS045,31985468,Cascadian Farm,Granola Bars Chewy Chocolate Chip,Frozen,fbag8,6.1,0.294
+CAS046,20345440,Cascadian Farm,Riced Cauliflower Premium Organic,Frozen,fveg10,6.0,0.258
+CAS047,29419951,Cascadian Farm,Granola Oats And Honey,Frozen,fbag12,12.5,0.311
+CAS048,05807871,Cascadian Farm,Cut Spinach Organic,Frozen,fveg10,13.1,0.266
+CAS049,20366223,Cascadian Farm,Cherries Organic Premium,Frozen,fbag32,11.0,0.286
+CAS050,17025393,Cascadian Farm,Blueberries Organic Premium,Frozen,fbag32,8.9,0.266
+CAS051,01905793,Cascadian Farm,Sweet Corn Organic,Frozen,fveg16,11.0,0.292
+CAS052,03402085,Cascadian Farm,Broccoli Florets Premium Organic,Frozen,fveg10,12.3,0.288
+CAS053,12361168,Cascadian Farm,Cereal Organic Fruitful O'S,Frozen,fbag8,5.7,0.301
+CAS054,01905533,Cascadian Farm,Garden Peas Organic,Frozen,fveg16,10.4,0.267
+CAS055,17011273,Cascadian Farm,Cereal Honey Oat Crunch,Frozen,fbag16,8.0,0.307
+CAS056,12361328,Cascadian Farm,Cereal Raisin Bran,Frozen,fbag12,8.7,0.269
+CAS057,06263096,Cascadian Farm,Sweet Peas Organic,Frozen,fveg10,11.5,0.298
+CAS058,12361403,Cascadian Farm,Cereal Organic Honey Nut O'S,Frozen,fbag8,12.4,0.278
+CAS059,12361571,Cascadian Farm,Cereal Organic Purely O'S,Frozen,fbag8,8.1,0.304
+CAS060,219081364486,Cascadian Farm,Cereal Cinnamon Crunch,Cereal,cereal10,11.3,0.292
+CAS061,05633203,Cascadian Farm,Spud Puppies Organic,Frozen,fbag16,10.5,0.266
+CAS062,05365814,Cascadian Farm,Hash Browns Organic,Frozen,fveg16,10.6,0.296
+CAS063,219081238138,Cascadian Farm,Whole Grain & Kernza Wheat Flakes With Honey Oat Clusters,Frozen,fbag8,13.2,0.301
+CAS064,219084903286,Cascadian Farm,Organic Riced Cauliflower,Frozen,bagFrozen,34.4,0.315
+CAS065,31400848,Cascadian Farm,No Added Sugar Mixed Berry Cereal,Cereal,cereal10,24.0,0.312
+CAS066,219081240940,Cascadian Farm,Cocoa Crispy Rice Cereal,Cereal,cereal10,24.6,0.276
+CAS067,219084501482,Cascadian Farm,Organic Berry Vanilla Puffs,Frozen,cereal10,34.4,0.302
+CAS068,219081073944,Cascadian Farm,Organic Vanilla Chip Chewy Granola Bars,Snacks,bagChip12,33.8,0.321
+CAS069,219081233324,Cascadian Farm,Cinnamon Apple Chewy Bars - No added Sugar,Snacks,bagChip12,26.7,0.328
+CAS070,781397106888,Cascadian Farm,Chicken Gyoza Potstickers,Frozen,fbag24,5.7,0.309
+CAS071,219084077536,Cascadian Farm,Organic Sweet & Salty Peanut Pretzel Chewy Granola Bars,Snacks,pouch8,18.5,0.33
+CAS073,29419388,Cascadian Farm,Organic Fruit And Nut Granola,Cereal,cereal10,27.9,0.273
+CAS074,219081281530,Cascadian Farm,No Added Sugar Cherry Cashew Chewy Bars Flavored With Other Natural Flavors,Snacks,pouch6,26.9,0.293
+CAS075,219081266544,Cascadian Farm,Fruity Crispy Rice Cereal,Cereal,cereal10,37.6,0.289
+CAS076,219081266162,Cascadian Farm,Honey Cashew Protein Granola,Cereal,cereal14,34.1,0.264
+CAS077,219084077222,Cascadian Farm,Organic Dark Chocolate Almond Granola,Cereal,cereal10,27.5,0.301
+CAS079,219084779614,Cascadian Farm,Harvest Berries,Frozen,cereal10,35.5,0.273
+CAS080,219081156340,Cascadian Farm,No Sugar Added Cinnamon Apple Granola,Cereal,cereal12,25.8,0.32
+CAS081,219085019702,Cascadian Farm,Organic Crinkle Cut French Fries,Frozen,fveg10,9.0,0.25
+CAS082,29417636,Cascadian Farm,No Added Sugar Blueberry Vanilla Granola,Cereal,cereal10,21.3,0.284
+CAS083,219082500456,Cascadian Farm,Cocoa Almond Protein Granola,Cereal,cereal10,37.0,0.292
+CAS084,219085040188,Cascadian Farm,"Premium organic gardener's blend corn, carrots, peas and green beans",Frozen,bagFrozen,21.2,0.267
+CAS085,29417483,Cascadian Farm,No Sugar Added Coconut Cashew Granola,Cereal,cereal12,38.1,0.278
+CAS086,219084779546,Cascadian Farm,Organic Mango Chunks,Frozen,bagFrozen,27.4,0.329
+CAS087,219084779782,Cascadian Farm,Organic cherry berry blend,Frozen,bagFrozen,33.2,0.312
+CAS088,219081217416,Cascadian Farm,Organic Honey Oat Crunch Cereal,Cereal,cereal10,35.6,0.297
+CAS089,219082467896,Cascadian Farm,Cinnamon Apple Chewy Bar,Snacks,bagChip12,35.2,0.285
+CAS090,000128097906,Cascadian Farm,Oats and Honey,Frozen,cereal10,24.1,0.33
+CAS091,845553001995,Cascadian Farm,Gluten-free fruitful o’s,Frozen,cereal10,33.4,0.27
+CAS092,425630184744,Cascadian Farm,california style blend,Frozen,fveg10,8.7,0.289
+CAS094,219084933504,Cascadian Farm,Organic Blackberries,Frozen,bagFrozen,39.5,0.327
+CAS096,219081297852,Cascadian Farm,Cinnamon Raisin Granola,Frozen,fbag8,8.4,0.313
+CAS097,219085300176,Cascadian Farm,Frozen organic raspberries,Frozen,fbag8,11.8,0.298
+CAS098,219084555560,Cascadian Farm,Cascadian Farm Organic Cinnamon Crunch Cereal,Frozen,fbag8,6.8,0.26
+CAS099,219081199538,Cascadian Farm,"Chocolate Coconut Macaroon Granola, Chocolate Coconut Macaroon",Cereal,cereal10,34.6,0.322
+FD001,042563604400,Field Day,Shampoo Honey Almond,Personal Care,bottle12,25.4,0.31
+FD002,18247398,Field Day,Dishwashing Detergent Sngl Pks,Household,pouch4,36.0,0.264
+FD003,042563604486,Field Day,Shampoo Fragrance Free,Personal Care,bottle12,26.9,0.265
+FD004,07524028,Field Day,Baby Wipes Refill,Canned Goods,wipeStack,25.0,0.248
+FD005,042563603779,Field Day,Dish Detergent Lavender Liquid,Household,bottle24,25.6,0.264
+FD006,042563603793,Field Day,Laundry Detergent Lavender,Household,jug100,31.9,0.263
+FD007,042563603939,Field Day,Cleaner All-Purpose Free & Clear,Household,bottle32,22.6,0.254
+FD008,042563603809,Field Day,Laundry Detergent Free & Clear,Household,jug100,22.9,0.255
+FD009,042563603946,Field Day,Tall Kitchen Trash Bags 13Gal,Household,tp4,25.7,0.294
+FD01,042563600006,Field Day,Organic Canned Black Beans,Canned Goods,can15,17.3,0.278
+FD010,042563603786,Field Day,Dish Detergent Free & Clear Liquid,Household,bottle24,22.8,0.248
+FD011,29704163,Field Day,Dishwashing Detergent Gel Fragrance Free,Household,bottle32,20.4,0.249
+FD012,042563606664,Field Day,Sea Salt Pita Chips,Snacks,bagChip8,31.9,0.278
+FD013,32409260,Field Day,Corn Starch,Canned Goods,bag16,15.7,0.279
+FD014,042563607098,Field Day,Indian Basmati Brown Rice Org,Canned Goods,bag32,36.0,0.281
+FD015,042563607111,Field Day,Diced Fire Roasted Tomatoes,Canned Goods,can15,29.0,0.269
+FD016,32490008,Field Day,Diced Petite Tomatoes,Canned Goods,can15,23.3,0.274
+FD017,042563607135,Field Day,Diced Green Chilies Tomatoes,Canned Goods,can12std,19.9,0.253
+FD018,32493726,Field Day,Yellow Cling Peach Slices,Canned Goods,can15,22.7,0.294
+FD019,32493801,Field Day,Bartlett Pear Slices,Canned Goods,can15,24.3,0.277
+FD02,042563605711,Field Day,Organic Canned Pinto Beans,Canned Goods,can15,30.1,0.248
+FD020,32495478,Field Day,Panko Bread Crumbs,Baking,crumb8,32.0,0.268
+FD022,32495621,Field Day,Original Bread Crumbs,Baking,crumb15,20.7,0.264
+FD024,042563607159,Field Day,Chicken Wild Rice Soup,Soups,cartonSoup,23.4,0.258
+FD025,32520200,Field Day,Tomato Basil Soup,Soups,cartonSoup,23.7,0.303
+FD026,32520385,Field Day,Lentil Soup,Soups,cartonSoup,27.4,0.31
+FD027,32520460,Field Day,Cream Of Mushroom Soup,Soups,cartonSoup,23.1,0.272
+FD028,32686463,Field Day,Paper Napkn White 100% Recyc,Canned Goods,can12std,23.4,0.273
+FD029,042563606459,Field Day,Crushed Red Pepper [UNFI-CARLISLE #3084944],Canned Goods,spice,21.5,0.294
+FD03,042563605728,Field Day,Organic Canned Dark Red Kidney Beans,Canned Goods,can15,24.3,0.273
+FD030,042563606466,Field Day,Ground Nutmeg [UNFI-CARLISLE #3084951],Canned Goods,spice,33.2,0.268
+FD031,042563606473,Field Day,Smoked Paprika [UNFI-CARLISLE #3089257],Canned Goods,spice,36.3,0.293
+FD032,32135435,Field Day,Sweet Potato Fries,Canned Goods,can15,16.5,0.251
+FD033,30797048,Field Day,Gravy Turkey Heat N Serve,Canned Goods,can12std,33.6,0.251
+FD034,30797123,Field Day,Gravy Mushroom Heat N Serve,Canned Goods,can12std,23.5,0.264
+FD036,31363976,Field Day,Pizza Sauce,Pasta Sauce,bottle12,29.7,0.267
+FD037,31410663,Field Day,Cola Sparkling Soda 6/,Beverages,can12std,17.3,0.31
+FD038,31410823,Field Day,Cherry Vanilla Sparkling Soda 6/,Beverages,can12std,25.4,0.297
+FD039,31410908,Field Day,Root Beer Sparkling Soda 6/,Beverages,can12std,35.7,0.31
+FD04,042563605735,Field Day,Organic Canned Garbanzo Beans,Canned Goods,can15,19.3,0.283
+FD041,32144833,Field Day,Sesame Oil Toasted Unrefined,Canned Goods,bottle8,28.9,0.266
+FD042,32144918,Field Day,Sesame Oil Unrefined,Canned Goods,bottle8,32.5,0.269
+FD043,042563606541,Field Day,Pineapple Chunks,Canned Goods,can15,35.1,0.292
+FD045,042563606817,Field Day,Roasted & Unsalted Pistachios,Canned Goods,pouch8,23.0,0.298
+FD046,042563606824,Field Day,Roasted & Salted Pistachios,Canned Goods,pouch8,18.2,0.298
+FD048,042563606893,Field Day,Pumpkin Seeds Unsalted,Canned Goods,pouch12,16.0,0.262
+FD049,042563606787,Field Day,Roasted & Unsalted Almonds,Canned Goods,pouch10,30.7,0.301
+FD05,042563605759,Field Day,Organic Canned Cannellini Beans,Canned Goods,can15,30.0,0.302
+FD050,042563606794,Field Day,Roasted & Salted Almonds,Nuts & Seeds,pouch10,26.0,0.283
+FD052,042563606886,Field Day,Roasted & Unsalted Sunflower Seeds,Canned Goods,pouch10,31.9,0.309
+FD053,042563606862,Field Day,Roasted & Unsalted Cashews,Canned Goods,pouch8,29.3,0.288
+FD054,042563606879,Field Day,Roasted & Salted Cashews,Nuts & Seeds,pouch8,22.2,0.259
+FD055,042563606831,Field Day,Roasted & Unsalted Pistachio Kernels,Canned Goods,pouch8,20.2,0.251
+FD056,31635653,Field Day,Chicken Broth,Soups,cartonSoup,28.2,0.264
+FD058,31635998,Field Day,Beef Broth,Soups,cartonSoup,32.0,0.266
+FD059,31636070,Field Day,Vegetable Broth,Soups,cartonSoup,23.0,0.31
+FD06,042563605742,Field Day,Organic Canned Great Northern Beans,Canned Goods,can15,34.0,0.298
+FD060,042563606626,Field Day,Vegetable Broth Low Sodium,Soups,cartonSoup,29.1,0.309
+FD061,042563606800,Field Day,Walnuts Halves & Pieces,Canned Goods,pouch6,27.4,0.285
+FD062,042563606749,Field Day,Vegetable Oil,Canned Goods,bottle32,24.5,0.284
+FD063,30855038,Field Day,Chocolate Vanilla Sandwich Creme,Cookies,boxCookie,16.4,0.274
+FD064,30855113,Field Day,Vanilla Sandwich Creme,Cookies,boxCookie,22.3,0.289
+FD065,32145090,Field Day,Sunflower Oil,Canned Goods,bag16,33.9,0.29
+FD066,31636230,Field Day,Chicken Stock,Soups,cartonSoup,18.9,0.269
+FD067,32150353,Field Day,Corn Chips Dippers,Snacks,can12std,16.7,0.309
+FD068,042563606435,Field Day,Distilled White Vinegar,Canned Goods,bottle32,16.1,0.299
+FD069,24759861,Field Day,Hand Soap Liq Lavender,Personal Care,bottle12,34.8,0.302
+FD07,042563603632,Field Day,Organic Canned Ranchero Chili Beans,Canned Goods,can15,35.6,0.277
+FD070,24759946,Field Day,Hand Soap Liq Citrus Thy,Personal Care,bottle12,16.5,0.298
+FD071,24761178,Field Day,Conditioner Lavender,Personal Care,bottle12,27.9,0.302
+FD072,24760003,Field Day,Hand Soap Liq Lemgrs Ccn,Personal Care,bottle12,15.9,0.262
+FD073,042563604097,Field Day,Stone Ground Mustard,Canned Goods,bottle8,26.5,0.255
+FD074,24756143,Field Day,Coconut Almonds,Canned Goods,pouch10,26.2,0.301
+FD075,042563604448,Field Day,Shampoo Lavender,Personal Care,bottle12,17.1,0.277
+FD076,042563606152,Field Day,Mustard Dijon,Canned Goods,bottle8,21.8,0.304
+FD077,042563601201,Field Day,Brown Rice Kids Mix Pasta,Pasta,box8,21.0,0.287
+FD078,10531723,Field Day,Brown Rice Fetuccine,Canned Goods,bagChip8,31.2,0.301
+FD079,24921978,Field Day,Clsc Mild Cheddar Mac & Chs,Pasta,pt1,35.1,0.26
+FD08,042563606169,Field Day,Canned Organic Three Bean Blend,Canned Goods,can15,15.7,0.261
+FD080,28911098,Field Day,Portobello Mushroom Pasta Sauce,Pasta Sauce,bottle24,30.0,0.268
+FD081,30300873,Field Day,Black Chia Seeds,Canned Goods,pouch10,30.9,0.274
+FD082,17951036,Field Day,Sparkling Water Lemon,Beverages,water33,35.7,0.273
+FD084,28302711,Field Day,Spicy Arrabbiata Pasta Sauce,Pasta Sauce,bottle24,29.1,0.271
+FD085,17950381,Field Day,Sparkling Water Lime,Beverages,water33,35.0,0.275
+FD086,27387559,Field Day,Baked Classic,Canned Goods,can15,22.7,0.295
+FD088,17950206,Field Day,Sparkling Water,Beverages,water33,31.9,0.301
+FD089,18167191,Field Day,Cinnamon Apple Sauce,Canned Goods,jar24,20.9,0.273
+FD09,042563601102,Field Day,Organic Fat Free Refried Pinto Beans,Canned Goods,can15,21.4,0.264
+FD091,042563605704,Field Day,Crunchy Almond Butter,Canned Goods,jar16,15.6,0.263
+FD092,042563605131,Field Day,Jumbo Red Seedless Raisins,Canned Goods,pouch12,33.4,0.253
+FD093,27387634,Field Day,Great Northern,Canned Goods,can15,20.9,0.252
+FD094,11048190,Field Day,Grade A Maple,Canned Goods,can15,27.9,0.247
+FD095,27387306,Field Day,Red Kidney,Canned Goods,can15,29.3,0.301
+FD096,042563605698,Field Day,Creamy Almond Butter,Canned Goods,jar16,28.2,0.311
+FD098,042563606237,Field Day,Vinegar White Wine,Canned Goods,bottle17,22.6,0.309
+FD10,042563601119,Field Day,Organic Fat Free Refried Black Beans,Canned Goods,can15,29.4,0.254
+FD100,042563604691,Field Day,Organic Indian Basmati White Rice,Rice & Grains,bag32,7.2,0.271
+FD101,042563605841,Field Day,Organic Red Lentils,Rice & Grains,bag16,6.7,0.322
+FD102,042563604738,Field Day,Organic Green Split Peas,Rice & Grains,bag16,11.6,0.295
+FD103,042563606770,Field Day,Organic Raw Almonds,Nuts & Seeds,pouch10,12.9,0.281
+FD105,042563606855,Field Day,Organic Raw Cashews,Nuts & Seeds,pouch8,15.3,0.264
+FD108,042563606848,Field Day,Organic Raw Pecan Halves,Nuts & Seeds,pouch8,8.4,0.301
+FD11,042563605780,Field Day,Organic Classic Baked Beans,Canned Goods,can15,26.5,0.298
+FD110,042563606190,Field Day,Organic Chia Seeds,Nuts & Seeds,pouch12,12.2,0.321
+FD111,042563606206,Field Day,Organic Hemp Hearts,Nuts & Seeds,pouch12,14.8,0.272
+FD112,042563601126,Field Day,Organic Creamy Almond Butter,Nut Butters,jar24,14.9,0.279
+FD114,042563602192,Field Day,Organic Smooth Peanut Butter,Nut Butters,jar24,13.8,0.331
+FD116,042563601164,Field Day,Organic Tahini,Nut Butters,jar24,10.4,0.312
+FD117,042563602062,Field Day,Organic Strawberry Fruit Spread,Preserves,jar13,10.8,0.279
+FD118,042563602055,Field Day,Organic Raspberry Fruit Spread,Preserves,jar13,12.7,0.3
+FD119,042563602079,Field Day,Organic Blueberry Fruit Spread,Preserves,jar13,11.0,0.305
+FD12,042563605209,Field Day,Organic Canned Super Sweet Corn,Canned Goods,can15,30.4,0.314
+FD120,042563606558,Field Day,Organic Tomato Ketchup,Condiments,bottle32,9.3,0.353
+FD121,042563604080,Field Day,Organic Yellow Mustard,Condiments,bottle8,8.4,0.365
+FD123,042563607487,Field Day,Organic Mayonnaise,Condiments,bottle17,13.2,0.304
+FD124,042563607234,Field Day,Organic Ranch Style Dressing,Condiments,bottle12,9.0,0.358
+FD125,042563607265,Field Day,Organic Balsamic Vinaigrette Dressing,Condiments,bottle12,8.9,0.364
+FD126,042563607258,Field Day,Organic Caesar Dressing,Condiments,bottle12,12.3,0.345
+FD127,042563601096,Field Day,Organic Apple Cider Vinegar,Condiments,bottle32,15.3,0.348
+FD128,042563602635,Field Day,Organic Grade A Maple Syrup,Condiments,bottle12,13.3,0.339
+FD129,042563603755,Field Day,Organic Raw Wildflower Honey,Condiments,jar24,10.1,0.324
+FD13,042563600907,Field Day,Organic Canned Fancy Peas,Canned Goods,can15,35.0,0.268
+FD130,042563601300,Field Day,Organic Extra Virgin Olive Oil,Condiments,bottle17,14.3,0.361
+FD131,042563603861,Field Day,Organic Refined Coconut Oil,Condiments,bottle17,7.8,0.35
+FD132,042563606008,Field Day,Organic Apple Juice,Beverages,bottle64,51.4,0.272
+FD133,042563603670,Field Day,Organic Cranberry Juice,Beverages,bottle32,28.7,0.297
+FD134,042563603694,Field Day,Organic Concord Grape Juice,Beverages,bottle32,32.4,0.306
+FD135,042563604998,Field Day,Coconut Water,Beverages,bottle32,44.1,0.283
+FD136,042563603526,Field Day,Lime Flavored Sparkling Water,Beverages,bottle32,31.5,0.322
+FD137,042563601379,Field Day,Non-GMO Cola,Beverages,can12slim,30.8,0.295
+FD138,042563606404,Field Day,Non-GMO Root Beer,Beverages,can12slim,29.4,0.291
+FD139,042563605568,Field Day,Organic Frozen Blueberries,Frozen Fruit,fbag32,8.3,0.277
+FD14,042563601744,Field Day,Organic Canned Cut Green Beans,Canned Goods,can15,24.8,0.275
+FD140,042563605575,Field Day,Organic Frozen Strawberries,Frozen Fruit,fbag32,12.0,0.282
+FD141,042563606244,Field Day,Organic Frozen Crinkle Cut Fries,Frozen Vegetables,fveg24,16.2,0.261
+FD142,042563606251,Field Day,Organic Frozen Shoestring Fries,Frozen Vegetables,fveg24,8.0,0.27
+FD143,042563606268,Field Day,Organic Frozen Shredded Hashbrown,Frozen Vegetables,fveg24,8.2,0.28
+FD144,042563606732,Field Day,Frozen Sweet Potato Fries,Frozen Vegetables,fveg16,10.9,0.255
+FD145,042563605971,Field Day,Organic Wood-Fired Three Cheese Pizza,Frozen Pizza,fbox16,8.5,0.29
+FD146,042563605995,Field Day,Organic Wood-Fired Spinach Feta & Tomato Pizza,Frozen Pizza,fbox12,12.5,0.295
+FD147,042563601942,Field Day,Organic Diced Peaches Fruit Cups,Fruit Cups,cup4,14.1,0.311
+FD148,042563603922,Field Day,Organic Original Applesauce,Fruit Cups,cup4,11.5,0.333
+FD149,042563603830,Field Day,Organic Cinnamon Applesauce,Fruit Cups,cup4,6.6,0.283
+FD15,042563605124,Field Day,Organic Canned Pumpkin,Canned Goods,can15,27.1,0.248
+FD150,042563600617,Field Day,Multi Grain Snack Bar Apple,Snacks,bagChip5,38.4,0.316
+FD151,042563600624,Field Day,Multi Grain Snack Bar Strawberry,Snacks,bagChip5,44.6,0.327
+FD152,042563602680,Field Day,Organic Microwave Popcorn Butter,Snacks,bagChip8,29.0,0.354
+FD153,042563607036,Field Day,Organic Yellow Popping Corn,Snacks,bag32,46.6,0.347
+FD154,042563606916,Field Day,Organic Italian Style Bread Crumbs,Baking,bag16,9.0,0.329
+FD155,042563606909,Field Day,Organic Panko Bread Crumbs,Baking,bagChip8,8.3,0.268
+FD156,042563607371,Field Day,Organic Buttermilk Pancake & Waffle Mix,Baking,box16,8.8,0.281
+FD157,042563601577,Field Day,Cornbread Mix,Baking,box16,6.2,0.293
+FD158,042563605650,Field Day,Organic Hazelnut Spread,Preserves,jar16,5.5,0.286
+FD159,042563601591,Field Day,Organic Black Pepper,Spices,spice,4.4,0.436
+FD16,042563604028,Field Day,Organic Canned Diced Tomato,Canned Goods,can28,21.7,0.3
+FD160,042563603731,Field Day,Organic Cinnamon,Spices,spice,4.7,0.45
+FD162,042563604844,Field Day,Organic Garlic Powder,Spices,spice,4.0,0.398
+FD163,042563604936,Field Day,Organic Cumin,Spices,spice,9.0,0.488
+FD164,042563600846,Field Day,Mediterranean Sea Salt Fine,Spices,spice,4.7,0.484
+FD165,042563606572,Field Day,Himalayan Pink Salt,Spices,spice,10.9,0.427
+FD166,042563606954,Field Day,Paper Towels 1 Roll,Household,pt1,15.5,0.416
+FD167,042563601676,Field Day,Bath Tissue 4 Roll,Household,pt1,7.4,0.382
+FD168,042563607029,Field Day,Paper Napkins 250 ct,Household,napkin,12.8,0.384
+FD169,042563606756,Field Day,Aluminum Foil 50 sq ft,Household,foil,5.4,0.366
+FD17,042563603991,Field Day,Organic Canned Crushed Tomato with Basil,Canned Goods,can28,33.2,0.293
+FD170,042563606220,Field Day,Vinegar Red Wine,Canned Goods,bottle17,35.9,0.258
+FD171,16303751,Field Day,Blueberry,Canned Goods,can15,35.6,0.247
+FD173,042563604813,Field Day,Curry Powder [UNFI-CARLISLE #2520559],Canned Goods,spice,29.6,0.267
+FD174,042563606183,Field Day,Oil Avocado Cooking Spray,Canned Goods,bottle5,28.0,0.295
+FD175,042563604943,Field Day,Ginger Ground [UNFI-CARLISLE #2520682],Canned Goods,spice,26.7,0.252
+FD176,042563604899,Field Day,Coriander [UNFI-CARLISLE #2520633],Canned Goods,spice,26.7,0.265
+FD177,12348558,Field Day,Light Butter 12/,Canned Goods,can5,32.7,0.263
+FD178,042563604752,Field Day,Light Red Kidney Beans,Canned Goods,can15,21.7,0.261
+FD18,042563604035,Field Day,Organic Canned Tomato Sauce,Canned Goods,bottle17,19.8,0.311
+FD181,17920353,Field Day,Coconut Oil Cooking Spray,Canned Goods,bottle5,30.6,0.3
+FD182,042563604875,Field Day,Oregano [UNFI-CARLISLE #2520617],Canned Goods,spice,19.7,0.301
+FD183,042563603601,Field Day,Canola Oil Cooking Spray,Canned Goods,bottle5,24.6,0.281
+FD184,042563604950,Field Day,Cinnamon [UNFI-CARLISLE #2520690],Canned Goods,spice,18.2,0.282
+FD185,10199008,Field Day,Diced Pears 6/,Canned Goods,can5,26.3,0.291
+FD186,042563605896,Field Day,Pepper Black Ground [UNFI-CARLISLE #2826360],Canned Goods,spice,36.2,0.249
+FD187,042563604905,Field Day,Cayenne Pepper [UNFI-CARLISLE #2520641],Canned Goods,spice,16.5,0.259
+FD188,042563604868,Field Day,Turmeric Ground [UNFI-CARLISLE #2520609],Canned Goods,spice,17.6,0.306
+FD189,042563603366,Field Day,Instant Oatmeal Variety Pack,Canned Goods,bagChip8,34.4,0.294
+FD19,042563604042,Field Day,Organic Canned Tomato Paste,Canned Goods,can5,27.0,0.253
+FD190,042563604837,Field Day,Chili Powder [UNFI-CARLISLE #2520575],Canned Goods,spice,35.0,0.281
+FD191,17773744,Field Day,Instant Oatmeal Original,Canned Goods,bagChip8,24.1,0.306
+FD192,10198926,Field Day,Diced Peaches & Pears 6/,Canned Goods,can5,32.0,0.282
+FD196,25884401,Field Day,Ground Coffee - Sumatra,Canned Goods,can12std,18.3,0.247
+FD199,042563604820,Field Day,Onion Powder [UNFI-CARLISLE #2520567],Canned Goods,spice,34.4,0.254
+FD20,042563604004,Field Day,Organic Canned Diced Tomato No Salt,Canned Goods,bag16,29.8,0.264
+FD200,042563600839,Field Day,Sea Salt Mediterranean Coarse,Canned Goods,bag24,18.5,0.269
+FD201,25954036,Field Day,Dried Sweetened Cranberries,Canned Goods,can5,16.5,0.29
+FD203,05800018,Field Day,Sweet Peas,Canned Goods,can15,31.5,0.253
+FD205,17773829,Field Day,Instant Oatmeal Maple Brn Sugar,Canned Goods,bagChip8,24.0,0.275
+FD206,25372984,Field Day,Classic Sweet Relish,Canned Goods,can15,34.3,0.29
+FD207,10531648,Field Day,Brown Rice Elbow,Canned Goods,bagChip8,26.9,0.287
+FD208,30287761,Field Day,Shredded Has Browns,Canned Goods,can28,35.5,0.299
+FD209,26543901,Field Day,Turbinado Sugar,Canned Goods,bag24,22.7,0.268
+FD21,042563604103,Field Day,Canned Tuna Wild Caught Chunk Light Skipjack Salted,Canned Goods,can5,15.8,0.31
+FD210,25801576,Field Day,Flakes Coconut Unsweetened,Canned Goods,can5,18.7,0.314
+FD211,25347661,Field Day,Black Beans,Canned Goods,can15,29.1,0.303
+FD212,17100526,Field Day,White Cheddar Mac & Cheese,Pasta,can5,26.0,0.282
+FD213,10198841,Field Day,Diced Peaches 6/,Canned Goods,can5,16.9,0.261
+FD214,08529053,Field Day,Jalapeno Lime Hot,Canned Goods,can15,35.2,0.265
+FD215,11912125,Field Day,Blueberry Fruit & Grain 6/,Canned Goods,bagPop3,30.4,0.283
+FD216,25884166,Field Day,Ground Coffee - Columbian,Canned Goods,can12std,33.0,0.302
+FD217,11910558,Field Day,Apple Cinnamon Fruit & Grain 6/,Canned Goods,spice,20.5,0.292
+FD219,05888061,Field Day,Black Refried Vegetarian,Canned Goods,can15,24.3,0.276
+FD22,042563604134,Field Day,Canned Tuna Wild Caught Albacore No Salt,Canned Goods,can5,23.5,0.261
+FD221,12348305,Field Day,Butter 12/,Canned Goods,can5,17.6,0.295
+FD223,16303911,Field Day,Mixed Berry,Canned Goods,can15,29.8,0.3
+FD226,30287686,Field Day,Shoestring Cut Fries,Canned Goods,can28,20.5,0.307
+FD228,29716876,Field Day,3 Bean Blend Kidny Pinto Black,Canned Goods,can15,20.1,0.283
+FD229,16299894,Field Day,Raspberry,Canned Goods,can15,23.2,0.298
+FD23,042563606275,Field Day,Wild Pink Salmon Salted,Canned Goods,can5,25.9,0.28
+FD230,17951371,Field Day,Sparkling Water Berry 4/,Beverages,can12std,32.1,0.254
+FD231,17100786,Field Day,Mild Cheddar Mac & Cheese,Pasta,can5,31.6,0.286
+FD234,11912385,Field Day,Mixed Berry Fruit & Grain 6/,Canned Goods,bagPop3,19.1,0.283
+FD235,30298576,Field Day,Smooth & Unsalted Tahini,Canned Goods,bag16,18.7,0.269
+FD236,17951456,Field Day,Sparkling Water Orange 4/,Beverages,can12std,23.5,0.288
+FD237,03412978,Field Day,Green Beans Cut,Canned Goods,can15,18.8,0.266
+FD24,042563606282,Field Day,Wild Pink Salmon Unsalted,Canned Goods,can5,35.5,0.286
+FD240,25347418,Field Day,Lentils,Canned Goods,bag16,36.3,0.307
+FD241,17920278,Field Day,Evoo Cooking Spray,Canned Goods,bottle5,18.1,0.288
+FD242,05887569,Field Day,Vegetarian Refried,Canned Goods,can15,34.4,0.306
+FD244,16303676,Field Day,Strawberry,Canned Goods,can15,17.3,0.295
+FD245,06446093,Field Day,Linguine Traditional,Canned Goods,can15,18.7,0.308
+FD246,28491569,Field Day,Coconut Cream,Canned Goods,can15,35.8,0.263
+FD247,12788118,Field Day,Natural Baked House,Canned Goods,can15,29.4,0.258
+FD249,24693103,Field Day,Cereal Honey Nut O S,Canned Goods,can15,24.1,0.262
+FD25,042563606589,Field Day,Organic Chicken Broth,Soups,cartonSoup,24.1,0.247
+FD250,28098614,Field Day,Gf Almond Flour,Canned Goods,bag16,25.0,0.268
+FD251,17951111,Field Day,Sparkling Water Grapefruit 4/,Beverages,can12std,24.2,0.299
+FD252,042563604110,Field Day,Skipjack Tuna Chunk Light Salt,Canned Goods,can5,31.2,0.288
+FD253,06451011,Field Day,Capellini Angel Hair,Canned Goods,can15,22.9,0.25
+FD254,11911968,Field Day,Strawberry Fruit & Grain 6/,Canned Goods,bagPop3,23.7,0.27
+FD255,18818123,Field Day,Crushed Tomatoes W/Basil,Canned Goods,can28,35.4,0.263
+FD256,01517538,Field Day,Stoneground Wheat,Canned Goods,can12std,29.5,0.29
+FD257,042563603724,Field Day,Granola Vanilla Blueberry,Canned Goods,can12std,34.2,0.261
+FD258,042563605087,Field Day,Powdered Sugar,Canned Goods,bag16,33.9,0.295
+FD259,29183326,Field Day,Roasted Vegetables Pizza,Canned Goods,can15,35.9,0.312
+FD26,042563606596,Field Day,Organic Chicken Broth Low Sodium,Soups,cartonSoup,20.8,0.285
+FD260,18165869,Field Day,Original Apple Sauce 18/,Canned Goods,jar4,18.4,0.283
+FD261,29183401,Field Day,Feta Tomato And Spinach Pizza,Canned Goods,can12std,24.5,0.27
+FD262,12787388,Field Day,Toasted Wheat Squares,Canned Goods,can5,31.6,0.254
+FD263,042563603854,Field Day,Expeller Pressed Coconut Oil,Canned Goods,bottle12,35.6,0.251
+FD264,16300781,Field Day,Toasted O S Wg,Canned Goods,can15,27.8,0.275
+FD265,06459291,Field Day,Penne Rigate Traditional,Canned Goods,can15,25.6,0.304
+FD266,25797534,Field Day,Vanilla Extract,Canned Goods,bottle2,26.7,0.269
+FD269,042563603588,Field Day,Light Unsweetened Coconut Milk,Canned Goods,can15,34.3,0.305
+FD27,042563606602,Field Day,Organic Beef Broth,Soups,cartonSoup,21.8,0.274
+FD271,06437756,Field Day,Elbow Macaroni Traditional,Canned Goods,can15,18.3,0.273
+FD273,29183241,Field Day,3 Cheese Pizza,Canned Goods,can12std,23.5,0.288
+FD274,042563605070,Field Day,Light Brown Sugar,Canned Goods,bag24,31.6,0.277
+FD275,23365438,Field Day,Unrefined Cnut Oil/Cold Pressd,Canned Goods,bottle12,36.2,0.262
+FD276,042563600884,Field Day,Roasted Garlic,Canned Goods,can15,28.0,0.257
+FD277,29008353,Field Day,Mini Rod Pretzels,Canned Goods,can12std,31.0,0.285
+FD278,32594706,Field Day,Cranberry,Canned Goods,can28,24.4,0.26
+FD28,042563606619,Field Day,Organic Vegetable Broth,Soups,cartonSoup,35.5,0.298
+FD280,10532713,Field Day,Olives Green Pitted Med Ripe,Canned Goods,jar8,31.6,0.313
+FD281,20420260,Field Day,Skipjack Tuna Chunklight No Salt,Canned Goods,can5,19.4,0.29
+FD282,042563603717,Field Day,Granola Honey Oat,Canned Goods,bagChip8,28.1,0.278
+FD284,28302551,Field Day,Marinara Pasta Sauce,Pasta Sauce,bottle24,16.9,0.268
+FD285,06441203,Field Day,Spaghetti Traditional,Canned Goods,can15,28.6,0.27
+FD286,20420758,Field Day,Skip White Albacore Tuna Salt,Canned Goods,can5,26.8,0.273
+FD288,06459031,Field Day,Fusilli Traditional,Canned Goods,can15,34.9,0.292
+FD289,27387221,Field Day,Pinto,Canned Goods,can15,21.5,0.264
+FD29,042563606633,Field Day,Organic Chicken Stock,Soups,cartonSoup,33.2,0.303
+FD292,042563604714,Field Day,Long Grain White Rice,Canned Goods,bag32,23.8,0.307
+FD293,042563601997,Field Day,Black Sliced Ripe,Canned Goods,can5,28.0,0.271
+FD294,28302223,Field Day,Tomato Basil Pasta Sauce,Pasta Sauce,bottle24,19.4,0.302
+FD295,29069231,Field Day,Avocado Oil Refined,Canned Goods,bottle17,32.3,0.284
+FD296,25908183,Field Day,Sweet Corn Whole Kernel,Canned Goods,can15,34.2,0.28
+FD298,10532485,Field Day,Olives Black Pitted Medium Ripe,Canned Goods,jar8,16.1,0.305
+FD299,20420918,Field Day,Skip White Albacore Tuna No Salt,Canned Goods,can5,28.8,0.299
+FD30,042563606640,Field Day,Organic Chicken Bone Broth,Soups,cartonSoup,25.2,0.287
+FD300,01829983,Field Day,Water,Canned Goods,can5,34.3,0.266
+FD301,18049398,Field Day,Raw Wildflower Honey Sqz Bottle,Canned Goods,can12std,17.0,0.306
+FD302,25193046,Field Day,Blue Corn,Canned Goods,can12std,35.8,0.263
+FD304,25193121,Field Day,Yellow Corn,Canned Goods,can12std,22.5,0.276
+FD306,26304816,Field Day,Cane Sugar,Canned Goods,bag24,20.6,0.304
+FD307,28531258,Field Day,Apple Juice,Canned Goods,can66,25.9,0.285
+FD309,01829648,Field Day,Golden Round,Canned Goods,can12std,20.4,0.27
+FD31,042563607142,Field Day,Organic Chicken Noodle Soup,Soups,cartonSoup,28.7,0.291
+FD310,18166934,Field Day,Original Apple Sauce,Canned Goods,jar24,32.3,0.254
+FD311,25794496,Field Day,Pure Pumpkin,Canned Goods,can15,20.2,0.282
+FD312,27578704,Field Day,Strawberries,Canned Goods,can28,24.3,0.291
+FD313,17857161,Field Day,Canola,Canned Goods,bottle32,19.2,0.289
+FD314,27387719,Field Day,Cannellini,Canned Goods,can15,24.2,0.292
+FD315,042563603571,Field Day,Classic Unsweetened Coconut Milk,Canned Goods,can15,16.3,0.299
+FD316,27578629,Field Day,Blueberries,Canned Goods,can28,35.2,0.252
+FD317,27387481,Field Day,Garbanzo,Canned Goods,can15,34.6,0.283
+FD318,05885664,Field Day,Black,Canned Goods,can15,29.3,0.252
+FD33,042563600334,Field Day,Organic Lentil Soup,Soups,cartonSoup,20.1,0.256
+FD34,042563600341,Field Day,Organic Spaghetti Pasta,Pasta,box16,16.6,0.282
+FD35,042563600112,Field Day,Organic Penne Rigate Pasta,Pasta,box16,13.7,0.278
+FD36,042563600105,Field Day,Organic Fusilli Pasta,Pasta,box16,7.8,0.293
+FD37,042563600051,Field Day,Organic Elbow Pasta,Pasta,box16,16.7,0.271
+FD38,042563600389,Field Day,Organic Linguine Pasta,Pasta,box16,7.1,0.28
+FD39,042563600099,Field Day,Organic Capellini Angel Hair Pasta,Pasta,box16,15.5,0.265
+FD40,042563601140,Field Day,Organic GF Brown Rice Spaghetti,Pasta,box14,10.1,0.318
+FD41,042563601188,Field Day,Organic GF Brown Rice Penne,Pasta,box14,16.1,0.304
+FD42,042563601171,Field Day,Organic GF Brown Rice Fusilli,Pasta,box14,15.9,0.323
+FD43,042563601195,Field Day,Organic GF Brown Rice Elbow Pasta,Pasta,box14,7.6,0.269
+FD44,042563603106,Field Day,Organic GF Brown Rice & Quinoa Spaghetti,Pasta,box14,16.0,0.267
+FD45,042563602994,Field Day,Organic Mild Cheddar Macaroni & Cheese,Pasta,box6,6.6,0.265
+FD46,042563602987,Field Day,Organic White Cheddar Macaroni & Cheese,Pasta,box6,11.9,0.284
+FD47,042563603007,Field Day,Organic Mild Cheddar Shells & Cheese,Pasta,box14,13.9,0.268
+FD48,042563605933,Field Day,Organic Marinara Sauce,Pasta Sauce,bottle24,11.3,0.321
+FD49,042563605926,Field Day,Organic Roasted Garlic Sauce,Pasta Sauce,bottle24,17.4,0.352
+FD50,042563605919,Field Day,Organic Italian Herb Sauce,Pasta Sauce,bottle24,17.8,0.284
+FD51,042563605902,Field Day,Organic GF Tomato Basil Sauce,Pasta Sauce,bottle24,13.1,0.311
+FD52,042563605964,Field Day,Organic GF Spicy Arrabbiata Sauce,Pasta Sauce,bottle24,14.1,0.316
+FD53,042563606565,Field Day,Organic GF Pizza Sauce,Pasta Sauce,bottle17,14.3,0.288
+FD54,042563603250,Field Day,Organic Double Fire Roasted Salsa,Salsa,jar24,13.4,0.37
+FD55,042563603243,Field Day,Organic Black Bean & Corn Salsa,Salsa,jar24,21.9,0.354
+FD56,042563600860,Field Day,Organic Tomato Cilantro Salsa,Salsa,jar24,24.1,0.338
+FD57,042563600853,Field Day,Organic Garlic Cilantro Salsa,Salsa,jar24,24.4,0.349
+FD58,042563600877,Field Day,Organic Jalapeno Lime Salsa,Salsa,jar24,20.3,0.324
+FD59,042563604622,Field Day,Organic Blue Corn Tortilla Chips,Snacks,bagChip12,28.5,0.304
+FD60,042563604639,Field Day,Organic Yellow Corn Tortilla Chips,Snacks,bagChip12,25.7,0.332
+FD61,042563606688,Field Day,Organic Corn Chip Scoops,Snacks,bagChip12,41.0,0.356
+FD62,042563606671,Field Day,Sea Salt Veggie Straws,Snacks,bagChip8,24.3,0.335
+FD64,042563606022,Field Day,Peanut Butter Filled Pretzels,Snacks,jar16,31.9,0.343
+FD66,042563600655,Field Day,Organic Mini Twist Pretzels,Snacks,bag9,27.8,0.331
+FD67,042563600679,Field Day,Organic Skinny Stick Pretzels,Snacks,bag9,26.9,0.344
+FD68,042563600686,Field Day,Organic Mini Rod Pretzels,Snacks,bag9,35.3,0.301
+FD69,042563600204,Field Day,Organic Golden Round Crackers,Crackers,boxCracker,23.3,0.33
+FD70,042563602666,Field Day,Organic Toasted Wheat Square Crackers,Crackers,boxCracker,10.9,0.336
+FD71,042563600228,Field Day,Bite Sized Cracked Wheat Crackers,Crackers,boxCracker,18.2,0.339
+FD72,042563600211,Field Day,Traditional Water Crackers,Crackers,boxCracker,15.7,0.311
+FD73,042563602673,Field Day,Baked House Crackers,Crackers,box16,20.5,0.33
+FD74,042563606060,Field Day,Saltine Crackers,Crackers,box16,12.1,0.324
+FD75,042563606497,Field Day,Non-GMO Vanilla Creme Cookies,Cookies,boxCookie,17.9,0.348
+FD76,042563606480,Field Day,Non-GMO Chocolate Vanilla Creme Cookies,Cookies,boxCookie,13.5,0.36
+FD77,042563607470,Field Day,Maple Creme Sandwich Cookies,Cookies,boxCookie,9.8,0.323
+FD78,042563606503,Field Day,Organic Vanilla Animal Cookies,Cookies,boxCookie,15.1,0.366
+FD79,042563606510,Field Day,Organic Chocolate Animal Cookies,Cookies,boxCookie,17.7,0.348
+FD80,042563607401,Field Day,Organic Raisin Bran Cereal,Cereal,cereal15,25.2,0.285
+FD81,042563607432,Field Day,Organic Corn Flakes Cereal,Cereal,cereal12,13.4,0.299
+FD82,042563600822,Field Day,Organic Frosted Flakes Cereal,Cereal,cereal15,21.6,0.291
+FD83,042563607418,Field Day,Organic Bran Flakes Cereal,Cereal,cereal12,22.6,0.333
+FD84,042563602871,Field Day,Organic Toasted O's Whole Grain Cereal,Cereal,cereal15,15.1,0.333
+FD85,042563607425,Field Day,Organic Cinnamon Toast Cereal,Cereal,cereal10,15.4,0.269
+FD86,042563602888,Field Day,Whole Grain Honey Nut O's Cereal,Cereal,cereal15,15.5,0.282
+FD87,042563603397,Field Day,Organic GF Instant Oatmeal Maple Brown Sugar,Cereal,cereal10,15.7,0.269
+FD88,042563603373,Field Day,Organic GF Instant Oatmeal Apple Cinnamon,Cereal,cereal10,13.2,0.309
+FD89,042563605100,Field Day,Organic All Purpose Flour,Baking,flour5,5.7,0.312
+FD90,042563605834,Field Day,Organic Whole Wheat Flour,Baking,flour5,10.4,0.306
+FD91,042563605827,Field Day,Gluten Free Almond Flour,Baking,bag16,6.7,0.306
+FD92,042563605117,Field Day,Organic Coconut Flour,Baking,bag16,7.7,0.268
+FD93,042563605056,Field Day,Organic Coconut Sugar,Baking,bag16,6.6,0.336
+FD94,042563606930,Field Day,Organic Semi Sweet Chocolate Chips,Baking,bagChip8,7.1,0.328
+FD95,042563605049,Field Day,Organic Raw Cane Sugar,Baking,bag24,12.7,0.285
+FD96,042563605858,Field Day,Baking Soda,Baking,box16,11.2,0.299
+FD97,042563605865,Field Day,Baking Powder,Baking,bagChip8,7.1,0.272
+FD98,042563604707,Field Day,Organic Brown Long Grain Rice,Rice & Grains,bag32,8.1,0.32
+FD99,042563604684,Field Day,Organic Thai Jasmine White Rice,Rice & Grains,bag32,8.8,0.313
+FLA001,936150020912,Flackers,Flackers Organic Flax Seed Crackers - Sea Salt,Snacks,boxCracker,18.5,0.324
+FLA002,000169219282,Flackers,Flax Seed plant-based organic crackers,Crackers,boxCracker,6.7,0.342
+FLA003,000533244360,Flackers,Flax Seed Sea Salt plant-based organic crackers,Crackers,boxCracker,7.8,0.327
+GAP1,00000116,Gap,1 in Gap,Spacer,gap1,0.0,0.0
+GAP2,00000123,Gap,2 in Gap,Spacer,gap2,0.0,0.0
+GAP4,00000130,Gap,4 in Gap,Spacer,gap4,0.0,0.0
+HUM001,28294634,Humble Chips,Potato Chips Creamy Dill,Snacks,bagChip5,15.3,0.342
+HUM002,28294559,Humble Chips,Potato Chips Smokey Bbq,Snacks,bagChip5,14.7,0.287
+HUM003,28294221,Humble Chips,Potato Chips Original,Snacks,bagChip5,10.9,0.337
+HUM004,31420983,Humble Chips,The Humble Seed Grain Free Everything Crackers,Snacks,boxCracker,10.4,0.303
+HUM005,31420808,Humble Chips,The Humble Seed Crackers Grain Free Garlic Herb,Snacks,boxCracker,11.5,0.34
+HUM006,31420723,Humble Chips,The Humble Seed Cracker Grain Free Sea Salt,Snacks,boxCracker,20.8,0.306
+HUM007,858514006014,Humble Brands,Brands Mountain Lavender [UNFI-CARLISLE #2926293],Personal Care,bagPop3,14.4,0.305
+KA001,30680203,King Arthur,Pretzel Bites Mix Kit Soft & Chewy,Baking,box16,5.8,0.273
+KA002,29521661,King Arthur,Pizza Flour Gluten Free,Baking,bag32,8.9,0.273
+KA003,26247328,King Arthur,Rye Flour Organic Classic Medium,Baking,flour2,2.7,0.323
+KA004,02724430,King Arthur,All-Purpose Flour Unbleached,Baking,flour10,7.2,0.322
+KA005,05016273,King Arthur,Flour Whole Wheat Golden Wheat,Baking,flour5,3.8,0.327
+KA006,27087589,King Arthur,Pancake Mix Buttermilk,Baking,box16,4.0,0.296
+KA007,11268468,King Arthur,Cake Mix Gluten Free Classic Yellow,Baking,box20,7.7,0.305
+KA008,03396148,King Arthur,Muffin Mix Gluten Free,Baking,box16,3.2,0.33
+KA01,042563300012,King Arthur,All-Purpose Flour,Baking,flour5,7.8,0.319
+KA010,03392188,King Arthur,Cookie Mix Gluten Free,Baking,box16,6.5,0.297
+KA011,08642646,King Arthur,Cake Flour Unbleached & Unenriched,Baking,bag32,7.3,0.324
+KA013,25964684,King Arthur,Flour 00 Pizza Neapolitan-Style,Baking,flour2,7.8,0.27
+KA014,05016433,King Arthur,Whole Wheat Flour 100% Whole Grain,Baking,flour5,8.1,0.285
+KA015,18295894,King Arthur,Flour Gluten-Free Measure For Measure,Baking,flour2,4.5,0.307
+KA016,05460519,King Arthur,All-Purpose Flour Organic Unbleached,Baking,bag32,3.4,0.302
+KA017,03397473,King Arthur,Pancake Mix Gluten Free Classic,Baking,box14,8.8,0.265
+KA018,03395981,King Arthur,Brownie Mix Gluten Free Ultimate Fudge,Baking,box16,3.6,0.268
+KA019,09596191,King Arthur,Bread Flour Unbleached Organic,Baking,flour5,3.8,0.287
+KA020,05015443,King Arthur,Bread Flour Unbleached,Baking,flour5,3.1,0.268
+KA03,042563300036,King Arthur,Whole Wheat Flour,Baking,flour5,6.8,0.304
+KA04,042563300043,King Arthur,White Whole Wheat Flour,Baking,flour5,5.1,0.326
+KA05,042563300050,King Arthur,Self-Rising Flour,Baking,flour5,6.7,0.28
+KA06,042563300067,King Arthur,Organic All-Purpose Flour,Baking,flour5,6.5,0.293
+KA07,042563300074,King Arthur,Organic Bread Flour,Baking,flour5,5.3,0.275
+KA08,042563300081,King Arthur,00 Pizza Flour,Baking,flour5,6.5,0.287
+KA09,042563300098,King Arthur,Semolina Flour,Baking,flour5,6.2,0.335
+KA10,042563300104,King Arthur,Pumpernickel Flour,Baking,bag32,4.0,0.279
+KA11,042563300111,King Arthur,Rye Flour,Baking,bag32,8.9,0.329
+KA12,042563300128,King Arthur,Potato Flour,Baking,bag32,6.0,0.265
+KA13,042563300135,King Arthur,Gluten Free All-Purpose Flour,Baking,bag32,6.6,0.311
+KA15,042563300159,King Arthur,Almond Flour,Baking,bag16,8.2,0.278
+KA16,042563300166,King Arthur,Coconut Flour,Baking,bag16,6.0,0.294
+KA17,042563300173,King Arthur,Bread Crumbs,Baking,bag16,8.4,0.299
+KA18,042563300180,King Arthur,Panko Bread Crumbs,Baking,bagChip8,7.5,0.321
+KA19,042563300197,King Arthur,Buttermilk Biscuit Mix,Baking,box16,3.7,0.268
+KA20,042563300203,King Arthur,Gluten Free Cornbread & Muffin Mix,Baking,box16,4.0,0.28
+KA21,042563300210,King Arthur,Gluten Free Bread & Pizza Mix,Baking,box16,5.8,0.304
+KA22,042563300227,King Arthur,All-Purpose Baking Mix,Baking,box20,8.9,0.295
+KA23,042563300234,King Arthur,Diner-Style Pancake & Waffle Mix,Baking,box16,3.6,0.271
+KA24,042563300241,King Arthur,Fudge Brownie Mix,Baking,box16,8.5,0.32
+KA25,042563300258,King Arthur,Blondie Mix,Baking,box16,4.1,0.279
+KA26,042563300265,King Arthur,Lemon Bar Mix,Baking,box16,7.9,0.279
+KA27,042563300272,King Arthur,Scone Mix,Baking,box14,3.2,0.267
+KA28,03393666,King Arthur,Gluten Free Chocolate Cake Mix,Baking,box16,5.7,0.334
+KA29,042563300296,King Arthur,Gluten Free Vanilla Cake Mix,Baking,box16,8.4,0.309
+KA30,042563300302,King Arthur,Gluten Free Pie Crust Mix,Baking,box14,4.3,0.329
+KA31,042563300319,King Arthur,Bread & Pizza Flour Blend,Baking,flour5,8.4,0.322
+KA32,042563300326,King Arthur,Organic Sprouted Wheat Flour,Baking,bag32,7.5,0.327
+KET001,31004763,Kettle & Fire,Kettle & Fire Vegetable Broth Low Sodium,Soups,cartonSoup,29.9,0.345
+KET002,31003858,Kettle & Fire,Kettle & Fire Broth Organic Vegetable,Soups,cartonSoup,33.9,0.338
+KET003,31004015,Kettle & Fire,Kettle & Fire Beef Broth Low Sodium,Soups,cartonSoup,23.7,0.317
+KET004,31004350,Kettle & Fire,Kettle & Fire Chicken Broth Low Sodium,Soups,cartonSoup,36.0,0.308
+KET005,31003285,Kettle & Fire,Kettle & Fire Broth Beef,Soups,cartonSoup,20.9,0.334
+KET006,31003773,Kettle & Fire,Kettle & Fire Broth Organic Chicken,Soups,cartonSoup,20.1,0.351
+KET007,31002035,Kettle & Fire,Kettle & Fire Bone Broth Classic Chicken,Soups,cartonSoup,17.2,0.291
+KET008,31001878,Kettle & Fire,Kettle & Fire Bone Broth Classic Beef,Soups,cartonSoup,18.3,0.292
+KET009,31569736,Kettle Chips,Kettle Air Fried Texas BBQ Chips,Snacks,bagChip5,30.9,0.318
+KET010,31604215,Kettle Chips,Kettle Chips 3 Flavour Variety Pack,Snacks,bagChip5,32.3,0.336
+KET011,31674003,Kettle & Fire,Kettle & Fire Maui Venison Bone Broth,Soups,cartonSoup,20.1,0.321
+KET012,32582666,Kettle Chips,Kettle Smoky Buffalo Potato Chips,Snacks,bagChip8,24.7,0.328
+KET013,32578218,Kettle Chips,Kettle Spicy Kimchi Potato Chips,Snacks,bagChip5,29.3,0.353
+KET014,31604130,Kettle Chips,Kettle Special Sauce Chips,Snacks,bagChip5,34.0,0.347
+KET015,31604055,Kettle Chips,Kettle Apple Cider Vinegar Chips,Snacks,bagChip5,29.8,0.313
+KET016,31603973,Kettle Chips,Kettle Sea Salt Chips,Snacks,bagChip5,20.0,0.354
+KET017,30611733,Kettle & Fire,Kettle & Fire Bone Broth Reduced Sodium Classic Beef,Soups,cartonSoup,22.4,0.331
+KET018,30611818,Kettle & Fire,Kettle & Fire Bone Broth Organic Reduced Sodium Classic Chicken,Soups,cartonSoup,31.9,0.329
+KET019,30136793,Uglies,Uglies Kettle Potato Chips Sweet Potato Chips,Snacks,bagChip5,25.1,0.335
+KET020,24524568,Cape Cod,Cape Cod Potato Chips Kettle Cooked Original,Snacks,bagChip5,23.8,0.31
+KET021,20228798,Angie's,Angies Kettle Corn Sweet & Salty 6 Snack Bags 4/,Snacks,bagPop3,18.3,0.315
+KET022,31938440,Popcorners,Popcorners Kettle Corn,Snacks,bagChip5,18.6,0.35
+KET023,05826018,Good Health,Good Health Kettle Chips Olive Oil Rosemary,Snacks,bagChip5,26.4,0.318
+KET024,05824786,Good Health,Good Health Kettle Chips Olive Oil Sea Salt,Snacks,bagChip5,17.7,0.316
+KET025,25054446,Kettle Chips,Kettle Parmesan Garlic Potato Chips,Snacks,bagChip5,18.9,0.306
+KET027,22530608,Uglies,Uglies Potato Chips Kettle Cooked Salt & Vinegar,Snacks,bagChip5,23.4,0.357
+KET028,22530455,Uglies,Uglies Kettle Potato Chips Bar-B-Que Flavored,Snacks,bagChip5,20.1,0.311
+KET029,25824506,Kettle & Fire,Kettle & Fire Bone Broth Keto Organic Butter Chicken,Soups,cartonSoup,29.8,0.344
+KET030,04035848,Good Health,Good Health Kettle Chips Avocado Oil Lime Ranch,Snacks,bagChip5,33.6,0.304
+KET031,27402801,Kettle & Fire,Kettle & Fire Bone Broth Chicken,Soups,cartonSoup,23.6,0.286
+KET032,27402726,Kettle & Fire,Kettle & Fire Bone Broth Beef,Soups,cartonSoup,19.7,0.344
+KET033,22530370,Uglies,Uglies Kettle Potato Chips Sea Salt,Snacks,bagChip5,31.4,0.347
+KET035,27118283,Kettle Chips,Kettle Truffle Oil & Sea Salt Krinkle Cut Chips,Snacks,bagChip5,24.9,0.283
+KET036,29169719,Kettle Chips,Kettle Air Fried Himalayan Salt Chips,Snacks,bagChip5,23.7,0.356
+KET038,27815656,Jackson's,Jacksons Sweet Potato Chips Carolina Bbq Kettle Cooked,Snacks,bagChip5,35.7,0.339
+KET039,27472774,Cape Cod,Cape Cod Potato Chips Kettle Cooked Original Party Size,Snacks,bagChip12,30.0,0.293
+KET041,22886521,Kettle & Fire,Kettle & Fire Bone Broth Lemongrass Ginger Beef,Soups,cartonSoup,32.2,0.33
+KET042,26420073,Barnana,Barnana Plantain Chips Organic Acapulco Lime Kettle Cooked,Snacks,bagChip5,32.1,0.328
+KET043,31152761,Kettle & Fire,Kettle & Fire Bone Broth Organic Turmeric Ginger,Soups,cartonSoup,24.8,0.333
+KET044,15190406,SkinnyPop,Skinnypop Kettle Corn Sweet & Salty,Snacks,bagChip5,35.4,0.322
+KET045,06820961,Kettle Chips,Kettle Unsalted Potato Chips,Snacks,bagChip5,17.8,0.352
+KET046,11147350,Kettle Chips,Kettle Jalapeño Potato Chips,Snacks,bagPop3,34.1,0.348
+KET048,11147435,Kettle Chips,Kettle Sea Salt & Vinegar Potato Chips,Snacks,bagPop3,23.5,0.332
+KET050,708163118531,Boulder Canyon,Boulder Canyon Potato Chips Kettle Cooked Olive Oil,Snacks,bagChip5,28.5,0.312
+KET051,11147275,Kettle Chips,Kettle Backyard Barbeque Potato Chips,Snacks,bagPop3,33.1,0.303
+KET052,04679851,Kettle Chips,Kettle Hot Jalapeño Potato Chips,Snacks,bagChip5,26.1,0.321
+KET053,06817756,Kettle Chips,Kettle Honey Dijon Potato Chips,Snacks,bagChip5,17.2,0.318
+KET055,20581053,Kettle & Fire,Kettle & Fire Bone Broth Mushroom Chicken,Soups,cartonSoup,29.2,0.286
+KET056,11146773,Kettle Chips,Kettle Sea Salt Potato Chips,Snacks,bagPop3,24.0,0.342
+KET057,29517961,Kettle Chips,Kettle Assorted Variety Pack 4 Pack,Snacks,bagPop3,19.0,0.313
+KET058,26419183,Barnana,Barnana Plantain Chips Organic Himalayan Pink Salt Kettle Cooked,Snacks,bagChip5,29.3,0.327
+KET059,04035688,Good Health,Good Health Potato Chips Kettle Style Avocado Oil Sea Salt,Snacks,bagChip5,36.1,0.322
+KET061,29183739,Kettle Chips,Kettle Air Fried Jalapeño Chips,Snacks,bagChip5,34.3,0.307
+KET062,29183654,Kettle Chips,Kettle Air Fried Sea Salt & Vinegar Chips,Snacks,bagChip5,19.1,0.338
+KET064,27816073,Jackson's,Jacksons Sweet Potato Chips Sea Salt Avocado Oil Kettle Cooked,Snacks,bagChip5,17.9,0.305
+KET066,06819736,Kettle Chips,Kettle Sea Salt & Vinegar Kettle Cooked Chips,Snacks,bagChip5,24.7,0.309
+KET067,27966969,Siete,Siete Potato Chips Queso Kettle Cooked,Snacks,bagChip5,17.8,0.295
+KET068,26003696,Kettle Chips,Kettle Backyard Barbeque Party Size,Snacks,bagChip12,26.6,0.339
+KET071,26772769,Siete,Siete Potato Chips Kettle Cooked Fuego,Snacks,bagChip5,24.1,0.311
+KET072,26772929,Siete,Siete Potato Chips Chipotle Bbq Kettle Cooked,Snacks,bagChip5,19.1,0.301
+KET073,23423848,Kettle Chips,Kettle Sea Salt & Vinegar Party Size,Snacks,bagChip12,32.0,0.304
+KET075,26772509,Siete,Siete Potato Chips Sea Salt Kettle Cooked,Snacks,bagChip5,22.1,0.308
+KET077,26772684,Siete,Siete Potato Chips Hint Of Serrano Sea Salt & Vinegar Kettle Cooked,Snacks,bagChip5,35.8,0.331
+KET078,23423763,Kettle Chips,Kettle Sea Salt Party Size,Snacks,bagChip12,24.7,0.323
+LAC001,733607710262,La Croix,Naturally Essenced Cerise Limon 'Cherry Lime' Sparkling Water,Beverages,bottle12,36.9,0.329
+LAC002,129932212562,La Croix,"Natural lime flavored sparkling water, lime",Beverages,bottle12,41.0,0.303
+LAC003,129938124920,La Croix,La croix,Beverages,can12std,23.5,0.284
+LAC004,733607710408,La Croix,Naturally Essenced Pina Fraise 'Pineapple Strawberry' Sparkling Water,Beverages,bottle12,21.5,0.267
+LAC005,129934410980,La Croix,La Croix sparkling water,Beverages,bottle12,39.7,0.265
+LAC006,129932213316,La Croix,Pure Sparkling Water,Beverages,bottle12,21.5,0.278
+LAC007,129932210582,La Croix,"Naturally tangerine essenced sparkling water, tangerine",Beverages,bottle12,27.9,0.298
+LAC008,129934411802,La Croix,Sparkling water,Beverages,bottle12,26.6,0.292
+LAC010,129932211336,La Croix,Naturally Essenced Guava São Paulo Sparkling Water,Beverages,bottle12,41.0,0.288
+LAC011,129931110456,La Croix,Naturally Essenced Apricot Sparkling Water,Beverages,bottle12,36.3,0.32
+LAC012,129932210278,La Croix,"Natural peach-pear flavored sparkling water, peach-pear",Beverages,bottle12,24.3,0.295
+LAC013,129931121278,La Croix,Naturally Essenced Black Razzberry Sparkling Water,Beverages,bottle12,27.9,0.329
+LAC014,129934420194,La Croix,Natural Passionfruit Essenced Sparkling Water,Beverages,bottle12,30.9,0.312
+LAC015,733603734118,La Croix,Naturally Essenced Lemon Sparkling Water,Beverages,bottle12,23.6,0.273
+LAC016,129931033236,La Croix,La Croix Razz-Cranberry,Beverages,can12std,22.1,0.326
+LAC017,129932211572,La Croix,Cherry Blossom,Beverages,can12std,36.1,0.288
+LAC018,129932211886,La Croix,Strawberry Peach Sparkling Water,Beverages,bottle12,40.3,0.331
+LAC020,000174461355,La Croix,Sparkling Water Key Lime,Beverages,bottle12,26.8,0.289
+LD001,31677158,Liquid Death,Mountain 4/,Beverages,can12std,30.2,0.27
+LD002,31675093,Liquid Death,Tea Sweet Reaper,Beverages,can16,42.6,0.284
+LD003,31676656,Liquid Death,Squeezed To Death 4/,Beverages,can12std,25.8,0.267
+LD004,31675901,Liquid Death,Cherry Obituary 4/,Beverages,can12std,32.3,0.302
+LD005,31478991,Liquid Death,Sparkling Water Killer Cola 4/,Beverages,bottle12,26.1,0.282
+LD006,31479233,Liquid Death,Flavored Tea Blueberry Buzzsaw 4/,Beverages,can12std,35.3,0.319
+LD007,31478816,Liquid Death,Blueberry Buzzsaw Tea,Beverages,can16,31.8,0.334
+LD008,29304691,Liquid Death,Iced Tea Rest In Peach,Beverages,can16,23.9,0.292
+LD009,30818583,Liquid Death,Iced Tea Armless Palmer,Beverages,can16,36.1,0.314
+LD010,500317007032,Liquid Death,Severed Lime Flavoured Sparkling Water,Beverages,bottle17,30.2,0.322
+LD011,500317007278,Liquid Death,Mango Chainsaw Flavoured Sparkling Water,Beverages,bottle17,41.7,0.283
+LD012,500317002150,Liquid Death,Berry It Alive Flavored Sparkling Water,Beverages,bottle17,36.9,0.32
+LD013,404422001766,Liquid Death,Sweet Reaper,Beverages,can16,22.4,0.268
+LD014,600000239242,Liquid Death,Sparkling water,Beverages,bottle17,21.8,0.267
+LD015,500317002082,Liquid Death,Mango Chainsaw,Beverages,can16,41.7,0.284
+LD016,500317006424,Liquid Death,Slaughter Berry,Beverages,can16,40.3,0.293
+LD017,101334496344,Liquid Death,Grave Fruit,Beverages,can12std,36.9,0.278
+LD018,404422001520,Liquid Death,Green Guillotine,Beverages,can16,26.4,0.315
+LD019,404422002688,Liquid Death,Blueberry Buzzsaw,Beverages,can16,34.1,0.32
+LD020,404422005962,Liquid Death,Green guillotine green tea,Beverages,can16,40.2,0.271
+LD021,404422005276,Liquid Death,Squeezed to Death Flavored Sparkling Water,Beverages,bottle12,22.0,0.331
+LD022,500317002914,Liquid Death,Severed Lime Sparkling Water,Beverages,bottle17,40.5,0.291
+LD023,101334497020,Liquid Death,Liquid death psycho cider,Beverages,can16,40.9,0.291
+LD024,101334404028,Liquid Death,Liquid Death Electrolyte Drink Mix,Beverages,can16,27.5,0.278
+LD025,404422000226,Liquid Death,Liquid Death Sweet Reaper Sweet Tea x Agave x Vitamins,Beverages,can16,32.1,0.319
+LD026,101334403960,Liquid Death,Death Dust: Convicted Melon,Beverages,can16,22.0,0.274
+LD027,404422004286,Liquid Death,Dead Billionaire,Beverages,can16,29.4,0.299
+LD028,101334497402,Liquid Death,Liquid Death Electrolyte Severed Lime,Beverages,can16,30.2,0.274
+LD029,101334495590,Liquid Death,Mountain Water,Beverages,bottle17,25.1,0.312
+LD030,404422007256,Liquid Death,Killer Cola,Beverages,can16,21.4,0.276
+LD031,404422007010,Liquid Death,Deathberry Inferno,Beverages,can16,25.3,0.314
+LD032,404422006884,Liquid Death,Cereal Criminal,Beverages,soda12,28.8,0.297
+LD033,404422007942,Liquid Death,"Sparkling Water, Psycho Cider",Beverages,bottle17,22.6,0.331
+LD034,000119594582,Liquid Death,Cherry Obituary Flavored Sparkling Water,Beverages,bottle17,27.2,0.334
+LD035,404422004422,Liquid Death,Rootbeer Wrath,Beverages,can16,22.0,0.315
+LD036,404422008864,Liquid Death,MTN Don't,Beverages,can16,29.7,0.309
+LD037,54627734,Liquid Death,Flavored Sparkling Water,Beverages,bottle17,23.0,0.303
+LD038,000724620898,Liquid Death,REST IN PEACH - FLAVORED TEA X AGAVE X VITAMINS,Beverages,can16,40.5,0.329
+LD039,101334495668,Liquid Death,Liquid Death Severed Lime,Beverages,can16,25.4,0.273
+LD040,000120892240,Liquid Death,Severed Lime Flavored Sparkling Water,Beverages,bottle17,36.0,0.325
+LD041,404422011420,Liquid Death,Mt death,Beverages,can16,26.6,0.304
+LD042,404422012656,Liquid Death,Raspberry Rage,Beverages,can16,40.4,0.264
+LEV001,31860956,Lesser Evil,Cowboy Cheddar,Snacks,bagChip5,17.8,0.315
+LEV002,31861038,Lesser Evil,Blazin Hot Cheddar,Snacks,bagChip5,15.4,0.327
+LEV003,31459686,Lesser Evil,Popcorn Real Organic Cheddar,Snacks,bagChip5,14.6,0.283
+LEV005,28463849,Lesser Evil,Popcorn Avocado-Licious Organic,Snacks,bagChip5,21.5,0.356
+LEV006,27788844,Lesser Evil,Popcorn Fiery Hot!,Snacks,bagChip5,12.1,0.354
+LEV007,28463764,Lesser Evil,Popcorn Himalayan Sweetness,Snacks,bagChip5,13.7,0.304
+LEV008,28464006,Lesser Evil,Popcorn Oh My Ghee!,Snacks,bagChip5,12.3,0.292
+LEV009,28464181,Lesser Evil,Popcorn Organic No Cheese Cheesiness,Snacks,bagChip5,16.0,0.342
+LEV010,28463924,Lesser Evil,Popcorn Himalayan Gold,Snacks,bagChip5,24.0,0.318
+LEV011,30054448,Lesser Evil,Popcorn Himalayan Pink Salt,Snacks,bagChip5,14.8,0.349
+LEV012,500380907918,Lesser Evil,"Space Balls, Interstellar Cheddar",Snacks,bagChip5,14.0,0.352
+LEV013,500459475386,Lesser Evil,Organic Popcorn Himalayan Gold,Snacks,bagChip5,24.5,0.322
+LEV014,567620072034,Lesser Evil,Organic Popcorn (Oh My Ghee!),Snacks,bagChip5,18.5,0.357
+LEV015,500380909370,Lesser Evil,Cosmic Rings Cosmic Cheddar,Snacks,bagChip5,24.5,0.338
+LEV016,589060049254,Lesser Evil,Lil' Puffs Sweet Potato Apple Asteroid,Snacks,bagChip5,16.8,0.338
+LEV017,500380909202,Lesser Evil,Organic Rings,Snacks,bagChip5,19.6,0.318
+LEV018,951000048021,Lesser Evil,All Organic Cheddar Popcorn,Snacks,bagChip5,17.5,0.331
+LEV019,500673741144,Lesser Evil,Popcorn Pink Lemonade,Snacks,bagChip5,11.9,0.291
+LEV020,589060048578,Lesser Evil,Space Balls,Snacks,bagChip5,21.3,0.342
+LEV021,500459474150,Lesser Evil,SPACE BALLS OUTER PLANET PIZZA,Snacks,bagChip5,16.3,0.303
+LEV022,567620079514,Lesser Evil,Popcorn White Chocolate Matcha,Snacks,bagChip5,13.6,0.35
+LEV023,500290238140,Lesser Evil,Organic Popcorn Sugar Cookie,Snacks,bagChip5,12.7,0.344
+LEV024,554690179978,Lesser Evil,Popcorn,Snacks,bagChip5,14.1,0.33
+LEV025,854554405060,Lesser Evil,Avocado popcorn,Snacks,bagChip5,16.2,0.341
+LEV026,500380906614,Lesser Evil,Power curls,Snacks,bagChip5,14.7,0.318
+LEV027,589060047274,Lesser Evil,Popcorn White Chocolate Marshmallow,Snacks,bagChip5,11.9,0.298
+LEV028,244459473545,Lesser Evil,Homer's Blend Popcorn: Garlic Parm,Snacks,bagChip5,17.5,0.327
+LEV029,500215221554,Lesser Evil,Sweetheart pop organic popcorn,Snacks,bagChip5,20.5,0.334
+LEV030,589060049018,Lesser Evil,Lil' Puffs Star-Berry Beet,Snacks,bagChip5,19.6,0.282
+LEV031,000309909998,Lesser Evil,Popcorn Sugar Cookie,Snacks,bagChip5,20.4,0.318
+LEV032,500450479628,Lesser Evil,Spaceballs,Snacks,bagChip5,17.0,0.312
+LEV034,450459479894,Lesser Evil,Space Balls Cheddar,Snacks,bagChip5,18.6,0.297
+LEV037,000161100830,Lesser Evil,White Cheddar Popcorn,Snacks,bagChip5,22.0,0.304
+LEV038,244673744667,Lesser Evil,Crunchy Cheezmos,Snacks,bagChip5,19.5,0.285
+LEV039,500673745036,Lesser Evil,Popcorn Sweet + Salty With Organic Coconut Oil + Himalayan Pink Salt,Snacks,bagChip5,17.0,0.333
+LEV040,589060000408,Lesser Evil,Lesser Evil Space Balls,Snacks,bagChip5,14.0,0.288
+LEV041,500219473546,Lesser Evil,Homers Blend Popcorn,Snacks,bagChip5,13.5,0.327
+LEV042,244673745039,Lesser Evil,Sweet And Salty Popcorn,Snacks,bagChip5,13.7,0.338
+LEV044,500673745104,Lesser Evil,Popcorn Sweetheart Pop,Snacks,bagChip5,15.3,0.304
+LEV045,000790600596,Lesser Evil,Space Balls Real Organic Cheddar,Snacks,bagChip5,24.0,0.285
+LEV046,500673745272,Lesser Evil,Sweetheart Pop,Snacks,bagChip5,16.1,0.343
+LEV047,951000045051,Lesser Evil,Crunchy Cheezmos Blazin’ Hot Cheddar,Snacks,bagChip5,16.4,0.303
+LEV048,500673749478,Lesser Evil,Easter Sugar Cookie Popcorn Snack Box,Snacks,bagChip5,20.4,0.304
+LEV049,101287404496,Lesser Evil,Garlic Parmesan Popcorn,Snacks,bagChip5,18.2,0.292
+LEV050,241977404495,Lesser Evil,Garlic Parm Popcorn,Snacks,bagChip5,20.2,0.333
+LJ001,32548518,Late July,Snacks Nacho Cheese,Snacks,bagChip5,21.8,0.284
+LJ002,32548693,Late July,Snacks Tortilla Chips Garden Ranch,Snacks,bagChip5,23.2,0.288
+LJ003,32583083,Late July,Snacks Smoked Bbq Tortilla Chips,Snacks,bagChip5,25.2,0.322
+LJ004,32580358,Late July,Snacks Tortilla Chips Variety Pack,Snacks,bagChip8,27.2,0.314
+LJ005,32549768,Late July,Snacks Tortilla Chips Mexican Corn,Snacks,bagChip5,29.5,0.343
+LJ006,32548853,Late July,Snacks Jalapeno Lime,Snacks,bagChip5,34.2,0.282
+LJ007,32548778,Late July,Snacks Habanero Hawaiian,Snacks,bagChip5,19.9,0.313
+LJ008,29431083,Late July,Snacks Tortilla Chips Nacho Cheese,Snacks,bagPop3,29.1,0.285
+LJ009,30447738,Late July,Snacks Salsa Verde With Roasted Tomatillos Medium,Snacks,bagChip12,33.0,0.344
+LJ01,042563100018,Late July,Restaurant Style Sea Salt Tortilla Chips,Snacks,bagChip12,29.4,0.34
+LJ010,30447998,Late July,Snacks Salsa Gluten Free Mild,Snacks,bagChip12,30.9,0.288
+LJ011,30447813,Late July,Snacks Salsa Gluten Free Medium,Snacks,bagChip12,33.6,0.327
+LJ012,28273929,Late July,Snacks Tortilla Chips Organic Blue Corn Dippers,Snacks,bagChip8,27.4,0.311
+LJ013,28052579,Late July,Snacks Tortilla Chips Sweet Potato Multigrain,Snacks,bagChip8,29.1,0.299
+LJ014,28052081,Late July,Snacks Tortilla Chips Organic Blue Corn Thin & Crispy,Snacks,bagChip12,23.8,0.314
+LJ015,28216766,Late July,Snacks Tortilla Chips Organic Sea Salt & Lime Thin & Crispy Party Size,Snacks,bagChip12,19.0,0.282
+LJ016,28273431,Late July,Snacks Tortilla Chips Organic Sea Salt Dippers,Snacks,bagChip8,21.8,0.339
+LJ017,28270959,Late July,Snacks Tortilla Chips Sea Salt Multigrain,Snacks,bagChip8,24.2,0.301
+LJ018,28051824,Late July,Snacks Tortilla Chips Organic Chia & Quinoa Thin & Crispy,Snacks,pouch10,17.8,0.312
+LJ019,28216681,Late July,Snacks Tortilla Chips Organic Thin & Crispy Sea Salt Party Size,Snacks,bagChip12,24.1,0.282
+LJ02,042563100025,Late July,Restaurant Style Sea Salt Tortilla Chips Party Size,Snacks,bag20,26.2,0.355
+LJ020,28051909,Late July,Snacks Tortilla Chips Organic Sea Salt & Lime Thin & Crispy,Snacks,bagChip12,29.7,0.297
+LJ021,28051749,Late July,Snacks Tortilla Chips Sea Salt Thin & Crispy,Snacks,bagChip12,32.7,0.351
+LJ03,042563100032,Late July,Restaurant Style Sea Salt & Lime Tortilla Chips,Snacks,bagChip12,26.8,0.352
+LJ04,042563100049,Late July,Restaurant Style Sea Salt & Lime Tortilla Chips Party Size,Snacks,bag20,33.9,0.285
+LJ05,042563100056,Late July,Restaurant Style Garlic & Herb Tortilla Chips,Snacks,bagChip12,20.4,0.357
+LJ06,042563100063,Late July,Restaurant Style Chia & Quinoa Tortilla Chips,Snacks,pouch10,27.8,0.305
+LJ07,042563100070,Late July,Restaurant Style Blue Corn Tortilla Chips,Snacks,bagChip12,29.5,0.308
+LJ08,042563100087,Late July,Dippers Sea Salt Tortilla Chips,Snacks,bagChip12,18.9,0.332
+LJ09,042563100094,Late July,Dippers Blue Corn Tortilla Chips,Snacks,bagChip12,22.3,0.337
+LJ10,042563100100,Late July,Hawaiian Habanero Tortilla Chips,Snacks,bagChip12,24.2,0.314
+LJ11,042563100117,Late July,Brown Sugar Vanilla Tortilla Chips,Snacks,bagChip12,27.2,0.352
+LJ12,042563100124,Late July,Smoked BBQ Tortilla Chips,Snacks,bagChip12,29.5,0.285
+LJ13,042563100131,Late July,Jalapeno Lime Tortilla Chips,Snacks,bagChip12,19.4,0.334
+LJ14,042563100148,Late July,Garden Ranch Tortilla Chips,Snacks,bagChip12,28.8,0.294
+LJ15,042563100155,Late July,Nacho Cheese Tortilla Chips,Snacks,bagChip12,33.5,0.324
+LJ16,042563100162,Late July,Mexican Street Corn Tortilla Chips,Snacks,bagChip12,16.6,0.354
+LJ17,042563100179,Late July,Multigrain Sea Salt Tortilla Chips,Snacks,bagChip8,29.9,0.338
+LJ18,042563100186,Late July,Multigrain Sea Salt & Lime Tortilla Chips,Snacks,bagChip8,20.4,0.31
+LJ19,042563100193,Late July,Multigrain Sweet Potato Tortilla Chips,Snacks,bagChip8,16.5,0.295
+LJ21,042563100216,Late July,Medium Salsa,Salsa,jar24,11.5,0.302
+LJ22,042563100223,Late July,Mild Salsa,Salsa,jar24,15.7,0.308
+MN001,32197143,Mi Nina,Tort Chip Thin Crisp,Salsas,jar8,12.5,0.366
+MN002,32217100,Mina,Mina Sliced Green Olives,Salsas,jar13,12.4,0.377
+MN003,23542150,Mina,Mina Tea Morrocan Lem Verbena Tea,Salsas,jar4,11.4,0.373
+MN004,29093809,Mina,Mina Hummus Moroccan Chickpea Stew,Salsas,jar8,6.4,0.326
+MN005,29093984,Mina,Mina Loubia Moroccan White Bean Stew,Salsas,jar8,13.3,0.378
+MN006,20695996,Mina,Mina Shakshuka Sauce,Salsas,bottle17,7.6,0.358
+MN007,23542075,Mina,Mina Herbal Tea Organic Moroccan Nana Mint,Salsas,jar4,9.8,0.342
+MN008,21188596,Mina,Mina Cooking Sauce Moroccan Fish,Salsas,bottle12,13.3,0.367
+MN009,24882118,Mina,Mina Olive Oil Extra Virgin Moroccan Single Origin,Salsas,bottle17,11.8,0.358
+MN010,21188756,Mina,Mina Cooking Sauce Moroccan Lamb Or Beef,Salsas,bottle12,6.7,0.371
+MN011,29094066,Mina,Mina Chickpea & Lentil Soup Moroccan Harira,Salsas,cartonSoup,10.2,0.343
+MN012,29093724,Mina,Mina Lentil Stew Addis Moroccan,Salsas,jar8,9.2,0.327
+MN013,28274346,Mina,Mina Capers Non-Pareil Moroccan,Salsas,jar8,12.5,0.315
+MN014,21188428,Mina,Mina Cooking Sauce Morrocan Chicken Tagine,Salsas,bottle12,11.3,0.37
+MN015,29461011,Mi Nina,Tortilla Chips Cinnamon Churros White Corn,Salsas,jar13,11.4,0.311
+MN016,24117678,Mina,Mina Preserved Lemons,Salsas,jar13,8.2,0.368
+MN017,24117913,Mina,Mina Olives Dry Cured Moroccan,Salsas,jar8,6.7,0.337
+MN018,28226338,Mina,Mina Sardines In Extra Virgin Olive Oil Wild Caught & Sustainable,Salsas,bottle5,9.8,0.308
+MN019,24117838,Mina,Mina Green Olives Moroccan Pitted,Salsas,jar13,10.2,0.377
+MN020,28638766,Mi Nina,Spicy Chipotle Lime,Salsas,jar13,9.2,0.329
+MN021,20964696,Mina,Mina Red Pepper Sauce Moroccan Mild,Salsas,bottle8,13.7,0.333
+MN022,20964283,Mina,Mina Red Pepper Sauce Moroccan Spicy,Salsas,bottle8,8.4,0.364
+MN023,23403055,Mi Nina,Tortilla Chips White Corn Jalapeno Agave,Salsas,jar13,13.7,0.332
+MN024,23403215,Mi Nina,Tortilla Chips White Corn Pico De Gallo,Salsas,bagChip12,6.6,0.352
+MN025,23402973,Mi Nina,Tortilla Chips White Corn Sea Salt,Salsas,jar13,12.0,0.312
+MN026,544010042006,Mi Nina,White Corn Tortilla Chips,Salsas,jar13,8.8,0.342
+MN027,544010043300,Mi Nina,Mi Niña Black Bean Salsa: Spicy,Salsas,jar13,12.7,0.375
+MN028,544010043232,Mi Nina,Spicy Roasted Tomato Salsa,Salsas,jar13,12.4,0.375
+MN030,544030000260,Mi Nina,Spicy Chipotle Lime White Corn Tortilla Chips,Salsas,jar13,6.1,0.318
+MN031,544010004004,Mi Nina,Pico de Gallo Tortilla Chips,Salsas,jar13,13.4,0.299
+MN032,544010042624,Mi Nina,Cinnamon Churro Chips,Salsas,jar13,10.7,0.372
+NFR001,043182008563,Native Forest,Papaya Chunks [UNFI-CARLISLE #0726323],Canned Goods,can15,12.6,0.297
+NFR002,043182008549,Native Forest,Pineapple Crushed [UNFI-CARLISLE #0771717],Canned Goods,can15,16.4,0.269
+NFR003,05616398,Native Forest,Coconut Milk Organic Unsweetened,Canned Goods,can110,18.7,0.253
+NFR004,043182008570,Native Forest,Tropical Fruit Salad 100% Organic [UNFI-CARLISLE #0726331],Canned Goods,can15,15.1,0.31
+NFR005,713556000232,Native Forest,Coconut Milk Powder [UNFI-CARLISLE #1642917],Canned Goods,can5,17.5,0.295
+NFR006,02699363,Native Forest,Mushrooms Organic White Pieces & Stems,Canned Goods,can5,12.3,0.277
+NFR007,043182008945,Native Forest,Artichoke Hearts Quartered & Marinated [UNFI-CARLISLE #0455295],Canned Goods,can5,12.1,0.298
+NFR008,043182008341,Native Forest,Bamboo Shoots Organic Sliced [UNFI-CARLISLE #1862366],Canned Goods,can15,15.4,0.279
+NFR009,043182008525,Native Forest,Pineapple Slices 100% Organic [UNFI-CARLISLE #0544676],Canned Goods,can15,18.0,0.288
+NFR010,01771398,Native Forest,Coconut Milk Organic Light Unsweetened,Canned Goods,can15,18.2,0.29
+NFR011,043182008921,Native Forest,Artichoke Hearts Whole [UNFI-CARLISLE #0187351],Canned Goods,can12std,15.8,0.301
+NFR012,27882559,Native Forest,Simple Coconut Cream,Canned Goods,can15,19.1,0.255
+NFR013,12508518,Native Forest,Coconut Cream,Canned Goods,can5,10.7,0.278
+NFR014,043182008686,Native Forest,Orange Segments 100% Organic Mandarin [UNFI-CARLISLE #0555771],Canned Goods,can12std,10.7,0.27
+NFR015,043182008693,Native Forest,Jackfruit Organic Original Young [UNFI-CARLISLE #1611722],Canned Goods,can15,10.2,0.256
+NFR016,043182008365,Native Forest,Water Chestnuts Organic Sliced [UNFI-CARLISLE #1796408],Canned Goods,can12std,12.0,0.265
+NFR017,043182008518,Native Forest,Pineapple Chunks 100% Organic [UNFI-CARLISLE #0771733],Canned Goods,can15,9.6,0.281
+NFR018,043182008914,Native Forest,Artichoke Hearts Quartered [UNFI-CARLISLE #0187278],Canned Goods,can15,12.7,0.26
+NFR019,09679849,Native Forest,Hearts Of Palm Organic,Canned Goods,can15,10.9,0.289
+NFR020,01771138,Native Forest,Coconut Milk Organic Unsweetened Classic,Canned Goods,can15,17.7,0.265
+NIX001,32662856,Nixie,Strawberry Cream Soda,Beverages,can12std,17.2,0.311
+NIX002,32662931,Nixie,Cherry Cola Soda,Beverages,can12std,21.3,0.271
+NIX003,32663013,Nixie,Cola Classic Soda 6/,Beverages,can12std,29.2,0.278
+NIX004,32663198,Nixie,Cream Zero Sugar Soda 6/,Beverages,can12std,20.7,0.317
+NIX005,32663273,Nixie,Strawberry Cream Soda 6/,Beverages,can12std,18.4,0.33
+NIX006,32663358,Nixie,Cherry Cola Soda 6/,Beverages,can12std,30.8,0.319
+NIX007,32663433,Nixie,Root Beer Soda 6/,Beverages,can12std,20.9,0.295
+NIX008,24786751,Nixie,Watermelon Mint 3/,Beverages,bottle12,22.7,0.275
+NIX009,31751971,Nixie,Blackberry Raspberry 3/,Beverages,can12std,25.2,0.302
+NIX010,31763103,Nixie,Grapefruit Tangerine 3/,Beverages,can12std,30.4,0.335
+NIX011,31553896,Nixie,Zero Sugar Cream Soda,Beverages,can12std,19.4,0.278
+NIX012,30959651,Nixie,Soda Organic Zero Sugar Classic Cola,Beverages,can12std,29.7,0.306
+NIX013,30959736,Nixie,Soda Organic Zero Sugar Root Beer,Beverages,can12std,16.1,0.296
+NIX014,24786836,Nixie,Sparkling Water Pomegranate Green Tea 3/,Beverages,bottle12,27.7,0.332
+NIX015,24786003,Nixie,Sparkling Water Lime 3/,Beverages,bottle12,21.6,0.285
+NIX016,24786911,Nixie,Sparkling Water Peach Black Tea 3/,Beverages,bottle12,19.3,0.295
+NIX017,24786263,Nixie,Sparkling Water Grapefruit 3/,Beverages,bottle12,18.2,0.291
+NIX018,29107278,Nixie,Sparkling Water Black Cherry Lime 3/,Beverages,bottle12,17.0,0.321
+NIX019,27556191,Nixie,Sparkling Water Strawberry Hibiscus 3/,Beverages,bottle12,26.3,0.334
+NIX020,24787093,Nixie,Sparkling Water Lime Ginger 3/,Beverages,bottle12,24.7,0.331
+NIX021,100130803462,Nixie,Root Beer,Beverages,can12std,25.3,0.317
+PAT001,810981022379,Patagonia Provisions,Lemon Garlic & Leeks [UNFI-CARLISLE #3151255],Soups,cartonSoup,6.3,0.282
+PAT002,810981022355,Patagonia Provisions,Corn & Salsa [UNFI-CARLISLE #3151263],Soups,cartonSoup,4.9,0.264
+PAT003,810981022294,Patagonia Provisions,Sardines Coconut Curry [UNFI-CARLISLE #3085081],Soups,cartonSoup,5.9,0.266
+PAT004,31488143,Patagonia Provisions,Crackers Multiseed,Soups,cartonSoup,3.4,0.288
+PAT005,810981022126,Patagonia Provisions,White Spicy Anchovies [UNFI-CARLISLE #3038122],Soups,cartonSoup,5.5,0.297
+PAT006,810981022119,Patagonia Provisions,Spicy Mussels [UNFI-CARLISLE #3030350],Soups,cartonSoup,6.1,0.27
+PAT007,29915521,Patagonia Provisions,Vegan Cheddar Cheeze Crackers,Soups,cartonSoup,5.8,0.252
+PAT008,29683789,Patagonia Provisions,Crackers Organic Rosemary Garlic,Soups,cartonSoup,5.5,0.27
+PAT009,810981021907,Patagonia Provisions,Spanish White Anchovies Roasted Garlic [UNFI-CARLISLE #2668796],Soups,cartonSoup,6.6,0.289
+PAT010,810981021891,Patagonia Provisions,Anchovies Lemon Olive Spanish White [UNFI-CARLISLE #2668788],Soups,cartonSoup,7.3,0.283
+PAT011,29683604,Patagonia Provisions,Crackers Organic Sourdough Sea Salt,Soups,cartonSoup,6.1,0.27
+PAT012,810981021150,Patagonia Provisions,Mussels In Olive Oil + Broth Lemon Herb [UNFI-CARLISLE #2474674],Soups,cartonSoup,7.6,0.285
+PAT013,810981021136,Patagonia Provisions,Smoked Mussels In Olive Oil + Broth [UNFI-CARLISLE #2474666],Soups,cartonSoup,4.6,0.311
+PAT014,109810216554,Patagonia Provisions,LEMON CAPER MACKEREL,Soups,cartonSoup,4.7,0.313
+PAT015,109810216790,Patagonia Provisions,Spanish paprika mackerel,Soups,cartonSoup,3.7,0.276
+PAT016,109810211504,Patagonia Provisions,LEMON HERB MUSSELS,Soups,cartonSoup,4.7,0.279
+PAT017,109810218534,Patagonia Provisions,SMOKED MACKEREL,Soups,cartonSoup,5.6,0.285
+PAT018,109810218916,Patagonia Provisions,Lemon Olive Spanish White Anchovies,Soups,cartonSoup,6.1,0.268
+PAT019,109810216622,Patagonia Provisions,Roasted garlic mackeral,Soups,cartonSoup,6.0,0.271
+PAT020,109810211368,Patagonia Provisions,Smoked Mussels,Canned Goods,can28,13.1,0.3
+PAT021,109810221022,Patagonia Provisions,Organic Penne,Beverages,can12std,14.4,0.319
+PAT022,109810224160,Patagonia Provisions,Smoked Wild Pink Salmon,Soups,cartonSoup,3.7,0.265
+PAT023,109810223552,Patagonia Provisions,"Sardines And Beans. Black Beans, Corn And Salsa",Soups,cartonSoup,5.7,0.249
+PAT024,109810202212,Patagonia Provisions,"Mango + Almond Bars, Mango + Almond",Snacks,pouch12,15.3,0.283
+PAT025,109810201468,Patagonia Provisions,"Inca Berry + Almond Organic Bar With Baobab + Chia, Inca Berry + Almond",Snacks,pouch4,17.1,0.3
+PAT026,109810222708,Patagonia Provisions,Sardines in Tomato Sauce,Soups,cartonSoup,3.5,0.296
+PAT027,109810227512,Patagonia Provisions,Smoked jack mackerel,Soups,cartonSoup,6.5,0.3
+PAT028,109810226140,Patagonia Provisions,Bison Stick,Soups,cartonSoup,6.4,0.262
+PCF001,5101411120112,Everyone,Everyone Hand Soap Pacific Eucalyptus [UNFI-CARLISLE #2859064],Personal Care,cartonSoup,11.6,0.263
+PCF002,878639013667,Every Man Jack,Every Man Jack Bar Soap Pacific Dive [UNFI-CARLISLE #3087376],Household,cartonSoup,5.6,0.273
+PCF003,31579551,Pacific Foods,Chicken Broth 4 Pack 6/,Soups,cartonSoup,12.4,0.265
+PCF004,26281544,Pacific Foods,Alm Barista Series Unswt,Soups,cartonSoup,12.0,0.303
+PCF005,25441383,Pacific Foods,Original Oat Bev Barista,Soups,cartonSoup,12.5,0.279
+PCF006,32364118,Pacific Foods,Chicken Orzo Lemon & Herb Greek,Soups,cartonSoup,7.7,0.264
+PCF007,31671606,Pacific Foods,Butternut Squach Cinnamon,Soups,cartonSoup,11.1,0.312
+PCF008,31671781,Pacific Foods,Spicy Garden Tomato Soup,Soups,cartonSoup,11.8,0.278
+PCF009,31671866,Pacific Foods,Tomato Condensed Soup,Soups,cartonSoup,8.0,0.312
+PCF010,32364033,Pacific Foods,Potato Vegetable Curry Soup,Soups,cartonSoup,12.2,0.252
+PCF011,31579636,Pacific Foods,Low Sodium Chkn Broth 4 Pack 6/,Soups,cartonSoup,6.9,0.307
+PCF012,30589636,Pacific Foods,Soup Organic Harissa Lentil Spicy,Soups,cartonSoup,10.5,0.248
+PCF013,30589896,Pacific Foods,Soup Organic Chicken Noodle Spicy,Soups,cartonSoup,9.4,0.249
+PCF014,30589551,Pacific Foods,Soup Organic Chicken Tortilla-Style,Soups,cartonSoup,7.9,0.267
+PCF015,30589483,Pacific Foods,Soup Organic Condensed Cream Of Roasted Garlic And Herb,Soups,cartonSoup,10.3,0.25
+PCF016,30589308,Pacific Foods,Soup Organic Condensed Cream Of Celery,Soups,cartonSoup,12.4,0.27
+PCF017,30589711,Pacific Foods,Soup Organic Chicken & Wild Rice Lightly Salted,Soups,cartonSoup,11.3,0.264
+PCF018,07865176,Pacific Foods,Non-Dairy Beverage Soy Original,Soups,cartonSoup,10.0,0.27
+PCF019,27584644,Ocean's Halo,Oceans Halo Wakame Organic Pacific,Grocery,cartonSoup,8.4,0.259
+PCF020,15820631,Pacific Foods,Non-Dairy Beverage Almond Original,Soups,cartonSoup,5.4,0.27
+PCF021,29975754,Pacific Foods,Chicken Broth Organic Value Size,Soups,cartonSoup,12.4,0.302
+PCF022,27584569,Ocean's Halo,Oceans Halo Pacific Kombu Organic,Grocery,cartonSoup,9.7,0.291
+PCF023,29975679,Pacific Foods,Chicken Broth Organic Low Sodium Value Size,Soups,cartonSoup,12.7,0.301
+PCF024,29838158,Pacific Foods,Bone Broth Organic Chicken,Soups,cartonSoup,8.9,0.297
+PCF025,023547916313,Emerald Cove,Emerald Cove Arame Pacific [UNFI-CARLISLE #1140706],Grocery,cartonSoup,7.9,0.281
+PCF027,28865704,Pacific Foods,Soup Organic Wheat Bean Verde Chili,Soups,cartonSoup,6.4,0.262
+PCF028,02749693,Pacific Foods,Ultra Soy Milk Original Plant-Based,Soups,cartonSoup,10.8,0.274
+PCF029,023547300211,Emerald Cove,Emerald Cove Seaweed Dried Pacific Kombu [UNFI-CARLISLE #0939082],Grocery,cartonSoup,5.9,0.292
+PCF030,023547300013,Emerald Cove,Emerald Cove Seaweed Pacific Wakame [UNFI-CARLISLE #0939280],Grocery,cartonSoup,8.7,0.299
+PCF031,11085058,Pacific Foods,Soup Organic Creamy Cashew Carrot Ginger,Soups,cartonSoup,7.4,0.283
+PCF032,636874231327,Everyone,Everyone Pacific Eucalyptus 3In1 Soap [UNFI-CARLISLE #2859072],Household,cartonSoup,7.9,0.267
+PCF033,23993686,Pacific Foods,Safe Catch Salmon No Salt Added Pacific Pink Skinless & Boneless Wild,Soups,cartonSoup,9.6,0.269
+PCF034,16701083,Pacific Foods,Coconut Milk Original Organic Plant-Based,Soups,cartonSoup,9.2,0.271
+PCF035,28543701,Pacific Foods,Soup Organic Hearty Vegetable,Soups,cartonSoup,10.7,0.305
+PCF036,18580839,Pacific Foods,Turkey Broth Organic,Soups,cartonSoup,8.5,0.293
+PCF037,23993501,Pacific Foods,Safe Catch Pink Salmon Wild Pacific Skinless & Boneless,Soups,cartonSoup,10.6,0.31
+PCF038,04217503,Pacific Foods,Plant-Based Beverage Hemp Vanilla Unsweetened,Soups,cartonSoup,9.8,0.26
+PCF039,05182824,Pacific Foods,Almond Milk Original Organic Plant-Based,Soups,cartonSoup,9.5,0.301
+PCF040,28544203,Pacific Foods,Chowder Organic Poblano Pepper & Corn,Soups,cartonSoup,11.0,0.254
+PCF041,28543398,Pacific Foods,Vegetable Lentil Soup Plant-Based,Soups,cartonSoup,9.9,0.295
+PCF042,16701168,Pacific Foods,Plant-Based Beverage Organic Coconut Unsweetened Original,Soups,cartonSoup,12.5,0.281
+PCF043,09015388,Pacific Foods,Broth Mushroom,Soups,cartonSoup,9.1,0.262
+PCF044,18313611,Pacific Foods,Chicken Stock Organic Unsalted,Soups,cartonSoup,12.5,0.283
+PCF045,09389854,Pacific Foods,Almond Milk Unsweetened Organic,Soups,cartonSoup,7.4,0.262
+PCF046,25894066,Pacific Foods,Condensed Soup Organic Cream Of Chicken,Soups,cartonSoup,8.9,0.256
+PCF047,05424801,Pacific Foods,Non-Dairy Beverage Oat Original,Soups,cartonSoup,9.7,0.282
+PCF048,18313536,Pacific Foods,Chicken Stock Organic,Soups,cartonSoup,6.0,0.296
+PCF049,04217275,Pacific Foods,Plant-Based Beverage Hemp Original Unsweetened,Soups,cartonSoup,12.6,0.28
+PCF050,23228405,Pacific Foods,Bone Broth Beef Organic,Soups,cartonSoup,8.2,0.299
+PCF051,25894141,Pacific Foods,Condensed Soup Organic Cream Of Mushroom,Soups,cartonSoup,9.2,0.288
+PCF052,04226918,Pacific Foods,Beef Broth Organic,Soups,cartonSoup,8.2,0.294
+PCF053,28543213,Pacific Foods,Soup Organic Chicken Noodle,Soups,cartonSoup,5.9,0.3
+PCF055,28543473,Pacific Foods,Soup Organic Chicken & Wild Rice,Soups,cartonSoup,7.6,0.258
+PCF056,186852000372,Talenti,Talenti Gelato Pacific Coast Pistachio,Frozen Desserts,cartonSoup,7.4,0.254
+PCF057,05727278,Pacific Foods,Vegetable Broth Organic,Soups,cartonSoup,11.3,0.299
+PCF058,07925986,Pacific Foods,Vegetable Broth Organic Low Sodium,Soups,cartonSoup,11.8,0.274
+PCF059,15753076,Pacific Foods,Bone Broth Organic Unsalted Chicken,Soups,cartonSoup,6.7,0.285
+PCF060,03132135,Pacific Foods,Chicken Broth Organic Low Sodium,Soups,cartonSoup,10.3,0.254
+PCF061,09338791,Pacific Foods,Chicken Broth Organic Free Range,Soups,cartonSoup,9.7,0.281
+PCF062,526030650096,Pacific Foods,Organic Almond Milk Original,Beverages,bottle32,27.4,0.268
+PCF063,526030675150,Pacific Foods,Organic Unsweetened Coconut Milk Original,Beverages,bottle32,34.8,0.311
+PCF064,526032921156,Pacific Foods,Organic Greek-Style Chicken Orzo Soup,Soups,cartonSoup,5.5,0.309
+PCF065,526030542704,Pacific Foods,Chicken broth,Soups,cartonSoup,6.7,0.266
+PCF067,526030672562,Pacific Foods,Bouille de boeuf,Soups,cartonSoup,9.9,0.286
+PCF068,526032831202,Pacific Foods,Chicken Bone Broth Black Garlic & Shiitake Mushroom,Soups,cartonSoup,5.7,0.303
+PCF069,551390051948,Pacific Foods,Fresh asparagus hand selected & trimmed,Beverages,bottle32,18.9,0.297
+PCF070,526032812874,Pacific Foods,Soupe crémeuse aux tomates et au basilic,Soups,cartonSoup,9.3,0.297
+PCF071,526032831134,Pacific Foods,"Chicken Bone Broth With Finger, Turmeric And Black Pepper",Soups,cartonSoup,10.2,0.251
+PCF072,526032906238,Pacific Foods,Vegetable Lentil Soup,Soups,cartonSoup,9.8,0.268
+PCF073,526032921538,Pacific Foods,Organic Spicy Garden Tomato Soup,Soups,cartonSoup,7.8,0.293
+PCF074,526032932282,Pacific Foods,Coconut Milk,Beverages,bottle32,38.2,0.332
+PCF075,526032921460,Pacific Foods,Butternut Squash Soup with Cinnamon & Nutmeg,Soups,cartonSoup,8.3,0.302
+PCF076,526030543480,Pacific Foods,Organic Chicken Broth,Soups,cartonSoup,12.4,0.258
+PCF077,526030672494,Pacific Foods,Bone Broth Chicken Unsalted,Soups,cartonSoup,11.3,0.281
+PCF078,526032839154,Pacific Foods,Thai sweet potato soup,Soups,cartonSoup,9.5,0.253
+PCF079,526030675228,Pacific Foods,Organic Coconut Vanilla Unsweetened Plant-Based imp,Beverages,bottle32,31.6,0.331
+PCF080,526030658016,Pacific Foods,Organic Oat Vanilla Plant-Based Beverage imp,Beverages,bag32,31.0,0.318
+PCF081,526030549734,Pacific Foods,Cashew Carrot Ginger Bisque,Soups,cartonSoup,10.0,0.269
+PCF082,526030547204,Pacific Foods,Chicken noodle soup,Soups,cartonSoup,11.1,0.298
+PCF083,526030672258,Pacific Foods,Fair Trade Made with Organic Cashew Original Unsweetened Plant-Based Beverage,Soups,cartonSoup,11.1,0.312
+PCF084,526032871420,Pacific Foods,White Bean Plant Based Chili,Soups,cartonSoup,6.6,0.282
+PCF085,526032823832,Pacific Foods,Chicken Bone Broth,Soups,cartonSoup,9.9,0.287
+PCF086,526032906092,Pacific Foods,Hearty Vegetable Soup,Soups,cartonSoup,7.6,0.257
+PCF087,526032908904,Pacific Foods,Barista Series Oat Beverage,Soups,cartonSoup,9.8,0.293
+PCF089,526032922382,Pacific Foods,Organic Tomato Condensed Soup,Soups,cartonSoup,9.6,0.253
+PCF090,526960560762,Pacific Foods,Chicken Stock,Soups,cartonSoup,12.3,0.255
+PCF091,000521517438,Pacific Foods,Organic Roasted Red Pepper & Tomato Soup,Soups,cartonSoup,7.2,0.271
+PCF092,526032950170,Pacific Foods,Pistachio Beverage Barista Series,Soups,cartonSoup,11.5,0.253
+PCF093,005603292104,Pacific Foods,Curry Potato & Vegetable Soup,Soups,cartonSoup,8.0,0.308
+PCF094,052603292528,Pacific Foods,Barista Series Pistachio Milk,Soups,cartonSoup,11.3,0.295
+PCF095,80261315,Pacific Foods,Organic Creamy Tomato Soup,Soups,cartonSoup,6.7,0.293
+RA001,31858816,Rao's,Eggplant Parmesan,Sauces,jar8,7.1,0.275
+RA002,31421898,Rao's,Creamy Marinara Sauce,Sauces,bottle24,8.4,0.285
+RA003,31476751,Rao's,Italian Sausage Arrabbiata,Sauces,jar24,5.4,0.297
+RA004,31421713,Rao's,Lemon Paresan Sauce,Sauces,bottle24,6.7,0.301
+RA005,30349643,Rao's,Spicy Marinara Arrabbiata,Sauces,jar16,7.7,0.334
+RA006,30349568,Rao's,Sauce Tomato Basil,Sauces,bottle17,8.3,0.301
+RA008,30756373,Rao's,Soup Slow Simmered Tuscan-Style Beef,Sauces,cartonSoup,8.8,0.335
+RA01,042563800017,Rao's,Homemade Marinara Sauce,Pasta Sauce,bottle24,10.5,0.351
+RA010,30933668,Rao's,Sauce Bacon Alfredo,Sauces,bottle17,4.8,0.286
+RA011,30029873,Rao's,Casarecce,Sauces,jar16,7.0,0.304
+RA012,30933583,Rao's,Sauce Alfredo Arrabbiata,Sauces,bottle17,3.8,0.31
+RA013,30029613,Rao's,Bucatini,Sauces,jar16,6.5,0.285
+RA014,24605410,Rao's,Chicken Parmesan,Sauces,jar24,8.6,0.307
+RA015,29597994,Rao's,Sauce Pizza Arrabbiata,Sauces,bottle12,5.8,0.321
+RA016,30016668,Rao's,Sauce Four Cheese Alfredo,Sauces,bottle17,6.6,0.33
+RA017,27198131,Rao's,Rigatoni Bolognese,Sauces,jar24,6.0,0.276
+RA018,30920958,Rao's,Pizza Brick Oven Crust Supreme,Sauces,jar24,7.7,0.292
+RA019,25802566,Rao's,Soup Slow Simmered Tortellini & Vegetable,Sauces,cartonSoup,4.7,0.332
+RA02,042563800024,Rao's,Homemade Tomato Basil Sauce,Pasta Sauce,bottle24,7.2,0.319
+RA020,25828078,Rao's,Farfalle,Sauces,jar16,5.6,0.299
+RA021,29534128,Rao's,Sauce Caramelized Onion,Sauces,bottle24,5.3,0.289
+RA022,25635676,Rao's,Meat Lasagna,Sauces,jar32,7.1,0.306
+RA023,25827996,Rao's,Rigatoni Bronze Die Cut,Sauces,jar16,3.7,0.273
+RA025,25749601,Rao's,Fusilli Bronze Die Cut,Sauces,jar16,6.8,0.296
+RA026,25635591,Rao's,Meatballs & Sauce,Sauces,bottle24,4.2,0.311
+RA027,29607716,Rao's,Pizza Brick Oven Crust Fire Roasted Vegetable,Sauces,jar24,8.9,0.332
+RA028,25635836,Rao's,Penne Alla Vodka,Sauces,jar8,8.6,0.318
+RA029,22992383,Rao's,Bolognese Sauce Homestyle,Sauces,bottle24,7.3,0.27
+RA03,042563800031,Rao's,Homemade Arrabbiata Sauce,Pasta Sauce,bottle24,8.7,0.291
+RA030,22993786,Rao's,Sauce Roasted Garlic Alfredo,Sauces,bottle12,6.3,0.288
+RA031,25749113,Rao's,Spaghetti Bronze Die Cut,Sauces,jar16,8.7,0.29
+RA032,22993601,Rao's,Sauce Alfredo,Sauces,bottle12,5.9,0.322
+RA033,29693016,Rao's,Sauce Pizza,Sauces,bottle12,6.7,0.328
+RA034,28682066,Rao's,Pizza Brick Oven Crust Meat Trio,Sauces,jar24,7.3,0.319
+RA035,10044070,Rao's,Marinara Sauce Sensitive,Sauces,bottle24,5.2,0.327
+RA036,30349728,Rao's,Vodka Sauce,Sauces,bottle24,9.3,0.28
+RA037,12719310,Rao's,Roasted Garlic Sauce,Sauces,bottle24,3.8,0.303
+RA038,03152911,Rao's,Sauce Arrabbiata,Sauces,bottle24,5.1,0.311
+RA039,28681809,Rao's,Pizza Brick Oven Crust Five Cheese,Sauces,jar24,8.3,0.269
+RA04,042563800048,Rao's,Homemade Roasted Garlic Sauce,Pasta Sauce,bottle24,9.8,0.338
+RA040,28681984,Rao's,Pizza Brick Oven Crust Uncured Pepperoni,Sauces,jar16,6.8,0.316
+RA041,27238646,Rao's,Marinara Sauce,Sauces,bottle32,6.2,0.296
+RA042,03153178,Rao's,Marinara,Sauces,jar24,6.5,0.271
+RA05,042563800055,Rao's,Homemade Bolognese Sauce,Pasta Sauce,bottle24,6.0,0.287
+RA06,042563800062,Rao's,Homemade Vodka Sauce,Pasta Sauce,bottle24,9.2,0.284
+RA07,042563800079,Rao's,Homemade Alfredo Sauce,Pasta Sauce,bottle17,6.1,0.317
+RA08,042563800086,Rao's,Homemade Pizza Sauce,Pasta Sauce,bottle17,11.5,0.301
+RA09,042563800093,Rao's,Homemade Sensitive Marinara,Pasta Sauce,jar32,6.8,0.307
+RA10,042563800109,Rao's,Homemade Caramelized Onion Sauce,Pasta Sauce,bottle24,9.6,0.305
+RA11,042563800116,Rao's,Spaghetti Pasta,Pasta,box16,6.8,0.304
+RA12,25750096,Rao's,Penne Rigate Pasta,Pasta,box16,7.9,0.318
+RA13,042563800130,Rao's,Fusilli Pasta,Pasta,box16,9.5,0.272
+RA14,042563800147,Rao's,Rigatoni Pasta,Pasta,box16,8.8,0.306
+RA15,042563800154,Rao's,Angel Hair Pasta,Pasta,box16,6.1,0.308
+RA16,042563800161,Rao's,Linguine Pasta,Pasta,box16,9.7,0.283
+RA17,042563800178,Rao's,Elbow Macaroni,Pasta,box16,7.7,0.269
+RA18,042563800185,Rao's,Frozen Meat Lasagna,Frozen Entrees,fbox16,12.4,0.295
+RA19,042563800192,Rao's,Frozen Vegetable Lasagna,Frozen Entrees,fbox16,8.2,0.294
+RA20,042563800208,Rao's,Frozen Chicken Parmesan,Frozen Entrees,fbox16,6.8,0.31
+RA21,042563800215,Rao's,Frozen Baked Ziti,Frozen Entrees,fbox16,11.6,0.265
+RA22,042563800222,Rao's,Frozen Cheese Ravioli,Frozen Entrees,fbox16,12.1,0.247
+SML001,20718435,Simple Mills,Dsp Crckr 4 Var,Crackers,boxCracker,12.7,0.387
+SML002,22582836,Simple Mills,Dsp Muffin Mix Pumpkin,Crackers,boxCracker,9.6,0.336
+SML003,27286326,Simple Mills,Dsp Panck Wffl Mix Pmkn,Crackers,boxCracker,8.5,0.39
+SML004,28472421,Simple Mills,Dsp Sweet Thins 2 Flvr,Crackers,boxCracker,10.5,0.317
+SML005,28472599,Simple Mills,Almond Flour Crackers 2 Flavors,Crackers,boxCracker,14.9,0.337
+SML006,27365366,Simple Mills,Sweet Thins Honey Cinnamon Seed & Nut Flour,Crackers,boxCracker,8.0,0.383
+SML007,32113075,Simple Mills,Crunchy Choc Chip Cookies 8 Pk,Crackers,boxCookie,11.0,0.319
+SML008,31558501,Simple Mills,Cheddar Snack Pack 8Ct,Crackers,boxCracker,14.0,0.354
+SML009,31652896,Simple Mills,Cheddar Pop Mmms,Crackers,boxCracker,9.8,0.372
+SML010,31558358,Simple Mills,Sea Salt Snack Pack 8Ct,Crackers,boxCracker,13.6,0.36
+SML011,20591038,Simple Mills,Baking Mix Chocolate Chip Cookie Almond Flour,Crackers,boxCookie,8.7,0.336
+SML012,17214223,Simple Mills,Pizza Dough,Crackers,boxCracker,12.4,0.367
+SML013,27503218,Simple Mills,Almond Flour Bars Soft Baked Peanut Butter Chocolate Chip,Crackers,boxCracker,13.3,0.317
+SML014,20591526,Simple Mills,Baking Mix Almond Flour Artisan Bread,Crackers,boxCracker,9.2,0.318
+SML015,29520671,Simple Mills,Bars Almond Flour Soft Baked Chocolate Brownie,Crackers,boxCracker,7.4,0.34
+SML016,17214711,Simple Mills,Baking Mix Vanilla Cupcake & Cake Almond Flour,Crackers,boxCracker,12.9,0.314
+SML017,27365519,Simple Mills,Sweet Thins Seed & Nut Flour Mint Chocolate,Crackers,boxCracker,14.4,0.324
+SML018,27763261,Simple Mills,Crackers Rosemary & Sea Salt Almond Flour Family Size,Crackers,boxCracker,10.0,0.316
+SML019,28425168,Simple Mills,Pancake Mix Original Protein Almond Flour,Crackers,boxCracker,9.5,0.371
+SML020,28125761,Simple Mills,Baking Mix Chocolate Muffin & Cake Almond Flour,Crackers,boxCracker,13.2,0.324
+SML021,28425083,Simple Mills,Sandwich Cookies Creamy Peanut Butter Nut Butter Stuffed,Crackers,boxCookie,10.4,0.358
+SML022,24569378,Simple Mills,Almond Flour Bars Nutty Banana Bread Soft Baked,Crackers,boxCracker,11.7,0.35
+SML023,24569293,Simple Mills,Almond Flour Bars Dark Chocolate Almond Soft Baked,Crackers,boxCracker,6.1,0.38
+SML024,17096584,Simple Mills,Almond Flour Baking Mix Pumpkin Muffin & Bread,Crackers,boxCracker,8.5,0.366
+SML025,29720651,Simple Mills,Veggie Flour Crackers Cheddar,Crackers,boxCracker,6.9,0.31
+SML026,27763186,Simple Mills,Crackers Fine Ground Sea Salt Almond Flour Family Size,Crackers,boxCracker,9.5,0.355
+SML027,20591946,Simple Mills,Cookies Almond Flour Double Chocolate Crunchy,Crackers,boxCookie,11.1,0.345
+SML028,27365441,Simple Mills,Sweet Thins Chocolate Brownie Seed & Nut Flour,Crackers,boxCracker,13.8,0.323
+SML029,23973626,Simple Mills,Baking Mix Almond Flour Brownie,Crackers,boxCracker,8.4,0.312
+SML030,17096416,Simple Mills,Baking Mix Almond Flour Banana Muffin & Bread,Crackers,boxCracker,14.4,0.319
+SML031,27023891,Simple Mills,Crackers Seed Flour Garlic & Herb,Crackers,boxCracker,10.4,0.379
+SML032,20592028,Simple Mills,Cookies Toasted Pecan Almond Flour Crunchy,Crackers,boxCookie,11.2,0.389
+SML033,28424901,Simple Mills,Sandwich Cookies Cocoa Cashew Creme,Crackers,boxCookie,14.6,0.359
+SML034,000151281204,Simple Mills,Pancake & Waffle Mix Original Almond Flour,Crackers,boxCracker,11.3,0.359
+SML035,25372564,Simple Mills,Pita Crackers Veggie Flour Mediterranean Herb,Crackers,boxCracker,12.6,0.337
+SML036,18272789,Simple Mills,Crackers Almond Flour Sun-Dried Tomato & Basil,Crackers,boxCracker,13.5,0.355
+SML037,27023716,Simple Mills,Crackers Seed Flour Everything,Crackers,boxCracker,14.6,0.339
+SML038,25372496,Simple Mills,Pita Crackers Veggie Flour Himalayan Salt,Crackers,boxCracker,6.7,0.346
+SML040,27023976,Simple Mills,Crackers Seed Flour Original,Crackers,boxCracker,11.1,0.363
+SML041,20591861,Simple Mills,Cookies Almond Flour Chocolate Chip Crunchy,Crackers,boxCookie,14.6,0.382
+SML042,18273441,Simple Mills,Crackers Almond Flour Farmhouse Cheddar,Crackers,boxCracker,8.4,0.376
+SML043,18272604,Simple Mills,Crackers Almond Flour Rosemary & Sea Salt,Crackers,boxCracker,7.8,0.389
+SML044,18273281,Simple Mills,Crackers Fine Ground Sea Salt,Crackers,boxCracker,11.4,0.392
+SML045,100216717416,Simple Mills,Pop Mmmms Baked Snack Crackers Cheddar,Crackers,boxCracker,7.2,0.321
+SML046,560690053606,Simple Mills,Fine Ground Sea Salt Almond Flour Crackers,Crackers,boxCracker,18.7,0.284
+SML047,100216718710,Simple Mills,Chocolate Brownie,Snacks,bagChip5,22.4,0.34
+SML049,560690057048,Simple Mills,Apple Cinnamon Muffin & Bread,Crackers,boxCracker,7.7,0.362
+SML050,560690050704,Simple Mills,Organic vanilla frosting with coconut oil,Crackers,boxCracker,7.7,0.382
+SML051,100216711858,Simple Mills,Sweet Thins Honey Cinnamon,Crackers,boxCracker,13.3,0.341
+SML053,540013717347,Simple Mills,Pop Mmms Baked Snack Crackers Cheddar,Crackers,boxCracker,15.0,0.33
+SML055,100216728306,Simple Mills,Soft Bakes Almond Flour Dark Chocolate Almond Bars,Crackers,boxCracker,12.5,0.383
+SML056,000229932502,Simple Mills,Pop Mms Baked Snack Crackers Cheddar,Crackers,boxCracker,14.3,0.338
+SML057,19682556,Simple Mills,Sweet Mmms Cocoa Blast Baked Sweet Snacks,Crackers,boxCracker,14.5,0.308
+TAT001,17369251,Tate's Bake Shop,Dsp Cookie Choc Chip,Cookies,boxCookie,5.8,0.327
+TAT002,31761123,Tate's Bake Shop,Soft Baked Chocolae Chip,Cookies,boxCookie,8.8,0.32
+TAT003,30137295,Tate's Bake Shop,Cookies Chocolate Chip Tiny,Cookies,boxCookie,11.6,0.364
+TAT004,25224641,Tate's Bake Shop,Cookies Lemon,Cookies,boxCookie,7.4,0.376
+TAT005,11877233,Tate's Bake Shop,Cookies Double Chocolate Chip,Cookies,boxCookie,11.2,0.366
+TAT006,12831265,Tate's Bake Shop,Ginger Zinger Gf,Cookies,boxCookie,12.4,0.355
+TAT007,11877073,Tate's Bake Shop,Cookies Oatmeal Raisin,Cookies,boxCookie,10.8,0.322
+TAT008,11877721,Tate's Bake Shop,Cookies Walnut Chocolate Chip,Cookies,boxCookie,13.4,0.369
+TAT009,11877318,Tate's Bake Shop,Chocolate Chip Gf,Cookies,boxCookie,12.3,0.356
+TAT010,11876403,Tate's Bake Shop,Chocolate Chip,Cookies,boxCookie,13.7,0.362
+TGC001,24370028,The Good Crisp Company,Dsp Potato Crisps 2Flavr,Snacks,bagChip5,12.4,0.289
+TGC002,31643245,The Good Crisp Company,Spicy Cheese Balls,Snacks,bagChip5,15.4,0.297
+TGC003,31643320,The Good Crisp Company,Cheddar Cheese Balls,Snacks,bagChip5,15.3,0.304
+TGC004,30431225,The Good Crisp Company,Potato Chips Cheddar & Sour Cream Crinkle Cut,Snacks,bagChip5,19.9,0.346
+TGC005,21326455,The Good Crisp Company,Potato Crisps Sour Cream & Onion,Snacks,bagPop3,18.0,0.331
+TGC006,20844165,MadeGood,Made Good Crispy Squares Vanilla,Snacks,bagChip5,19.4,0.299
+TGC008,30094383,The Good Crisp Company,Potato Chips Sea Salt & Vinegar Crinkle Cut,Snacks,bagChip5,10.8,0.334
+TGC009,30094468,The Good Crisp Company,Potato Chips Outback Bbq Crinkle Cut,Snacks,bagChip5,15.9,0.286
+TGC010,28727293,The Good Crisp Company,Spicy Jalapeno,Snacks,bagChip5,19.4,0.329
+TGC011,30094208,The Good Crisp Company,Potato Chips Original Crinkle Cut,Snacks,bagChip5,22.0,0.341
+TGC012,25203103,The Good Crisp Company,Potato Crisps Gluten Free Aged White Cheddar,Snacks,bagChip5,20.4,0.322
+TGC013,25203028,The Good Crisp Company,Potato Crisps Outback Bbq,Snacks,bagChip5,11.7,0.313
+TGC014,25202946,The Good Crisp Company,Potato Crisps Gluten Free Sea Salt & Vinegar,Snacks,bagChip5,15.6,0.357
+TGC015,515620070406,The Good Crisp Company,Classic Original Potato Crisps,Snacks,bagChip5,18.2,0.354
+TGC016,515620078280,The Good Crisp Company,Sea Salt & Vinegar Potato Chips,Snacks,bagChip5,18.9,0.344
+W001,09631656,Woodstock,Charcoal Lump Hardwood,Grocery,charcoal,4.6,0.282
+W002,31260671,Woodstock,Romanesco Florets,Grocery,bag9,7.9,0.31
+W003,31260756,Woodstock,Cauliflower Rainbow Florets,Grocery,bag9,6.9,0.316
+W004,31260596,Woodstock,Carrots Rainbow Sliced,Grocery,bag9,5.3,0.313
+W005,31486736,Woodstock,Dragonfruit Cubes,Grocery,bag9,8.1,0.301
+W006,31486811,Woodstock,Passionfruit Cubes,Grocery,bag9,8.0,0.305
+W007,31486996,Woodstock,Acai Smoothie 4 Pack,Grocery,bag12,11.2,0.276
+W008,32372458,Woodstock,Blueberry Banana Water,Grocery,bag12,9.8,0.307
+W009,32372526,Woodstock,Chocolate Banana Water,Grocery,bag12,11.1,0.326
+W01,042563007874,Woodstock,Organic Frozen Broccoli Florets,Frozen Vegetables,fveg10,12.5,0.309
+W010,32372601,Woodstock,Strawberry Banana Water,Grocery,bagChip12,5.3,0.278
+W011,30746978,Woodstock,Wld Albacre Tuna Unsalte,Grocery,flour2,7.7,0.267
+W012,32411553,Woodstock,Dipped Dark Chocolate Almond,Grocery,pouch4,11.4,0.293
+W013,32411638,Woodstock,Dipped Milk Chocolate Almonds,Grocery,pouch4,4.9,0.312
+W014,32411713,Woodstock,Salted Caramel Almonds,Grocery,pouch4,6.7,0.317
+W015,32650068,Woodstock,Straw Chocolate Dipped Bites,Grocery,bagChip8,9.4,0.306
+W016,32650143,Woodstock,Rasp Chocolate Dipped Bites,Grocery,bag7,4.7,0.288
+W017,32650228,Woodstock,Mxd Berry Choc Dipped Bites,Grocery,bag7,5.9,0.292
+W018,32650303,Woodstock,Orange Chocolate Dipped Bites,Grocery,bag7,8.0,0.271
+W019,32244663,Woodstock,Roasted Salted Pistachio,Grocery,pouch8,10.7,0.278
+W02,042563001582,Woodstock,Organic Frozen Cut Green Beans,Frozen Vegetables,fveg10,14.2,0.278
+W020,32244588,Woodstock,Roasted Salted Mixed Nuts,Grocery,bagChip8,10.1,0.268
+W021,30753303,Woodstock,Wild Yellowfin Tuna Salted,Grocery,flour2,9.7,0.283
+W022,30754133,Woodstock,Wild Tongol Tuna Unsalte,Grocery,flour2,8.5,0.272
+W023,31474511,Woodstock,Mango Berry Blend,Grocery,bag32,6.3,0.295
+W024,31736480,Woodstock,Turkish Figs Unsweetned,Grocery,bag9,5.3,0.301
+W025,31840095,Woodstock,Spicy Dill Pickles Chips,Grocery,bag20,6.6,0.266
+W026,31840170,Woodstock,Sliced Pickled Beets,Grocery,jar24,8.7,0.327
+W027,31840415,Woodstock,Strawberry Banana Slices,Grocery,bagPop3,5.7,0.301
+W028,31840583,Woodstock,Cinnamon Apple Slices,Grocery,spice,7.9,0.283
+W029,31840668,Woodstock,Mango Slices Pineapple Tidbits,Grocery,bagPop3,10.0,0.32
+W03,042563001629,Woodstock,Organic Frozen Green Peas,Frozen Vegetables,fveg10,13.8,0.31
+W030,32244410,Woodstock,Roasted Salted Peanuts,Grocery,pouch8,7.5,0.291
+W031,05827916,Woodstock,Corn Cut Iqf,Grocery,fbag32,7.8,0.28
+W032,30538320,Woodstock,Pecan Halves,Grocery,bag32,11.5,0.301
+W033,05828173,Woodstock,Peas Green Iqf,Grocery,fbag32,11.9,0.302
+W034,20840105,Woodstock,5 Grain Cereal,Grocery,bag16,4.5,0.293
+W035,05827183,Woodstock,Mangos Iqf,Grocery,fbag32,6.1,0.33
+W036,29950669,Woodstock,Root Medley Blend Veggies,Grocery,bag9,5.1,0.284
+W037,29950584,Woodstock,Mediterranean Blend Veggies,Grocery,bag9,9.9,0.301
+W038,05825936,Woodstock,Strawberries Iqf,Grocery,fbag32,9.4,0.306
+W039,29950416,Woodstock,Asian Style Blend Veggies,Grocery,bag9,5.9,0.305
+W04,042563000202,Woodstock,Organic Frozen Petite Peas,Frozen Vegetables,fveg10,8.2,0.304
+W040,30496408,Woodstock,Stuffed Olives With Red Peppers,Grocery,bag8,6.8,0.298
+W041,30496576,Woodstock,Garlic Stuffed Olives,Grocery,bag8,7.1,0.318
+W042,30496651,Woodstock,Sundried Tomatoes In Olive Oil,Grocery,bottle8,7.0,0.266
+W043,30495333,Woodstock,Roasted Red Peppers,Grocery,bag16,4.8,0.275
+W044,30496248,Woodstock,Kalamata Pitted Olives,Grocery,bag8,10.6,0.326
+W045,30496088,Woodstock,Non-Pareil Capers,Grocery,bagPop3,6.0,0.291
+W046,30340220,Woodstock,Banana Water Still,Grocery,bag16,8.3,0.325
+W047,21389986,Woodstock,Dark Red Kidney Beans,Grocery,bagBulk7,6.5,0.314
+W048,21389801,Woodstock,Black Beans,Grocery,bagBulk7,11.0,0.318
+W049,21389726,Woodstock,Garbanzo Beans,Grocery,bagBulk7,7.9,0.283
+W05,042563001544,Woodstock,Organic Frozen Cut Corn,Frozen Vegetables,fveg10,13.6,0.266
+W050,07780929,Woodstock,Stone Ground Mustard-Fs,Grocery,bottle64,9.4,0.277
+W051,26987361,Woodstock,Hot Sauce Ghost Pepper,Grocery,bottle5,11.6,0.302
+W052,042563007805,Woodstock,Shelled Edamame Organic,Grocery,bagFlour,8.3,0.309
+W053,042563008840,Woodstock,Dried Cranberries Organic Sweetened,Grocery,bagPop3,11.6,0.322
+W054,042563008048,Woodstock,Coconut Organic Shredded Unsweetened,Grocery,bag7,7.2,0.305
+W055,27010846,Woodstock,Bar-B-Q Sauce Organic Original,Grocery,bottle17,8.1,0.289
+W056,042563016012,Woodstock,Sunflower Seeds Roasted And Salted,Grocery,pouch10,5.6,0.319
+W057,042563018702,Woodstock,Burger Sauce Organic,Grocery,bottle5,6.0,0.323
+W058,042563010997,Woodstock,Turbinado Sugar Organic,Grocery,bag16,11.1,0.278
+W059,10817698,Woodstock,Ginger Slices Sweetened,Grocery,bag8,10.2,0.331
+W06,042563012434,Woodstock,Organic Frozen Supersweet White Corn,Frozen Vegetables,fveg10,15.2,0.303
+W060,28447856,Woodstock,Sriracha Aioli,Grocery,bagPop3,10.9,0.282
+W061,042563018696,Woodstock,Aioli Organic Lemon Dill,Grocery,bagPop3,4.5,0.282
+W062,18064544,Woodstock,Relish Organic Jalapeno,Grocery,jar16,6.6,0.299
+W063,01253023,Woodstock,Almond Butter Crunchy & Unsalted,Grocery,jar16,9.8,0.329
+W064,042563017705,Woodstock,Rolled Oats Traditional Organic,Grocery,bag16,5.6,0.335
+W065,25424218,Woodstock,Winter Blend Organic Broccoli & Cauliflower,Grocery,bag16,5.4,0.332
+W066,20840020,Woodstock,Instant Oatmeal Organic,Grocery,bag16,5.3,0.299
+W067,01010718,Woodstock,Peanut Butter Organic Smooth & Unsalted,Grocery,jar16,11.4,0.314
+W068,08142283,Woodstock,Spinach Cut Family Size,Grocery,bagFlour,5.1,0.304
+W069,07232961,Woodstock,Peppers Organic Tri-Colored,Grocery,bag9,7.8,0.321
+W07,042563001605,Woodstock,Organic Frozen Mixed Vegetables,Frozen Vegetables,fveg10,15.1,0.258
+W070,042563008406,Woodstock,Almonds Unsalted Thick Sliced,Grocery,pouch8,9.0,0.329
+W072,05593361,Woodstock,Tropical Fruit Blend Organic,Grocery,bag9,7.9,0.324
+W074,25424393,Woodstock,California Style Blend Organic,Grocery,bag16,6.3,0.327
+W075,07232701,Woodstock,Snap Peas Sugar,Grocery,bagChip8,9.0,0.329
+W076,10153956,Woodstock,Green Peas Organic Steamable,Grocery,bag12,9.4,0.293
+W077,03624913,Woodstock,Almond Butter Smooth & Unsalted Lightly Toasted,Grocery,jar16,6.0,0.265
+W078,10817360,Woodstock,Thompson Raisins Organic Unsweetened,Grocery,bag12,6.7,0.285
+W079,03514375,Woodstock,Butternut Squash Diced,Grocery,bag9,6.9,0.315
+W08,042563007942,Woodstock,Organic Frozen Peas & Carrots,Frozen Vegetables,fveg10,11.6,0.282
+W081,05591954,Woodstock,Blackberries Organic Whole,Grocery,bag9,9.5,0.301
+W082,06513498,Woodstock,Mission Figs Organic Black Unsweetened,Grocery,bag9,11.5,0.282
+W084,05701506,Woodstock,Peas & Carrots Organic,Grocery,bag9,11.6,0.267
+W085,042563012533,Woodstock,Pecan Halves Organic,Grocery,pouch4,5.3,0.291
+W086,042563009762,Woodstock,Sugar Powdered Organic,Grocery,bag16,9.6,0.267
+W087,07233128,Woodstock,Baby French Beans Haricot Vert,Grocery,bag9,10.0,0.332
+W088,05573974,Woodstock,Mushrooms Mixed,Grocery,bag9,10.3,0.289
+W089,15640123,Woodstock,Bar-B-Q Sauce Organic Hickory,Grocery,bottle17,5.8,0.314
+W09,042563015183,Woodstock,Organic Frozen Steamable Mixed Vegetables,Frozen Vegetables,fveg12,11.4,0.285
+W090,07415951,Woodstock,Tofu Organic Firm,Grocery,bag12,5.9,0.27
+W091,042563007676,Woodstock,Mustard Organic Yellow,Grocery,bottle8,7.3,0.271
+W092,25746716,Woodstock,Antioxidant Blend Organic Value Size,Grocery,bag32,9.6,0.305
+W093,26250021,Woodstock,Avocado Organic Diced,Grocery,bag9,6.8,0.269
+W095,042563012267,Woodstock,Mustard Organic Stone Ground,Grocery,bottle8,7.9,0.293
+W096,10932025,Woodstock,Cashews Lrg Whl,Grocery,pouch6,4.7,0.291
+W097,17051514,Woodstock,Slices Of Banana Organic,Grocery,bag7,9.2,0.329
+W098,01544275,Woodstock,Green Beans Cut Organic,Grocery,bag9,8.8,0.277
+W099,12077113,Woodstock,Natural Petite Brsl Sprouts,Grocery,bag9,9.6,0.279
+W10,042563015169,Woodstock,Organic Frozen Steamable Green Peas,Frozen Vegetables,fveg12,7.5,0.275
+W100,05573714,Woodstock,Asparagus Spears,Grocery,bag9,8.5,0.279
+W101,08333353,Woodstock,White Corn Organic Super Sweet,Grocery,bag9,8.0,0.265
+W102,25746556,Woodstock,Diced Mangoes Organic Value Size,Grocery,bag32,9.0,0.286
+W103,22524768,Woodstock,Chunks Of Pineapple Organic Value Size,Grocery,bag32,7.7,0.324
+W104,01011548,Woodstock,Peanut Butter Organic Crunchy & Salted,Grocery,jar16,5.6,0.314
+W105,07361081,Woodstock,Almond Butter Smooth & Unsalted,Grocery,jar16,10.1,0.28
+W107,042563007690,Woodstock,Mustard Organic Dijon,Grocery,bottle8,8.1,0.28
+W108,042563008253,Woodstock,Almonds Organic Raw,Grocery,pouch8,8.3,0.299
+W109,08437303,Woodstock,Peanut Butter Organic Easy Spread Crunchy & Salted,Grocery,jar32,6.2,0.321
+W11,042563015190,Woodstock,Organic Frozen Steamable Cut Green Beans,Frozen Vegetables,fveg12,11.6,0.272
+W110,042563009755,Woodstock,Brown Sugar Organic,Grocery,bag16,10.0,0.274
+W111,10816943,Woodstock,Pine Nuts,Grocery,bagPop3,6.1,0.297
+W112,042563008116,Woodstock,Prunes Pitted Organic,Grocery,bag10,5.6,0.332
+W113,10929315,Woodstock,Madjool Dates Unsweetened,Grocery,bag12,6.6,0.289
+W114,15582959,Woodstock,Dill Pickle Spears Kosher,Grocery,jar24,8.1,0.318
+W115,042563009113,Woodstock,Peanut Butter Organic Smooth,Grocery,jar16,7.9,0.271
+W116,12181896,Woodstock,Pomegranate Kernels Organic,Grocery,bag7,5.1,0.297
+W117,03207390,Woodstock,Sugar Pure Cane Organic,Grocery,bag24,6.4,0.296
+W118,01544923,Woodstock,Mixed Vegetables Organic,Grocery,bag9,5.7,0.317
+W119,01545425,Woodstock,Strawberries Organic Whole,Grocery,bagChip12,11.8,0.333
+W12,042563015176,Woodstock,Organic Frozen Steamable Super Sweet Corn,Frozen Vegetables,fveg12,13.1,0.297
+W120,042563015046,Woodstock,Sauerkraut Organic,Grocery,jar16,5.5,0.301
+W121,28242413,Woodstock,Ravioli Organic Garlic & Roasted Veggie,Grocery,bag20,6.7,0.294
+W122,01545593,Woodstock,Mixed Berries Organic,Grocery,bag9,11.4,0.281
+W123,22523365,Woodstock,Strawberries Organic Whole Value Size,Grocery,bag32,8.3,0.302
+W124,02416533,Woodstock,Pickle Chips Bread & Garlic,Grocery,bag20,8.1,0.303
+W125,04551966,Woodstock,Ketchup Tomato Upside Down Sqz.,Grocery,bottle17,4.8,0.284
+W126,22523938,Woodstock,Cherries Organic Dark Sweet Value Size,Grocery,bag32,4.8,0.296
+W127,04026440,Woodstock,Chunks Of Pineapple Organic,Grocery,bag9,9.6,0.294
+W128,05574131,Woodstock,Shiitake Mushrooms Organic,Grocery,bag9,11.1,0.283
+W129,22523440,Woodstock,Mixed Berries Organic Value Size,Grocery,bag32,8.2,0.322
+W13,042563015923,Woodstock,Organic Frozen Chopped Kale,Frozen Vegetables,fveg10,7.8,0.288
+W130,042563013639,Woodstock,Sweet Relish Organic,Grocery,jar16,10.4,0.288
+W131,10819425,Woodstock,Walnuts Organic Halves & Pieces,Grocery,pouch6,8.6,0.331
+W132,28242253,Woodstock,Ravioli Organic Butternut Squash,Grocery,bag20,5.9,0.334
+W133,02426693,Woodstock,Pickles Kosher Dill Whole,Grocery,jar24,10.3,0.296
+W134,07416378,Woodstock,Tofu Organic Extra Firm,Grocery,bag12,7.4,0.295
+W135,09662261,Woodstock,Mayo Organic,Grocery,bottle12,6.7,0.279
+W136,01544503,Woodstock,Cut Spinach Organic,Grocery,bag9,7.4,0.297
+W137,28242581,Woodstock,Ravioli Organic Spinach & Cheese,Grocery,bag20,10.9,0.279
+W138,28242338,Woodstock,Tortelloni Organic Four Cheese,Grocery,bag20,8.6,0.296
+W139,01544435,Woodstock,Super Sweet Corn Cut Organic,Grocery,bag9,12.1,0.285
+W14,042563015961,Woodstock,Organic Frozen Chopped Collard Greens,Frozen Vegetables,fbag12,13.6,0.249
+W140,01545340,Woodstock,Red Raspberries Organic,Grocery,bag9,8.2,0.331
+W141,042563015855,Woodstock,Mayonnaise Organic,Grocery,bottle32,7.4,0.29
+W142,08437488,Woodstock,Peanut Butter Organic Easy Spread Smooth & Salted,Grocery,jar32,7.0,0.269
+W143,06801328,Woodstock,Broccoli Florets Organic,Grocery,bag9,5.2,0.301
+W144,02420738,Woodstock,Pickles Kosher Dill Sliced,Grocery,jar24,6.8,0.31
+W145,02426853,Woodstock,Pickles Kosher Dill Baby,Grocery,jar24,10.3,0.288
+W146,05592944,Woodstock,Diced Mangoes Organic,Grocery,bag9,8.5,0.293
+W147,01544190,Woodstock,Green Peas Organic,Grocery,bag9,6.8,0.319
+W148,22522528,Woodstock,Wild Blueberries Organic Value Size,Grocery,bag24,7.6,0.275
+W149,05592371,Woodstock,Dark Sweet Cherries Organic,Grocery,bag9,11.6,0.286
+W15,042563015930,Woodstock,Organic Frozen Sliced Okra,Frozen Vegetables,fveg10,14.2,0.268
+W150,05997381,Woodstock,Petite Peas Organic,Grocery,bag9,4.6,0.269
+W151,01545265,Woodstock,Wild Blueberries Organic,Grocery,bag9,6.9,0.314
+W152,042563018771,Woodstock,Woodstock Organic Banana Water,Beverages,cartonSoup,25.3,0.272
+W153,042563009472,Woodstock,Yogurt Almonds ( Naturals)_8.5 oz,Nuts & Seeds,pouch8,10.8,0.296
+W154,042563008062,Woodstock,ORGANIC BLACK MISSION FIGS_10 oz,Dried Fruit,bag9,8.7,0.301
+W155,042563018412,Woodstock,Frozen Organic Mangos_32 oz,Frozen,fbag32,11.2,0.261
+W156,042563016630,Woodstock,Organic Goji Getter Snack Mix (Cravings)_7 oz,Grocery,bag7,6.0,0.293
+W158,042563008208,Woodstock,Dried Sliced Mango Unsulphured_7.5 oz,Dried Fruit,bag7,9.4,0.296
+W159,042563008031,Woodstock,Organic Sweetened Banana Chips_6 oz,Grocery,bagChip5,7.8,0.327
+W16,042563015947,Woodstock,Organic Frozen Broccoli Rabe,Frozen Vegetables,fveg10,14.2,0.252
+W160,042563008123,Woodstock,OrganicThompson Raisins_13 oz,Dried Fruit,bag12,10.3,0.289
+W161,042563012847,Woodstock,Organic Smooth Easy Spread Peanut Butter (PET)_35 oz,Nut Butters,jar32,6.6,0.336
+W162,042563012830,Woodstock,Organic Crunchy Easy Spread Peanut Butter (PET)_35 oz,Nut Butters,jar32,7.6,0.313
+W163,042563012816,Woodstock,Organic Smooth Easy Spread Peanut Butter _18 oz,Nut Butters,jar16,10.4,0.334
+W164,042563015879,Woodstock,Brazil Nuts_9 oz,Nuts & Seeds,pouch8,10.7,0.322
+W165,042563012793,Woodstock,Organic Crunchy Easy Spread Peanut Butter _18 oz,Nut Butters,jar16,6.5,0.285
+W166,042563018245,Woodstock,Frozen Sliced Bananas_32 oz,Frozen,fbag32,6.9,0.253
+W169,042563008321,Woodstock,Organic Dry Roasted and Unsalted Pistachios_7 oz,Nuts & Seeds,pouch6,10.4,0.318
+W17,042563015954,Woodstock,Organic Frozen Petite Brussels Sprouts,Frozen Vegetables,fveg10,11.7,0.248
+W170,042563008567,Woodstock,Shelled and Unsalted Pumpkin Seeds_10.5 oz,Nuts & Seeds,pouch10,5.7,0.307
+W171,042563018436,Woodstock,Frozen Organic Anti-Oxidant Fruit Blend_32 oz,Frozen,fbag32,13.8,0.282
+W172,042563008222,Woodstock,Dried Sliced Pineapple Unsulphured_11.5 oz,Dried Fruit,bag12,10.3,0.292
+W173,042563007416,Woodstock,Dried Sweetened Cherries_5 oz,Dried Fruit,bagPop3,9.6,0.325
+W175,042563015886,Woodstock,Roasted and Salted whole cashews_6 oz,Nuts & Seeds,pouch6,12.8,0.316
+W176,042563007386,Woodstock,Pinenuts_5.5 oz,Nuts & Seeds,pouch6,8.4,0.301
+W179,042563008420,Woodstock,Roasted and Unsalted Almonds_7.5 oz,Nuts & Seeds,pouch8,9.0,0.297
+W18,042563019082,Woodstock,Organic Frozen Rainbow Carrots,Frozen Vegetables,fveg10,12.9,0.271
+W180,042563007393,Woodstock,Organic Pinenuts_6 oz,Nuts & Seeds,pouch6,8.4,0.327
+W181,026938737603,Woodstock,Organic Almond Butter Lightly Toasted NS_16 oz,Nut Butters,jar16,8.3,0.267
+W182,042563008260,Woodstock,Organic Unsalted Cashew Pieces_7 oz,Nuts & Seeds,pouch6,8.1,0.311
+W183,026938125349,Woodstock,Almond Butter Crunchy NS_16 oz,Nut Butters,jar16,8.9,0.316
+W184,026938736194,Woodstock,"Almond Butter Smooth, NS_16 oz",Nut Butters,jar16,8.8,0.29
+W185,042563008376,Woodstock,Woodstock Organic Walnuts Halves & Pieces_5.5 oz,Nuts & Seeds,cartonSoup,12.2,0.328
+W186,042563017408,Woodstock,Organic Paleo Go Snack Mix_6 oz,Grocery,bagPop3,11.6,0.285
+W187,026938737610,Woodstock,Lightly Toasted Smooth Almond Butter NS_16 oz,Nut Butters,jar16,11.6,0.289
+W189,042563016647,Woodstock,Organic Goji Berries_4 oz,Grocery,bagPop3,4.8,0.277
+W19,042563018450,Woodstock,Organic Frozen Cauliflower Florets,Frozen Vegetables,fveg16,13.5,0.283
+W190,026938737597,Woodstock,Sesame Tahini NS_16 oz,Nut Butters,jar16,11.8,0.323
+W194,042563015831,Woodstock,Organic Mayonnaise Squeeze_11.25 oz,Condiments,bottle12,7.4,0.364
+W195,042563009069,Woodstock,ORGANIC DARK CHOCOLATE ALMONDS (Cravings)_6.5 oz,Nuts & Seeds,pouch6,12.8,0.285
+W196,042563009045,Woodstock,ORGANIC DARK CHOCOLATE RAISINS (Cravings)_8.5 oz,Dried Fruit,bag8,5.6,0.305
+W197,042563018627,Woodstock,Organic Vegan Butternut Squash Ravioli_20 oz,Frozen,fbox16,13.5,0.252
+W198,042563018634,Woodstock,Organic 4 Cheese Tortelloni _20 oz,Frozen,fbox16,10.5,0.296
+W199,042563018641,Woodstock,Organic Vegan Garlic and Roasted Veggies Ravioli_20 oz,Frozen,fbox16,7.1,0.278
+W20,042563018467,Woodstock,Organic Frozen Winter Blend Broccoli & Cauliflower,Frozen Vegetables,fveg16,11.1,0.306
+W200,042563011710,Woodstock,Organic Firm Tofu - Water Pack_14 oz,Grocery,bag12,32.5,0.318
+W201,042563018658,Woodstock,Organic Spinach and Cheese Ravioli_20 oz,Frozen,fbox16,7.0,0.293
+W202,042563011727,Woodstock,Organic Extra Firm Tofu - Water Pack_ 14 oz,Grocery,bag12,44.5,0.334
+W203,042563018665,Woodstock,Organic Cauliflower and Cheese Ravioli_ 20 oz,Frozen,fbox16,12.2,0.286
+W204,042563018672,Woodstock,Organic Vegan Red Lentil and Eggplant Ravioli_20 oz,Frozen,fbox16,7.2,0.247
+W205,042563018528,Woodstock,Scorpion Pepper Hot Sauce_5 fl oz,Condiments,bottle5,9.3,0.327
+W207,042563018535,Woodstock,Xxxxtra Hot Habanero Pepper Sauce_5 fl oz,Condiments,bottle5,12.9,0.373
+W209,042563018689,Woodstock,Organic Sriracha Aioli_6.5 oz,Condiments,jar8,9.6,0.329
+W21,042563018474,Woodstock,Organic Frozen California Blend,Frozen Vegetables,fveg16,7.7,0.304
+W210,042563018542,Woodstock,Scotch Bonnet Caribbean Pepper Sauce_5 fl oz,Condiments,bottle5,10.2,0.319
+W211,042563007577,Woodstock,Frozen Organic Raspberries (4 x5lb)_20 lb,Frozen,fbag32,7.7,0.289
+W212,042563018610,Woodstock,Organic 50% Less Sugar and Sodium Original BBQ Sauce_17oz,Condiments,bottle17,8.5,0.348
+W213,042563018207,Woodstock,Wild Blueberries Org_28oz,Grocery,bag24,9.6,0.33
+W214,042563018863,Woodstock,Mango coconut habanero marinade sauce_9.7 fl oz,Condiments,bottle8,13.2,0.353
+W218,042563018948,Woodstock,Organic Acai Smoothie Packs_14.1 oz,Grocery,bag12,7.0,0.266
+W219,042563017651,Woodstock,Organic Garbanzo Beans_110 oz,Canned Goods,can110,27.7,0.254
+W22,042563011062,Woodstock,Organic Frozen Tri Peppers,Frozen Vegetables,fveg10,10.4,0.267
+W221,042563017668,Woodstock,Organic Black Beans_110 oz,Canned Goods,can110,15.5,0.28
+W223,042563017675,Woodstock,Organic Red Kidney Beans_111 oz,Canned Goods,can110,19.1,0.272
+W226,042563013660,Woodstock,Woodstock Organic Whole Dill Pickles,Condiments,cartonSoup,12.0,0.365
+W227,042563019006,Woodstock,Organic Fire Roasted Red Peppers_16 oz,Grocery,bag16,7.1,0.279
+W229,042563019013,Woodstock,Organic Non Pareil Capers_3.5 oz,Condiments,jar4,7.6,0.333
+W23,042563011055,Woodstock,Organic Frozen Sugar Snap Peas,Frozen Vegetables,fveg10,12.0,0.311
+W230,042563017378,Woodstock,Organic Jalapeño Relish_16 oz,Condiments,jar16,5.2,0.356
+W231,042563019037,Woodstock,Organic Red Pepper Stuffed Green Olives_8.5 oz,Condiments,jar8,11.2,0.363
+W232,042563019044,Woodstock,Organic Garlic Stuffed Green Olives_8.5 oz,Condiments,jar8,6.3,0.31
+W233,042563019051,Woodstock,Organic Sundried Tomatoes in Olive Oil_7.85 oz,Condiments,bottle8,8.0,0.328
+W234,042563018962,Woodstock,"Wild Tongol Tuna, Unsalted, Chunk Light_66.3 oz",Canned Goods,can66,24.3,0.259
+W235,042563018979,Woodstock,"Wild Yellowfin Tuna, Salted, Chunk Light _66.3 oz",Canned Goods,can66,14.0,0.288
+W236,042563001643,Woodstock,Frozen Organic Cut Spinach_10 oz,Frozen,fveg10,11.6,0.311
+W237,042563018986,Woodstock,"Wild Yellowfin Tuna, Unsalted, Chunk Light _66.3 oz",Canned Goods,can66,24.2,0.285
+W238,042563007522,Woodstock,Frozen Organic Spinach_3 lb,Frozen,fbag32,15.2,0.26
+W239,042563018993,Woodstock,"Wild Albacore Tuna, Unsalted, Solid White_66.3 oz",Canned Goods,can66,16.2,0.296
+W24,042563011079,Woodstock,Organic Frozen Baby French Beans,Frozen Vegetables,fveg10,7.6,0.307
+W245,042563009731,Woodstock,Organic Raw Granulated Cane Sugar_24 oz,Baking,bag24,6.6,0.272
+W246,042563018955,Woodstock,Organic Banana Water-16.9fl oz_ 12 pack,Beverages,bottle17,42.6,0.287
+W247,042563019198,Woodstock,Organic Pickled Beets_24 oz,Condiments,jar24,7.8,0.38
+W249,042563019211,Woodstock,Organic Dried Turkish Figs_10 oz,Dried Fruit,bag9,13.9,0.308
+W25,042563012427,Woodstock,Organic Frozen Shelled Edamame,Frozen Vegetables,fveg10,8.6,0.296
+W250,042563019181,Woodstock,Slightly Dipped Dark Chocolate Salted Caramel Almonds _3.5 oz,Nuts & Seeds,pouch4,6.9,0.335
+W251,042563019167,Woodstock,Slightly Dipped Dark Chocolate Almonds with Sea Salt_3.5 oz,Nuts & Seeds,pouch4,11.8,0.274
+W252,042563019174,Woodstock,Slightly Dipped Milk Chocolate Almonds_3.5 oz,Nuts & Seeds,pouch4,10.5,0.268
+W255,042563019099,Woodstock,Organic Refrigerated Garlic Dill Sauerkraut_16 oz,Condiments,jar16,8.2,0.307
+W256,042563019105,Woodstock,Organic Refrigerated Kim Chi Sauerkraut_16 oz,Condiments,jar16,10.4,0.329
+W257,042563019112,Woodstock,Organic Refrigerated Original Sauerkraut_16 oz,Condiments,jar16,9.6,0.326
+W258,042563019150,Woodstock,"Frozen Organic Mango Berry Blend(Strawberries, Blueberries)_32 oz",Frozen,fbag32,13.8,0.254
+W26,042563001568,Woodstock,Organic Frozen Whole Pod Edamame,Frozen Vegetables,fveg10,8.3,0.296
+W262,042563015787,Woodstock,All Natural Hardwood Lump Charcoal_8.8 lbs,Grills,charcoal,9.7,0.297
+W264,042563007614,Woodstock,Frozen Organic Mangoes -(4-5lb bags) _20 lbs,Frozen,fbag32,11.6,0.293
+W265,042563016265,Woodstock,Organic Jellied Cranberry Sauce_14 oz,Condiments,bottle12,6.5,0.339
+W269,042563016272,Woodstock,Organic Whole Cranberry Sauce_14 oz,Condiments,bottle12,6.2,0.374
+W27,042563007492,Woodstock,Organic Frozen Asparagus Spears,Frozen Vegetables,fveg10,9.0,0.262
+W272,,Woodstock,Organic Kosher Whole Dill Pickles_24 oz,Condiments,jar24,5.9,0.301
+W273,042563013653,Woodstock,Organic Kosher Baby Dill Pickles_24 oz,Condiments,jar24,11.0,0.31
+W278,042563013677,Woodstock,Organic Kosher Sliced Dill Pickles_24 oz,Condiments,jar24,8.3,0.312
+W28,042563007478,Woodstock,Organic Frozen Shiitake Mushrooms,Frozen Vegetables,fveg10,9.3,0.308
+W29,042563007485,Woodstock,Organic Frozen Mixed Mushrooms,Frozen Vegetables,fveg10,10.2,0.261
+W30,042563018504,Woodstock,Organic Frozen Diced Avocado,Frozen Vegetables,fbag12,7.3,0.303
+W304,042563018849,Woodstock,ORGANIC FROZEN BLUEBERRIES (4-5lb Bags)_20 LB,Frozen,fbag32,6.7,0.284
+W31,042563015206,Woodstock,Organic Frozen Diced Butternut Squash,Frozen Vegetables,fveg10,13.4,0.255
+W32,042563018900,Woodstock,Organic Frozen Root Medley Blend,Frozen Vegetables,fveg10,14.5,0.286
+W33,042563018894,Woodstock,Organic Frozen Mediterranean Vegetable Blend,Frozen Vegetables,fveg10,10.7,0.287
+W335,042563008192,Woodstock,Dried Sliced Ginger Unsulphured_8.5 oz,Dried Fruit,bag8,13.5,0.314
+W34,042563018887,Woodstock,Organic Frozen Asian Blend,Frozen Vegetables,fveg10,9.0,0.248
+W342,,Woodstock,Banana Water - Individual Bottle_16.9 fl oz,Beverages,bottle17,39.0,0.271
+W348,042563019068,Woodstock,Frozen Organic Romanesco_10 oz,Frozen,fveg10,7.8,0.298
+W35,042563019075,Woodstock,Organic Frozen Rainbow Cauliflower,Frozen Vegetables,fveg10,15.3,0.292
+W351,042563007515,Woodstock,Frozen Organic Cut Corn (6 x 5lb)_30 lb,Frozen,fbag32,8.0,0.253
+W354,042563007607,Woodstock,Frozen Organic Green Peas (6 x5lb)_30 lb,Frozen,fbag32,13.2,0.31
+W36,042563001384,Woodstock,Organic Frozen Whole Strawberries,Frozen Fruit,fbag12,12.2,0.303
+W360,042563019143,Woodstock,Organic Spicy Dill Pickle Chips_24 oz,Condiments,jar24,12.4,0.377
+W37,042563001308,Woodstock,Organic Frozen Mixed Berries,Frozen Fruit,fbag12,11.9,0.273
+W377,042563007669,Woodstock,Organic Pineapple Chunks_(4x5lb)_20 lbs,Grocery,flour2,11.7,0.306
+W378,042563007911,Woodstock,Organic Bananas Slices_(4x5lb)_20 lbs,Grocery,flour2,9.2,0.301
+W38,042563001322,Woodstock,Organic Frozen Wild Blueberries,Frozen Fruit,fbag12,14.8,0.293
+W382,042563017354,Woodstock,Organic Cacao Nibs (2x5 lb)_10 lbs,Grocery,flour5,10.0,0.322
+W39,042563001360,Woodstock,Organic Frozen Raspberries,Frozen Fruit,fbag12,10.6,0.276
+W394,042563018481,Woodstock,Organic 50% Less Sugar and Sodium Ketchup _19.5 oz,Condiments,bottle17,10.3,0.318
+W397,042563019242,Woodstock,Freeze Dried Mango Slices & Pineapple Tidbits_1 oz,Dried Fruit,bagPop3,6.5,0.268
+W399,042563019235,Woodstock,Freeze Dried Cinnamon Apple Slices_1 oz,Dried Fruit,spice,13.9,0.295
+W40,042563007928,Woodstock,Organic Frozen Blackberries,Frozen Fruit,fbag12,13.2,0.303
+W401,042563019228,Woodstock,Freeze Dried Strawberry & Banana Slices_1 oz,Dried Fruit,bagPop3,8.5,0.315
+W403,042563019327,Woodstock,Organic Banana /Blueberry Water -11.2 oz _12 pack,Beverages,bottle12,28.9,0.275
+W405,042563019341,Woodstock,Organic Banana /Strawberry Water -11.2 oz _12 pack,Beverages,bottle12,32.9,0.279
+W407,042563019266,Woodstock,"Woodstock Organic Mixed Nuts, Roasted & Salted_8 oz",Nuts & Seeds,cartonSoup,10.7,0.307
+W408,042563019280,Woodstock,Organic Apple Rings_6 oz,Grocery,bagPop3,5.0,0.317
+W409,042563019129,Woodstock,Berry Merry Medley Fruit Bars -4 ct_11.48 fl oz,Grocery,bag12,8.7,0.292
+W41,042563007935,Woodstock,Organic Frozen Dark Sweet Cherries,Frozen Fruit,fbag12,8.4,0.304
+W411,042563019136,Woodstock,Mango Tango Fruit Bars -4ct_11.48 fl oz,Grocery,bag12,5.7,0.312
+W414,042563019334,Woodstock,Organic Banana /Cocoa Vanilla Water -11.2 oz _12 pack,Beverages,bottle12,49.2,0.304
+W416,042563019297,Woodstock,Woodstock Organic Banana Water with Blueberry,Beverages,cartonSoup,39.7,0.269
+W417,042563019310,Woodstock,Woodstock Organic Banana Water with Strawberry,Beverages,cartonSoup,37.7,0.271
+W418,042563019303,Woodstock,Woodstock Organic Banana Water Chocolate Flavored,Confectionery,cartonSoup,12.0,0.314
+W42,042563009779,Woodstock,Organic Frozen Peach Slices,Frozen Fruit,fveg10,7.6,0.312
+W422,042563019273,Woodstock,Woodstock Dry Roasted and Salted Pistachio Kernels 9 oz,Nuts & Seeds,cartonSoup,10.9,0.305
+W423,042563019372,Woodstock,Frozen Dark & White Chocolate Dipped Fruit Bites -Strawberry_8 oz,Frozen,fbag8,12.2,0.276
+W424,042563019389,Woodstock,Frozen Dark & White Chocolate Dipped Fruit Bites -Raspberry_8 oz,Frozen,fbag8,8.3,0.252
+W425,042563019396,Woodstock,Frozen Dark & White Chocolate Dipped Fruit Bites -Mixed Berry_8 oz,Frozen,fbag8,9.6,0.288
+W426,042563019402,Woodstock,Frozen Dark & White Chocolate Dipped Fruit Bites -Orange_8 oz,Frozen,fbag8,8.9,0.257
+W427,,Woodstock,Organic Dark Chocolate Peanut Butter Cups_3.68 oz,Nut Butters,jar4,8.9,0.294
+W428,042563019426,Woodstock,Organic Dark Chocolate Almond Butter Cups_3.68 oz,Nut Butters,jar4,12.2,0.296
+W429,042563019440,Woodstock,Organic Banana Water 11.2 oz_ 12 pack,Beverages,bottle17,47.7,0.315
+W43,042563007638,Woodstock,Organic Frozen Mango Chunks,Frozen Fruit,fbag12,9.7,0.307
+W430,042563019457,Woodstock,Organic Banana Water - Individual Can_ 11.2 oz,Beverages,bottle12,46.1,0.321
+W431,042563019433,Woodstock,Organic Dark Chocolate Cashew Butter Cups_3.68 oz,Nut Butters,jar4,5.8,0.268
+W44,042563018252,Woodstock,Organic Frozen Pineapple Chunks,Frozen Fruit,fbag12,14.9,0.298
+W440,042563018443,Woodstock,Woodstock Plant Powered Plates Organic Carrot Spirals 12 oz,Frozen,fveg10,7.6,0.262
+W441,042563018573,Woodstock,Woodstock Organic Clusters 3 oz,Confectionery,cartonSoup,10.8,0.285
+W443,042563018580,Woodstock,Woodstock Organic Dark Chocolate Coconut Clusters with Pumpkin Seeds + Sunflower Seeds + Chia Seeds 3 oz,Nuts & Seeds,cartonSoup,8.7,0.294
+W444,042563018597,Woodstock,Woodstock Organic Dark Chocolate Coconut Clusters 3 oz,Confectionery,cartonSoup,6.8,0.294
+W445,042563018313,Woodstock,Woodstock Plant Powered Plates Organic Zucchini Spirals 12 oz,Frozen,fbag12,10.4,0.272
+W446,042563018320,Woodstock,Woodstock Plant Powered Plates Organic Squash Spirals 12 oz,Frozen,fveg10,9.6,0.284
+W447,042563018337,Woodstock,Woodstock Plant Powered Plates Organic Cauliflower Gnocchi 12 oz,Frozen,fveg10,9.8,0.269
+W448,042563018382,Woodstock,Woodstock Plant Powered Plates Organic With Cauliflower Broccoli & Carrots Riced Veggies & Cheese 12 oz,Frozen,fveg10,9.2,0.257
+W449,042563018344,Woodstock,Woodstock Plant Powered Plates Organic Broccoli Gnocchi with Creamy Pesto Sauce 12 oz,Frozen,fveg10,8.2,0.308
+W45,042563018429,Woodstock,Organic Frozen Tropical Blend,Frozen Fruit,fveg10,8.0,0.271
+W450,042563017170,Woodstock,Woodstock MiniMe's Organic Dark Chocolate Rice Bites 8 - 2.1 oz Bags,Confectionery,cartonSoup,10.0,0.286
+W451,042563018566,Woodstock,Woodstock Smooth Peanut Butter 16 oz,Nut Butters,cartonSoup,11.5,0.311
+W452,042563018559,Woodstock,Woodstock Smooth Unsalted Peanut Butter 16 oz,Nut Butters,cartonSoup,10.9,0.33
+W453,042563017187,Woodstock,"Organic Rice Bites, Milk Chocolate - 8 ct _16.8 oz",Confectionery,bag20,6.7,0.275
+W454,042563017194,Woodstock,"Organic Rice Bites, Strawberry Yogurt- 8 ct_16.8 oz",Confectionery,bag20,12.2,0.275
+W46,042563200466,Woodstock,Organic Frozen Antioxidant Fruit Blend,Frozen Fruit,fbag32,10.9,0.26
+W47,042563016289,Woodstock,Organic Frozen Pomegranate Kernels,Frozen Fruit,fbag8,15.3,0.285
+W48,042563018917,Woodstock,Organic Frozen Dragon Fruit Cubes,Frozen Fruit,fbag12,13.3,0.277
+W49,042563018931,Woodstock,Organic Frozen Passion Fruit Cubes,Frozen Fruit,fbag12,9.5,0.312
+W51,042563008413,Woodstock,Organic Dry Roasted & Salted Almonds,Nuts & Seeds,pouch8,11.8,0.321
+W52,042563008390,Woodstock,Organic Tamari Roasted Almonds,Nuts & Seeds,pouch8,11.9,0.285
+W53,042563008277,Woodstock,Organic Unsalted Whole Cashews,Nuts & Seeds,pouch8,11.9,0.269
+W54,042563008284,Woodstock,Organic Dry Roasted & Salted Cashews,Nuts & Seeds,pouch8,11.2,0.325
+W55,042563012519,Woodstock,Organic Brazil Nuts,Nuts & Seeds,pouch8,12.6,0.333
+W57,042563008604,Woodstock,Raw Walnuts Halves & Pieces,Nuts & Seeds,pouch8,10.8,0.317
+W58,042563008314,Woodstock,Organic Dry Roasted & Salted Pistachios,Nuts & Seeds,pouch8,5.9,0.301
+W59,042563008338,Woodstock,Organic Shelled & Unsalted Pumpkin Seeds,Nuts & Seeds,pouch10,9.6,0.29
+W60,042563003548,Woodstock,Organic Tamari Pumpkin Seeds,Nuts & Seeds,pouch8,13.0,0.332
+W61,042563016005,Woodstock,Organic Hulled & Unsalted Sunflower Seeds,Nuts & Seeds,pouch10,9.8,0.33
+W62,042563016159,Woodstock,Organic Black Chia Seeds,Nuts & Seeds,pouch8,9.5,0.312
+W63,042563008291,Woodstock,Organic Flax Seed,Nuts & Seeds,pouch10,6.2,0.278
+W64,042563019259,Woodstock,Organic Peanuts Roasted & Salted,Nuts & Seeds,pouch8,6.1,0.328
+W66,042563009120,Woodstock,Organic Crunchy Peanut Butter,Nut Butters,jar24,6.4,0.282
+W67,042563009137,Woodstock,Organic Smooth Peanut Butter No Salt,Nut Butters,jar16,12.1,0.29
+W68,042563009144,Woodstock,Organic Crunchy Peanut Butter No Salt,Nut Butters,jar16,12.6,0.322
+W69,042563009175,Woodstock,Organic Almond Butter Smooth,Nut Butters,jar24,11.0,0.286
+W70,042563009199,Woodstock,Organic Almond Butter Crunchy,Nut Butters,jar16,9.4,0.308
+W71,026938736439,Woodstock,Organic Cashew Butter,Nut Butters,jar16,5.9,0.306
+W72,042563009151,Woodstock,Organic Sesame Tahini,Nut Butters,jar16,9.1,0.329
+W74,042563007447,Woodstock,Organic Tomato Ketchup 15 oz,Condiments,bottle17,8.2,0.362
+W79,042563016562,Woodstock,Organic Original BBQ Sauce,Condiments,bottle17,6.6,0.312
+W80,042563016579,Woodstock,Organic Hickory BBQ Sauce,Condiments,bottle17,6.1,0.314
+W83,042563016548,Woodstock,Organic Kosher Dill Pickle Spears,Condiments,jar32,11.8,0.363
+W84,042563013646,Woodstock,Organic Bread & Butter Pickles,Condiments,jar24,11.3,0.321
+W85,042563019020,Woodstock,Organic Pitted Kalamata Olives,Condiments,jar8,8.2,0.336
+W86,042563018511,Woodstock,Ghost Pepper Naga Jolokia Hot Sauce,Condiments,bottle5,9.4,0.306
+W88,042563017712,Woodstock,Organic Instant Oats,Cereal,bag24,21.8,0.318
+W89,042563017729,Woodstock,5 Grain Hot Cereal,Cereal,bag24,13.1,0.265
+W90,042563009748,Woodstock,Organic Cane Sugar,Baking,bag32,8.5,0.321
+W94,042563008055,Woodstock,Organic Medjool Dates,Dried Fruit,bag12,14.0,0.335
+W96,042563019204,Woodstock,Organic Dried Apricots,Dried Fruit,bag7,12.5,0.282
+WAT001,31667906,Waterloo,Spk Wtr Tang Ruby Red 2/,Beverages,can12std,20.2,0.282
+WAT002,31544085,Waterloo,Guava Berry Sparkling Water 2/,Beverages,bottle12,35.6,0.335
+WAT003,30361423,Waterloo,Sparkling Water Raspberry Nectarine 2/,Beverages,bottle12,30.1,0.319
+WAT004,29405343,Waterloo,Sparkling Water Tropical Fruit 2/,Beverages,bottle12,21.4,0.316
+WAT005,25539233,Waterloo,Sparkling Water Summer Berry 2/,Beverages,bottle12,39.8,0.307
+WAT006,23600300,Waterloo,Sparkling Water Grape 2/,Beverages,bottle12,30.4,0.31
+WAT007,23600485,Waterloo,Sparkling Water Strawberry 2/,Beverages,bottle12,39.7,0.282
+WAT008,25357899,Waterloo,Sparkling Water Peach 2/,Beverages,bottle12,29.2,0.305
+WAT009,28129158,Waterloo,Sparkling Water Cherry Limeade 2/,Beverages,bottle12,20.0,0.335
+WAT010,28129073,Waterloo,Sparkling Water Blackberry Lemonade 2/,Beverages,bottle12,28.3,0.332
+WAT011,22444165,Waterloo,Sparkling Water Black Cherry 2/,Beverages,bottle12,22.3,0.326
+WAT012,22443908,Waterloo,Sparkling Water Lemon-Lime 2/,Beverages,bottle12,29.9,0.313
+WAT013,192150236016,Waterloo,Ruby Red Tangerine,Beverages,can12std,21.4,0.311
+WAT014,192150200758,Waterloo,Watermelon Sparkling Water,Beverages,bottle12,21.0,0.309
+WAT015,192150202660,Waterloo,Summer Berry Sparkling Water,Beverages,bottle12,25.2,0.329
+WAT016,192150202806,Waterloo,Sparkling Water Lemon Lime Naturally Flavored with other Natural Flavors,Beverages,bottle12,33.8,0.322
+WAT017,192150237624,Waterloo,Spiced Mango Sorbet,Beverages,can12std,37.2,0.279
+WAT018,192150237792,Waterloo,Huckleberry Cobbler Sparkling Water,Beverages,bottle12,39.0,0.285
+WAT019,192150204886,Waterloo,Strawberry Sparkling Water,Beverages,bottle12,24.1,0.268
+WAT020,192150214236,Waterloo,Blackberry Lemonade,Beverages,can12std,30.5,0.271
+WAT021,192150212492,Waterloo,Sparkling Water Cherry Limeade Naturally Flavored with other Natural Flavors,Beverages,bottle12,39.3,0.326
+WAT022,192150218500,Waterloo,Spiced Apple Sparkling Water,Beverages,bottle12,39.4,0.319
+WAT023,192150211570,Waterloo,Cranberry Sparkling Water,Beverages,bottle12,36.8,0.272
+WAT024,192150207542,Waterloo,Blueberry Sparkling Water,Beverages,bottle12,32.9,0.282
+WAT025,192150202974,Waterloo,Grapefruit Sparkling Water,Beverages,bottle12,29.1,0.265
+WAT026,09125940,Waterloo,Cherry Limeade Sparkling Water,Beverages,bottle12,31.1,0.304
+WAT027,192150237310,Waterloo,Sparkling Water,Beverages,bottle12,32.7,0.318
+WAT028,192150242192,Waterloo,Sparking Water Melon Medley,Beverages,bottle12,37.4,0.305
+FD115,042563602208,Field Day,Organic Crunchy Peanut Butter,Nut Butters,jar24,14.2,0.276
+FD65,042563606039,Field Day,Almond Butter Filled Pretzels,Snacks,jar13,33.5,0.331
+FD32,042563607166,Field Day,Organic Tomato Basil Soup,Soups,cartonSoup,25.1,0.261

@@ -1,0 +1,5 @@
+# requirements-dev.txt
+pytest
+httpx
+ruff
+mypy
