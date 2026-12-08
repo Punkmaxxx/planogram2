@@ -13,7 +13,7 @@ staged rows and validates every barcode against docs/INGESTION.md:
   and PLU codes such as "424") never produce a stored barcode: the field
   stays blank, the raw value is preserved in vendor_code, and the row is
   queued for human resolution.
-* Barcodes are unique within the file; a UPC already in the catalogue is an overlap — it merges as a vendor listing.
+* Barcodes are unique in-file; catalogue overlaps merge as listings.
 * velocity and margin are never written here.
 """
 
@@ -315,7 +315,7 @@ def ingest_file(
                     Issue(
                         "VENDOR_OVERLAP",
                         Severity.WARN,
-                        "UPC already in the catalogue; merges as a vendor listing, not a second row",
+                        "UPC already in the catalogue; merges as a vendor listing",
                     )
                 )
         rows.append(row)

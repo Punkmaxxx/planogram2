@@ -1,0 +1,3 @@
+-- Per-vendor listings for one canonical product.
+-- Applied by SQLModel.metadata.create_all at startup; recorded here.
+-- One listing per vendor per product; overlaps merge, never duplicate.
