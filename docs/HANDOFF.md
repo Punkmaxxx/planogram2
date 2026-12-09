@@ -190,3 +190,19 @@ many vendors; overlap merges into listings, never a second row.
 - Coverage reality: the legacy and vendor assortments are near-disjoint.
   GTIN overlap is 2 rows; unique description-prefix matching adds 18. Any
   future enrichment needs a real UPC lookup, not this file.
+
+## Uncertain-digit resolution (2026-12-09)
+
+- 5 queued International Harvest rows (`?739446...`) resolved via checksum,
+  each uniquely to a leading `0`, normalised to 12-digit UPC-A and imported as
+  RNF0633-RNF0637. Rainforest queue is now 12 rows with 0 `?` codes.
+- Rainforest workbook codes unwrapped from `="..."` formulas to plain text
+  (645 cells) after `openpyxl` dropped the cached values on save.
+- Re-import was run twice by accident: 5 inserted, then 0 inserted, 637
+  merged. `RNF0001` and the other 632 codes were preserved, confirming the
+  merge path is idempotent.
+- The 5 new descriptions are thin (`Organic`, `Organic Coconut`) because the
+  vendor file itself truncates; row 420 ends `(12` so its case-pack flag is
+  missed by the `N x size` regex.
+- STILL QUEUED: 12 Rainforest rows (4 checksum, 6 length, 2 pita dupes), 40
+  KEHE, 4 LIPARI.

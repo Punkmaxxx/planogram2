@@ -1,0 +1,6 @@
+action,vendor,source_row,raw_code,resolved,resolved_ean13,valid_digits,confidence,note
+RESOLVE,RAINFOR,416,?739446010112,739446010112,0739446010112,0,unique,unique checksum solution
+RESOLVE,RAINFOR,420,?739446401477,739446401477,0739446401477,0,unique,unique checksum solution
+RESOLVE,RAINFOR,421,?739446400555,739446400555,0739446400555,0,unique,unique checksum solution
+RESOLVE,RAINFOR,430,?739446401354,739446401354,0739446401354,0,unique,unique checksum solution
+RESOLVE,RAINFOR,431,?739446400463,739446400463,0739446400463,0,unique,unique checksum solution

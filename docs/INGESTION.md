@@ -98,3 +98,19 @@ legacy file remains `verified = 0`.
 15. `source_url` is not available from the legacy CSV and stays blank.
 16. Every commit backs up the DB to `planogram.db.before-enrich-<ts>` and
     writes `data/recovery-pre-enrich-<ts>.csv` before writing.
+
+## Uncertain-digit resolution (rule 17)
+
+17. A single `?` digit is recoverable from the GS1 check digit: the weights are
+    1 and 3, both invertible mod 10, so exactly one substitution validates.
+    Two `?`s or a non-GTIN length are not recoverable and stay queued.
+    `tools/solve_unknown_digits.py` proposes; a human confirms before
+    `--apply`. A resolved 13-digit form beginning `0` is normalised to the
+    12-digit UPC-A and the 13-digit string kept in the proposal for audit.
+    Apply writes the VENDOR WORKBOOK by `source_row`, never the staging CSV,
+    because `import_vendor` regenerates staging from the workbook.
+
+18. `openpyxl` drops cached formula results on save. Any workbook whose codes
+    are stored as `="..."` stops reading under `data_only=True` and ingestion
+    fails to find the barcode column. `apply_proposals` therefore unwraps
+    column A to plain text on every save.
