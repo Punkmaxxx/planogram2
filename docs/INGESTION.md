@@ -114,3 +114,15 @@ legacy file remains `verified = 0`.
     are stored as `="..."` stops reading under `data_only=True` and ingestion
     fails to find the barcode column. `apply_proposals` therefore unwraps
     column A to plain text on every save.
+
+## Case packs (D4 decision, 2026-12-09)
+
+19. Case packs stay imported AND flagged. Measured: all 67 `CASE_PACK` rows
+    are genuine cases or multipacks, 0 false positives, and only 5 have a real
+    unit twin. Pruning would delete ~62 products. They are therefore kept, but
+    a case row is not a shelf unit — a planogram must not model a 12-pack as
+    one facing.
+20. The 35-character truncation eats the quantity on the rows where the
+    pattern sits past the cut, so `CASE_PACK` and `TRUNCATED_DESCRIPTION` are
+    expected to co-occur. Until a `case_pack` field exists, quantity is only
+    recoverable from the vendor workbook, not from the staging CSV.
