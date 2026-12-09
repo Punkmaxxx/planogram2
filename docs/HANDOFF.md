@@ -232,3 +232,21 @@ many vendors; overlap merges into listings, never a second row.
 - Both source workbooks live outside the repo and are NOT committed.
 - Overlap is poor because both exports are HBC-only: 87 of 1907 items appear
   in movement at all. Grocery has no velocity source yet.
+
+## Where we stopped (2026-12-09)
+
+- Dimension coverage was the blocker for the editor slice: 0 of 1907 products
+  had depth, so nothing was placeable. Preset fill from formats.csv now covers
+  the 23 products that have a format. Still 1884 with no format and no dims.
+- NEXT: port the vertical slice from 1.0 — Fixture/Shelf/Placement/RuleRow
+  tables, geometry.py verbatim, rules.py evaluator verbatim, units arithmetic
+  (`facings x floor(usable_depth / product_depth) x stack`), hard-rule blocking,
+  measurement queue. Autofill and proposals AFTER that slice is green.
+- OPEN: grocery has no velocity source. Both SPINS exports are HBC-only, so
+  velocity is 31 rows. Autofill ranking leans on velocity and will be inert on
+  the grocery bulk until a grocery movement extract exists.
+- OPEN: `format` assignment at scale is the real dimension blocker and is the
+  D1 UPC-lookup problem again.
+- 1.0 is read-only reference at ~/Documents/planogram. Its models.py, rules.py,
+  geometry.py and autofill.py are the port sources; README documents the
+  invariants (depth is capacity, autofill never mutates).
