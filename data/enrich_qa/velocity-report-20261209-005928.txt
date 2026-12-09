@@ -1,0 +1,6 @@
+plan generated 20261209-005928
+products: 1907
+velocity rows: 31 (1.63%)
+prune candidates: 23
+prune conflicts (sold but listed not-sold): 7
+velocity is store-only; regional-only items stay NULL
