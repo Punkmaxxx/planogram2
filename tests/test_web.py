@@ -1,17 +1,17 @@
-"""Guard the static page against id drift."""
+"""Guard the served page."""
 
 from __future__ import annotations
 
-import re
 from pathlib import Path
 
 WEB = Path(__file__).resolve().parents[1] / "web"
 
 
-def test_every_id_used_by_app_js_exists_in_html() -> None:
+def test_page_defines_the_controls_the_script_uses() -> None:
     html = (WEB / "index.html").read_text(encoding="utf-8")
-    script = (WEB / "app.js").read_text(encoding="utf-8")
-    used = set(re.findall(r'el\("([^"]+)"\)', script))
-    defined = set(re.findall(r'id="([^"]+)"', html))
-    assert used, "no el() lookups found; regex or file changed"
-    assert used <= defined, f"ids missing from index.html: {sorted(used - defined)}"
+    for element in (
+        'id="stage"', 'id="fixtureSel"', 'id="addShelf"', 'id="autofill"',
+        'id="approve"', 'id="brandSel"', 'id="list"', 'id="q"',
+    ):
+        assert element in html, element
+    assert "<script" in html

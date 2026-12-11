@@ -59,7 +59,8 @@ class ShelfPatch(BaseModel):
 
 
 class PlacementIn(BaseModel):
-    product_code: str
+    product_code: str = ""
+    product_id: int | None = None
     x_mm: int = Field(default=0, ge=0)
     facings: int = Field(default=1, ge=1, le=6)
     stack: int = Field(default=1, ge=1, le=6)
@@ -107,7 +108,8 @@ class FindingOut(BaseModel):
 
 class PlacementOut(BaseModel):
     id: int
-    product_code: str
+    product_id: int
+    product_code: str = ""
     x_mm: int
     facings: int
     stack: int
@@ -192,6 +194,7 @@ class ApplyOut(BaseModel):
 
 
 class CatalogueItem(BaseModel):
+    id: int
     code: str
     brand: str
     category: str
@@ -212,3 +215,19 @@ class CataloguePage(BaseModel):
 class Facets(BaseModel):
     brands: list[str]
     categories: list[str]
+
+
+class MoveIn(BaseModel):
+    before_id: int | None = None
+    delta: int | None = None
+
+
+class SwapIn(BaseModel):
+    other_id: int
+
+
+class MeasurementIn(BaseModel):
+    width_mm: int = Field(ge=1, le=10_000)
+    height_mm: int = Field(ge=1, le=10_000)
+    depth_mm: int = Field(ge=1, le=10_000)
+    weight_g: int = Field(ge=1, le=1_000_000)

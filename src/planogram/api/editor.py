@@ -5,6 +5,8 @@ through `layout.place`, so dimension and overlap gating cannot be bypassed.
 """
 
 
+import csv
+import io
 import json
 from collections.abc import Callable, Iterator
 from dataclasses import asdict
@@ -22,12 +24,13 @@ from planogram.api.schemas import (
     ApplyOut,
     AutofillIn,
     CatalogueItem,
-    CataloguePage,
     Facets,
     FindingOut,
     FixtureIn,
     FixtureOut,
     LayoutOut,
+    MeasurementIn,
+    MoveIn,
     PlacementIn,
     PlacementOut,
     PlacementPatch,
@@ -42,6 +45,7 @@ from planogram.api.schemas import (
     ShelfOut,
     ShelfPatch,
     SkipOut,
+    SwapIn,
 )
 from planogram.errors import Problem
 from planogram.models import Fixture, Placement, Product, ProposalRow, RuleRow, Shelf
@@ -79,6 +83,7 @@ def shelf_out(session: Session, shelf: Shelf) -> ShelfOut:
         )
         placements.append(
             PlacementOut(
+                product_id=product.id or 0,
                 id=placement.id or 0,
                 product_code=product.code,
                 x_mm=placement.x_mm,
@@ -128,7 +133,7 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
         category: str = "",
         limit: int = 60,
         offset: int = 0,
-    ) -> CataloguePage:
+    ) -> list[CatalogueItem]:
         statement = select(Product)
         if q:
             statement = statement.where(col(Product.description).contains(q))
@@ -138,10 +143,9 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
             statement = statement.where(Product.category == category)
         rows = session.exec(statement.order_by("brand", "description")).all()
         page = rows[offset : offset + limit]
-        return CataloguePage(
-            total=len(rows),
-            items=[
+        return [
                 CatalogueItem(
+                    id=row.id or 0,
                     code=row.code,
                     brand=row.brand,
                     category=row.category,
@@ -154,8 +158,7 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
                     placeable=units.placeable(row.width_mm, row.height_mm, row.depth_mm),
                 )
                 for row in page
-            ],
-        )
+        ]
 
     @router.get("/facets")
     def facets(session: SessionDep) -> Facets:
@@ -231,11 +234,13 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
         shelf_id: int, payload: PlacementIn, session: SessionDep
     ) -> PlacementOut:
         shelf = _get(session, Shelf, shelf_id, "shelf")
-        product = session.exec(
-            select(Product).where(Product.code == payload.product_code)
-        ).first()
+        product = (
+            session.get(Product, payload.product_id)
+            if payload.product_id is not None
+            else session.exec(select(Product).where(Product.code == payload.product_code)).first()
+        )
         if product is None:
-            raise Problem(404, "NOT_FOUND", f"no product with code {payload.product_code!r}")
+            raise Problem(404, "NOT_FOUND", "no such product")
         placement = layout.place(
             session,
             shelf,
@@ -381,6 +386,7 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
         return [ProductOut.model_validate(row, from_attributes=True) for row in rows]
 
     attach_proposals(router, session_dep)
+    attach_compat(router, session_dep)
     return router
 
 
@@ -476,3 +482,172 @@ def attach_proposals(router: APIRouter, session_dep: Callable[[], Iterator[Sessi
         _demote(session, _fixture_of(session, shelf))
         session.commit()
         return ApplyOut(applied=applied, skipped=skipped, shelf=shelf_out(session, shelf))
+
+
+def layout_out(session: Session, fixture: Fixture) -> LayoutOut:
+    shelves = session.exec(
+        select(Shelf).where(Shelf.fixture_id == fixture.id).order_by("elevation_mm")
+    ).all()
+    return LayoutOut(
+        fixture=FixtureOut.model_validate(fixture, from_attributes=True),
+        shelves=[shelf_out(session, shelf) for shelf in shelves],
+    )
+
+
+def repack(session: Session, shelf: Shelf, order: list[Placement]) -> None:
+    """Assign x left to right, honouring each placement's real extent."""
+    x = 0
+    for placement in order:
+        placement.x_mm = x
+        session.add(placement)
+        product = session.get(Product, placement.product_id)
+        if product is not None:
+            x += units.extent(placement.orientation, product.width_mm, product.depth_mm)
+
+
+def ordered(session: Session, shelf_id: int) -> list[Placement]:
+    return [placement for placement, _ in layout.shelf_placements(session, shelf_id)]
+
+
+def attach_compat(router: APIRouter, session_dep: Callable[[], Iterator[Session]]) -> None:
+    """Routes the ported page expects that the original 2.0 surface lacked."""
+    SessionDep = Annotated[Session, Depends(session_dep)]
+
+    @router.get("/fixtures/{fixture_id}/layout")
+    def fixture_layout(fixture_id: int, session: SessionDep) -> LayoutOut:
+        return layout_out(session, _get(session, Fixture, fixture_id, "fixture"))
+
+    @router.get("/shelves/{shelf_id}/findings")
+    def shelf_findings(shelf_id: int, session: SessionDep) -> list[FindingOut]:
+        shelf = _get(session, Shelf, shelf_id, "shelf")
+        return [
+            FindingOut(
+                rule_type=finding.rule_type,
+                severity=finding.severity,
+                message=finding.message,
+                placement_ids=list(finding.placement_ids),
+            )
+            for finding in layout.findings(session, shelf)
+        ]
+
+    @router.delete("/shelves/{shelf_id}/placements", status_code=status.HTTP_204_NO_CONTENT)
+    def clear_shelf(shelf_id: int, session: SessionDep) -> Response:
+        shelf = _get(session, Shelf, shelf_id, "shelf")
+        for placement in ordered(session, shelf_id):
+            session.delete(placement)
+        _demote(session, _fixture_of(session, shelf))
+        session.commit()
+        return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+    @router.post("/shelves/{shelf_id}/auto-space")
+    def auto_space(shelf_id: int, session: SessionDep) -> ShelfOut:
+        shelf = _get(session, Shelf, shelf_id, "shelf")
+        repack(session, shelf, ordered(session, shelf_id))
+        _demote(session, _fixture_of(session, shelf))
+        session.commit()
+        return shelf_out(session, shelf)
+
+    @router.post("/placements/{placement_id}/move")
+    def move_placement(
+        placement_id: int, payload: MoveIn, session: SessionDep
+    ) -> ShelfOut:
+        placement = _get(session, Placement, placement_id, "placement")
+        shelf = _get(session, Shelf, placement.shelf_id, "shelf")
+        order = [p for p in ordered(session, shelf.id or 0) if p.id != placement.id]
+        if payload.before_id is not None:
+            index = next(
+                (i for i, p in enumerate(order) if p.id == payload.before_id), len(order)
+            )
+            order.insert(index, placement)
+        else:
+            target = placement.x_mm + (payload.delta or 0)
+            index = next((i for i, p in enumerate(order) if p.x_mm > target), len(order))
+            order.insert(index, placement)
+        repack(session, shelf, order)
+        _demote(session, _fixture_of(session, shelf))
+        session.commit()
+        return shelf_out(session, shelf)
+
+    @router.post("/placements/{placement_id}/swap")
+    def swap_placement(
+        placement_id: int, payload: SwapIn, session: SessionDep
+    ) -> ShelfOut:
+        placement = _get(session, Placement, placement_id, "placement")
+        shelf = _get(session, Shelf, placement.shelf_id, "shelf")
+        order = ordered(session, shelf.id or 0)
+        mine = next((i for i, p in enumerate(order) if p.id == placement.id), None)
+        other = next((i for i, p in enumerate(order) if p.id == payload.other_id), None)
+        if mine is not None and other is not None and mine != other:
+            order[mine], order[other] = order[other], order[mine]
+            repack(session, shelf, order)
+            _demote(session, _fixture_of(session, shelf))
+            session.commit()
+        return shelf_out(session, shelf)
+
+    @router.delete("/fixtures/{fixture_id}", status_code=status.HTTP_204_NO_CONTENT)
+    def delete_fixture(fixture_id: int, session: SessionDep) -> Response:
+        fixture = _get(session, Fixture, fixture_id, "fixture")
+        for shelf in session.exec(select(Shelf).where(Shelf.fixture_id == fixture_id)).all():
+            for placement in ordered(session, shelf.id or 0):
+                session.delete(placement)
+            session.delete(shelf)
+        session.delete(fixture)
+        session.commit()
+        return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+    @router.patch("/products/{product_id}/measurements")
+    def measure_by_id(
+        product_id: int, payload: MeasurementIn, session: SessionDep
+    ) -> dict[str, object]:
+        product = _get(session, Product, product_id, "product")
+        product.width_mm = payload.width_mm
+        product.height_mm = payload.height_mm
+        product.depth_mm = payload.depth_mm
+        product.weight_g = payload.weight_g
+        product.verified = True
+        product.measured_at = datetime.now(UTC)
+        session.add(product)
+        session.commit()
+        return {"code": product.code}
+
+    @router.get("/fixtures/{fixture_id}/export.csv")
+    def export_csv(fixture_id: int, session: SessionDep) -> Response:
+        fixture = _get(session, Fixture, fixture_id, "fixture")
+        buffer = io.StringIO()
+        writer = csv.writer(buffer)
+        writer.writerow(
+            ["fixture", "shelf", "elevation_mm", "x_mm", "code", "facings", "stack",
+             "extent_mm", "total_units"]
+        )
+        for shelf in session.exec(select(Shelf).where(Shelf.fixture_id == fixture_id)).all():
+            for entry in shelf_out(session, shelf).placements:
+                writer.writerow(
+                    [fixture.name, shelf.id, shelf.elevation_mm, entry.x_mm,
+                     entry.product_code, entry.facings, entry.stack,
+                     entry.extent_mm, entry.total_units]
+                )
+        return Response(
+            buffer.getvalue(),
+            media_type="text/csv",
+            headers={"content-disposition": f'attachment; filename="{fixture.name}.csv"'},
+        )
+
+    @router.get("/fixtures/{fixture_id}/pack.html")
+    def export_pack(fixture_id: int, session: SessionDep) -> Response:
+        fixture = _get(session, Fixture, fixture_id, "fixture")
+        rows = []
+        for shelf in session.exec(select(Shelf).where(Shelf.fixture_id == fixture_id)).all():
+            for entry in shelf_out(session, shelf).placements:
+                rows.append(
+                    f"<tr><td>{shelf.elevation_mm}</td><td>{entry.x_mm}</td>"
+                    f"<td>{entry.product_code}</td><td>{entry.facings}</td>"
+                    f"<td>{entry.stack}</td><td>{entry.total_units}</td></tr>"
+                )
+        html = (
+            "<!doctype html><meta charset=utf-8><title>Pack list</title>"
+            f"<h1>{fixture.name}</h1><table border=1 cellpadding=4>"
+            "<tr><th>elev</th><th>x</th><th>code</th><th>f</th><th>s</th><th>units</th></tr>"
+            + "".join(rows)
+            + "</table>"
+        )
+        return Response(html, media_type="text/html")

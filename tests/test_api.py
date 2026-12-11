@@ -208,10 +208,10 @@ def test_fixtures_are_listed(tmp_path: Path) -> None:
 def test_catalogue_filters_and_marks_placeable(tmp_path: Path) -> None:
     client = client_for(tmp_path)
     body = client.get("/api/v1/catalogue?q=D").json()
-    by_code = {item["code"]: item for item in body["items"]}
+    by_code = {item["code"]: item for item in body}
     assert by_code["A1"]["placeable"] is True
     assert by_code["A2"]["placeable"] is False
-    assert client.get("/api/v1/catalogue?brand=Nobody").json()["items"] == []
+    assert client.get("/api/v1/catalogue?brand=Nobody").json() == []
 
 
 def test_facets_exclude_blanks(tmp_path: Path) -> None:
@@ -219,3 +219,101 @@ def test_facets_exclude_blanks(tmp_path: Path) -> None:
     body = client.get("/api/v1/facets").json()
     assert body["brands"] == ["B"]
     assert body["categories"] == ["C"]
+
+
+def two_placements(client: TestClient, shelf_id: int) -> tuple[int, int]:
+    first = client.post(
+        f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1", "x_mm": 0}
+    ).json()
+    second = client.post(
+        f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1", "x_mm": 200}
+    ).json()
+    return first["id"], second["id"]
+
+
+def test_layout_alias_matches_fixture(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, _ = fixture_with_shelf(client)
+    assert client.get(f"/api/v1/fixtures/{fixture_id}/layout").json() == (
+        client.get(f"/api/v1/fixtures/{fixture_id}").json()
+    )
+
+
+def test_findings_endpoint_returns_list(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    assert client.get(f"/api/v1/shelves/{shelf_id}/findings").json() == []
+
+
+def test_clear_shelf(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    two_placements(client, shelf_id)
+    assert client.delete(f"/api/v1/shelves/{shelf_id}/placements").status_code == 204
+    body = client.get(f"/api/v1/fixtures/{fixture_id}").json()
+    assert body["shelves"][0]["placements"] == []
+
+
+def test_auto_space_packs_left(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    first, second = two_placements(client, shelf_id)
+    body = client.post(f"/api/v1/shelves/{shelf_id}/auto-space").json()
+    xs = {p["id"]: p["x_mm"] for p in body["placements"]}
+    assert xs[first] == 0
+    assert xs[second] == 100
+
+
+def test_move_before_id(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    first, second = two_placements(client, shelf_id)
+    body = client.post(f"/api/v1/placements/{second}/move", json={"before_id": first}).json()
+    assert [p["id"] for p in body["placements"]] == [second, first]
+
+
+def test_move_delta_to_end(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    first, second = two_placements(client, shelf_id)
+    body = client.post(f"/api/v1/placements/{first}/move", json={"delta": 999}).json()
+    assert [p["id"] for p in body["placements"]] == [second, first]
+
+
+def test_swap(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    first, second = two_placements(client, shelf_id)
+    body = client.post(f"/api/v1/placements/{first}/swap", json={"other_id": second}).json()
+    assert [p["id"] for p in body["placements"]] == [second, first]
+
+
+def test_delete_fixture(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, _ = fixture_with_shelf(client)
+    assert client.delete(f"/api/v1/fixtures/{fixture_id}").status_code == 204
+    assert client.get(f"/api/v1/fixtures/{fixture_id}").status_code == 404
+
+
+def test_measure_by_id_marks_verified(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    item = client.get("/api/v1/catalogue?q=D").json()
+    bare = next(row for row in item if row["code"] == "A2")
+    response = client.patch(
+        f"/api/v1/products/{bare['id']}/measurements",
+        json={"width_mm": 10, "height_mm": 10, "depth_mm": 10, "weight_g": 10},
+    )
+    assert response.status_code == 200
+    assert client.get("/api/v1/catalogue?q=D").json()[0]["placeable"] is True
+
+
+def test_exports(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    two_placements(client, shelf_id)
+    csv_response = client.get(f"/api/v1/fixtures/{fixture_id}/export.csv")
+    assert csv_response.status_code == 200
+    assert "A1" in csv_response.text
+    pack = client.get(f"/api/v1/fixtures/{fixture_id}/pack.html")
+    assert pack.status_code == 200
+    assert "A1" in pack.text

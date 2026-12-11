@@ -124,6 +124,7 @@ def place(
             "INVALID_MEASUREMENT",
             f"{product.code} needs {extent_mm}mm, fixture is {fixture.width_mm}mm",
         )
+    x_mm = max(0, min(x_mm, max(0, fixture.width_mm - extent_mm)))
     occupied = spans(session, shelf.id or 0, exclude_id)
     if not geometry.is_clear(fixture.width_mm, occupied, x_mm, extent_mm):
         raise Problem(

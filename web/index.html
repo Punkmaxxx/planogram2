@@ -2,78 +2,750 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Planogram</title>
-<link rel="stylesheet" href="/static/style.css">
+<style>
+  :root{--bg:#0f1115;--panel:#161a20;--line:#2a313a;--fg:#e6e9ee;--dim:#8b95a3;
+        --acc:#3b82f6;--ok:#22c55e;--warn:#f59e0b;--bad:#ef4444}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font:12px/1.45 ui-sans-serif,system-ui,sans-serif;background:var(--bg);
+       color:var(--fg);display:grid;grid-template-rows:auto 1fr auto}
+  button,select,input{font:inherit;font-size:11px;color:var(--fg);background:#1d232b;
+       border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+  button:hover:not(:disabled){border-color:var(--acc);color:#fff}
+  button:disabled{opacity:.38;cursor:not-allowed}
+  button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+  button.danger:hover:not(:disabled){border-color:var(--bad);color:var(--bad)}
+  #toolbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 10px;
+       background:var(--panel);border-bottom:1px solid var(--line)}
+  #toolbar .spacer{flex:1}
+  #toolbar .sep{width:1px;height:20px;background:var(--line);margin:0 2px}
+  #selInfo{color:var(--dim);font-size:11px}
+  #body{display:grid;grid-template-columns:230px minmax(0,1fr) 250px;min-height:0}
+  aside{overflow:auto;background:var(--panel)}
+  #palette{border-right:1px solid var(--line);padding:8px}
+  #inspector{border-left:1px solid var(--line);padding:8px}
+  #canvasWrap{overflow:auto;padding:12px}
+  .sel{width:100%;margin-bottom:6px}
+  #stage{display:inline-block;position:relative}
+  #stage svg{display:block;background:#f7f8fa;border-radius:4px;user-select:none;
+       touch-action:none}
+  svg svg, svg image, svg text{pointer-events:none}
+  .hdr{font-weight:600;font-size:10px;letter-spacing:.08em;text-transform:uppercase;
+       color:var(--dim);margin:10px 0 6px}
+  .hdr button{padding:1px 6px;font-size:9px;text-transform:none;letter-spacing:0}
+  .p{border:1px solid var(--line);border-radius:4px;padding:4px 5px;margin-bottom:3px;
+     cursor:grab;font-size:10px;background:#1a1f26;overflow:hidden}
+  .p:hover{border-color:var(--acc)} .p.armed{border-color:var(--acc);background:#1e293b}
+  .p img{width:24px;height:24px;float:right;object-fit:contain;margin-left:5px}
+  .p b{display:block;color:var(--dim);font-weight:600;font-size:9px;text-transform:uppercase}
+  .p i{display:block;clear:both;color:var(--dim);font-style:normal;font-size:9px;padding-top:2px}
+  .band{fill:transparent;cursor:pointer} .band:hover{fill:rgba(59,130,246,.10)}
+  .item{cursor:grab}
+  body.dragging, body.dragging *{cursor:grabbing}
+  .gap{fill:url(#hatch);stroke:#b9c2cd;stroke-dasharray:3 3}
+  .row{display:flex;gap:4px;align-items:center;padding:3px 0;border-bottom:1px solid #1f242c}
+  .row .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px}
+  .row .nm b{display:block;color:var(--dim);font-size:9px;font-weight:600;
+       text-transform:uppercase;letter-spacing:.04em}
+  .row button{padding:1px 5px;font-size:10px}
+  #findingsBar{border-top:1px solid var(--line);background:var(--panel);padding:7px 10px;
+       min-height:34px;max-height:110px;overflow:auto;font-size:11px}
+  .hard{color:#fca5a5}.soft{color:#fcd34d}.ok{color:#86efac}.muted{color:var(--dim)}
+  .legend{font-size:10px;color:var(--dim);line-height:1.5}
+  .legend b{color:var(--fg)}
+  .row .mv{padding:0 2px;line-height:1.1;color:var(--dim);background:none;border:0;cursor:pointer}
+  .row .mv:hover{color:var(--fg)}
+  body.dragging, body.dragging *{cursor:grabbing}
+  .mnum{width:56px}
+  #measureBox .mq-row{cursor:pointer}
+  #measureBox .mq-row:hover{border-color:var(--acc)}
+  #measureBox input{padding:2px 4px;font-size:10px}
+  #measureBox .sel-row{background:#1e293b;border-color:var(--acc)}
+</style>
 </head>
 <body>
-<header>
-  <h1>Planogram</h1>
-  <select id="fixture-select"><option value="">— layout —</option></select>
-  <button id="zoom-out">−</button>
-  <button id="zoom-in">+</button>
-  <button id="new-fixture">New layout</button>
-  <button id="add-shelf">Add shelf</button>
-  <button id="delete-shelf">Delete shelf</button>
-  <button id="autofill">autofill</button>
-  <select id="randomness">
+
+<header id="toolbar">
+  <select id="fixtureSel"></select>
+  <button id="newLayout">New layout</button>
+  <span class="sep"></span>
+  <button id="addShelf" disabled>Add shelf</button>
+  <button id="delShelf" class="danger" disabled>Delete shelf</button>
+  <span class="sep"></span>
+  <button id="addGap" disabled>Add gap</button>
+  <button id="autoSpace" disabled>Auto space</button>
+  <button id="autofill" class="primary" disabled>Auto-fill</button>
+  <select id="rnd" title="Randomness">
     <option value="0">steady</option>
-    <option value="0.3">varied</option>
-    <option value="0.7">loose</option>
+    <option value="0.6" selected>varied</option>
+    <option value="1">wild</option>
   </select>
-  <select id="orientation">
+  <select id="orient" title="Orientation">
     <option value="front">front</option>
     <option value="side">side</option>
     <option value="top_stack">top stack</option>
   </select>
   <button id="approve">Approve</button>
-  <span id="status" class="badge">draft</span>
+  <span class="sep"></span>
+  <button id="exportCsv">CSV</button>
+  <button id="exportPack">Pack .html</button>
+  <span class="spacer"></span>
+  <span id="selInfo">No shelf selected</span>
 </header>
 
-<main>
-  <aside class="rail left">
-    <h2>Filter brand</h2>
-    <select id="filter-brand"><option value="">All brands</option></select>
-    <h2>Filter category</h2>
-    <select id="filter-category"><option value="">All categories</option></select>
-    <h2>Filter products</h2>
-    <input type="search" id="filter-text" placeholder="description…">
-    <h2>Catalogue (<span id="catalogue-total">0</span>)</h2>
-    <div id="catalogue"></div>
+<div id="body">
+  <aside id="palette">
+    <div class="hdr">Filter brand</div>
+    <select id="brandSel" class="sel"><option value="">All brands</option></select>
+    <div class="hdr">Filter category</div>
+    <select id="catSel" class="sel"><option value="">All categories</option></select>
+    <input id="q" placeholder="filter products" style="width:100%;margin:6px 0">
+    <div class="hdr">Catalogue <span id="count" class="muted"></span></div>
+    <div id="list"></div>
   </aside>
-
-  <section id="stage">
-    <div id="elevation">
-      <div class="ticks" id="ticks"></div>
-      <div id="bands"></div>
-      <div class="ruler" id="ruler"></div>
+  <main id="canvasWrap"><div id="stage"></div></main>
+  <aside id="inspector">
+    <div class="hdr">Terms</div>
+    <p class="legend"><b>Depth</b> is capacity only — it sets how many units fit
+      front-to-back and is never drawn as an axis.<br>
+      <b>Load</b> is the total weight of every unit on the shelf, counting all of them
+      front-to-back, against the shelf's rating.</p>
+    <div class="hdr">Shelf</div>
+    <div id="shelfInfo" class="muted">Click a shelf band in the elevation.</div>
+    <div class="hdr">Rating</div>
+    <div id="loadBox" class="muted">—</div>
+    <div class="hdr" style="display:flex;justify-content:space-between;align-items:center">
+      <span>Placements</span><button id="clearShelf" class="danger" disabled>Clear</button>
     </div>
-  </section>
-
-  <aside class="rail right">
-    <h2>Terms</h2>
-    <div class="finding">depth is capacity, never drawn</div>
-    <div class="finding">units = facings × deep × stack</div>
-    <div class="finding">a hard finding blocks approval</div>
-
-    <h2>Rating</h2>
-    <div class="meter"><i id="load-bar" style="width:0"></i></div>
-    <div class="finding" id="load-text">no shelf selected</div>
-    <button id="clear-shelf">clear</button>
-
-    <h2>Placements</h2>
-    <div id="placements">none selected</div>
-
-    <h2>Measure</h2>
-    <div class="finding">pending: <span id="pending-count">…</span></div>
-    <button id="load-queue">Queue</button>
-    <div id="queue"></div>
-
-    <h2>Rules</h2>
-    <div id="rules"></div>
+    <div id="placementList" class="muted">—</div>
+    <div class="hdr" style="display:flex;justify-content:space-between;align-items:center">
+      <span>Measure</span><button id="measureLoad" class="primary">Queue</button>
+    </div>
+    <div id="measureBox" class="muted">Click <b>Queue</b> to load pending rows.</div>
   </aside>
-</main>
+</div>
 
-<footer id="statusline">No shelf selected.</footer>
-<script src="/static/app.js"></script>
+<section id="findingsBar"><span class="muted">No shelf selected.</span></section>
+
+<script>
+const MM = 25.4, OZ = 28.349523125, LB = 453.59237;
+const inch = mm => mm / MM;
+const fmtIn = mm => (mm / MM).toFixed(1) + 'in';
+const mmOf = v => Math.round(v * MM);
+const lb = g => g / LB;
+const mass = g => g >= LB ? (g / LB).toFixed(2) + 'lb' : (g / OZ).toFixed(1) + 'oz';
+const isGap = p => p.brand === 'Gap';
+
+const S = {fixtureId:null, layout:null, shelf:null, catalogue:[], byId:new Map(),
+           brand:'', cat:'', armed:null, scale:.5};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const json = (method, body) => ({method, headers:{'content-type':'application/json'},
+                                 body: JSON.stringify(body)});
+
+async function api(path, opts) {
+  const r = await fetch('/api/v1' + path, opts);
+  if (r.ok) return r.status === 204 ? null : r.json();
+  let e = {code:'HTTP_' + r.status, detail:r.statusText};
+  try { e = await r.json(); } catch {}
+  throw e;
+}
+
+let SPRITES = new Set();
+const hasSprite = code => SPRITES.has(code);
+
+/* ---------- boot ---------- */
+async function boot() {
+  try {
+    const r = await fetch('/static/sprites/_manifest.json');
+    SPRITES = new Set(await r.json());
+  } catch {}
+  await loadCatalogue();
+  let fixtures = [];
+  try { fixtures = await api('/fixtures'); } catch {}
+  paintFixtureOptions(fixtures);
+  const saved = Number(localStorage.getItem('fixtureId'));
+  const pick = fixtures.find(f => f.id === saved) || fixtures[0];
+  if (pick) selectFixture(pick.id); else await newLayout();
+}
+
+function paintFixtureOptions(fixtures) {
+  $('fixtureSel').innerHTML = fixtures
+    .map(f => `<option value="${f.id}">${esc(f.name)} · ${fmtIn(f.width_mm)} × ${fmtIn(f.height_mm)}</option>`).join('');
+}
+
+async function loadCatalogue() {
+  const page = 500;
+  const all = [];
+  for (let off = 0; all.length < 20000; off += page) {
+    const chunk = await api(`/catalogue?limit=${page}&offset=${off}`);
+    all.push(...chunk);
+    if (chunk.length < page) break;
+  }
+  S.catalogue = all;
+  S.byId = new Map(S.catalogue.map(p => [p.id, p]));
+  $('count').textContent = `(${S.catalogue.length})`;
+  const opt = (v, label) => `<option value="${esc(v)}">${esc(label)}</option>`;
+  const brands = [...new Set(S.catalogue.map(p => p.brand))].sort();
+  const cats = [...new Set(S.catalogue.map(p => p.category || '').filter(Boolean))].sort();
+  $('brandSel').innerHTML = opt('', 'All brands') + brands.map(b => opt(b, b)).join('');
+  $('catSel').innerHTML = opt('', 'All categories') + cats.map(c => opt(c, c)).join('');
+  filterList();
+}
+
+function filterList() {
+  const q = $('q').value.toLowerCase();
+  $('list').innerHTML = S.catalogue
+    .filter(p => (!S.brand || p.brand === S.brand)
+              && (!S.cat || (p.category || '') === S.cat)
+              && p.description.toLowerCase().includes(q))
+    .map(p => `<div class="p" draggable="true" data-id="${p.id}">${
+        hasSprite(p.code) ? `<img src="/static/sprites/${esc(p.code)}.webp" alt="">` : ''}
+        <b>${esc(p.brand)}</b>${esc(p.description)}
+        <i>${fmtIn(p.width_mm)}×${fmtIn(p.height_mm)} · ${mass(p.weight_g)}</i></div>`).join('');
+  $('list').querySelectorAll('.p').forEach(el => {
+    el.ondragstart = e => { e.dataTransfer.setData('text/plain', el.dataset.id);
+                            e.dataTransfer.effectAllowed = 'copy'; };
+    el.onclick = () => {
+      const id = Number(el.dataset.id);
+      S.armed = S.armed === id ? null : id;
+      $('list').querySelectorAll('.p').forEach(x =>
+        x.classList.toggle('armed', Number(x.dataset.id) === S.armed));
+    };
+  });
+}
+
+/* ---------- fixture ---------- */
+async function newLayout() {
+  const n = $('fixtureSel').options.length + 1;
+  const fx = await api('/fixtures', json('POST',
+    {name:`Gondola ${n}`, width_mm: mmOf(48), height_mm: mmOf(72)}));
+  for (const e of [5, 18, 31, 44, 57])
+    await api(`/fixtures/${fx.id}/shelves`, json('POST', {elevation_mm: mmOf(e), depth_mm: 600}));
+  const list = await api('/fixtures'); paintFixtureOptions(list);
+  selectFixture(fx.id);
+}
+
+async function selectFixture(id) {
+  S.fixtureId = id; S.shelf = null;
+  localStorage.setItem('fixtureId', id); $('fixtureSel').value = id;
+  await loadLayout();
+}
+
+async function loadLayout() {
+  if (!S.fixtureId) return;
+  S.layout = await api(`/fixtures/${S.fixtureId}/layout`);
+  render();
+}
+
+/* ---------- render ---------- */
+function render() {
+  const {fixture, shelves} = S.layout;
+  const avail = Math.max(320, $('canvasWrap').clientWidth - 70);
+  const scale = S.scale = Math.max(.2, Math.min(1, avail / fixture.width_mm));
+  const W = fixture.width_mm * scale, H = fixture.height_mm * scale;
+  const sorted = [...shelves].sort((a, b) => a.elevation_mm - b.elevation_mm);
+  let g = `<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"
+      patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6"
+      stroke="#dbe1e8" stroke-width="1"/></pattern></defs>`;
+
+  const maxIn = Math.ceil(fixture.height_mm / MM);
+  for (let i = 0; i <= maxIn; i++) {
+    const y = H - (i * MM) * scale, big = i % 6 === 0;
+    g += `<line x1="${big ? -10 : -5}" x2="0" y1="${y}" y2="${y}" stroke="#b6bec9" stroke-width="1"/>`;
+    if (big) g += `<text x="-13" y="${y + 3}" font-size="8" fill="#7a8493" text-anchor="end">${i}"</text>`;
+  }
+  g += `<rect x="0" y="0" width="${W}" height="${H}" fill="none" stroke="#c3cad3"/>`;
+
+  sorted.forEach((s, i) => {
+    const top = sorted[i + 1] ? sorted[i + 1].elevation_mm : fixture.height_mm;
+    const y = H - s.elevation_mm * scale;
+    const bandH = Math.max(4, (top - s.elevation_mm) * scale);
+    const sel = s.id === S.shelf;
+    const pct = Math.min(1, s.used_mm / fixture.width_mm);
+    g += `<rect class="band" data-shelf="${s.id}" x="0" y="${y - bandH}" width="${W}" height="${bandH}"/>`;
+    g += `<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="${sel ? '#2563eb' : '#6b7480'}" stroke-width="${sel ? 5 : 3}"/>`;
+    g += `<line x1="0" x2="${W * pct}" y1="${y + 4}" y2="${y + 4}" stroke="${pct > .85 ? '#ef4444' : '#94a3b8'}" stroke-width="2"/>`;
+    g += `<text x="3" y="${y - 3}" font-size="8" fill="${sel ? '#2563eb' : '#8b95a3'}">${fmtIn(s.elevation_mm)} · ${fmtIn(s.used_mm)}/${fmtIn(fixture.width_mm)} · ${mass(s.load_used_g)}/${mass(s.load_g)}</text>`;
+    for (const p of s.placements) {
+      const prod = S.byId.get(p.product_id); if (!prod) continue;
+      const gap = isGap(prod);
+      const unitH = prod.height_mm * scale;
+      const ph = gap ? Math.min(40, bandH) : Math.min(unitH * p.stack, bandH);
+      const px = p.x_mm * scale, py = y - ph;
+      const totalW = Math.max(2, p.extent_mm * scale);
+      const unitW = totalW / p.facings;
+      if (gap) {
+        g += `<rect class="item gap" data-pid="${p.id}" data-shelf="${s.id}" x="${px}" y="${py}"
+                width="${totalW}" height="${ph}" rx="1"/>`;
+        g += `<text x="${px + 2}" y="${y - 3}" font-size="7" fill="#64748b">${Math.round(p.extent_mm)}mm</text>`;
+        continue;
+      }
+      g += `<rect class="item" data-pid="${p.id}" data-shelf="${s.id}" x="${px}" y="${py}"
+              width="${totalW}" height="${ph}" fill="${sel ? '#3b82f6' : '#5a6b7a'}"
+              opacity=".8" rx="1"/>`;
+      if (hasSprite(prod.code)) {
+        for (let f = 0; f < p.facings; f++) {
+          const fx = px + f * unitW;
+          for (let s = 0; s < p.stack; s++) {
+            const sy = y - (s + 1) * unitH;
+            if (sy < py) continue;
+            g += `<svg x="${fx}" y="${sy}" width="${unitW}" height="${unitH}" overflow="hidden"
+                    preserveAspectRatio="none">
+                    <image href="/static/sprites/${esc(prod.code)}.webp" width="${unitW}" height="${unitH}"
+                      preserveAspectRatio="none"/></svg>`;
+          }
+          if (f) g += `<line x1="${fx}" x2="${fx}" y1="${py}" y2="${y}"
+                         stroke="#fff" stroke-opacity=".45" stroke-width="1"/>`;
+        }
+        for (let s = 1; s < p.stack; s++) {
+          const sy = y - s * unitH;
+          if (sy > py) g += `<line x1="${px}" x2="${px + totalW}" y1="${sy}" y2="${sy}"
+                         stroke="#fff" stroke-opacity=".35" stroke-width="1"/>`;
+        }
+      }
+      g += `<text x="${px + 2}" y="${y - 3}" font-size="7" fill="#fff">${p.facings}f·${p.units_deep}d${p.stack > 1 ? '·' + p.stack + 's' : ''}</text>`;
+    }
+  });
+
+  $('stage').innerHTML = `<svg width="${W + 44}" height="${H + 16}"><g transform="translate(34,8)">${g}</g></svg>`;
+  $('stage').querySelectorAll('[data-shelf]').forEach(el =>
+    el.onclick = () => selectShelf(Number(el.dataset.shelf)));
+
+  $('addShelf').disabled = false;
+  $('approve').disabled = false;
+  $('delShelf').disabled = !S.shelf;
+  $('addGap').disabled = !S.shelf;
+  $('autofill').disabled = !S.shelf;
+  $('autoSpace').disabled = !S.shelf;
+  $('selInfo').textContent = S.shelf ? `Shelf #${S.shelf} selected` : 'No shelf selected';
+  paintInspector();
+}
+
+function selectShelf(id) {
+  S.shelf = id;
+  const s = S.layout.shelves.find(x => x.id === id);
+  $('shelfInfo').innerHTML = `#${id} · elevation <b>${fmtIn(s.elevation_mm)}</b><br>
+    depth ${fmtIn(s.depth_mm)} · used ${fmtIn(s.used_mm)}/${fmtIn(S.layout.fixture.width_mm)}`;
+  render(); loadFindings();
+}
+
+function paintInspector() {
+  const s = S.layout.shelves.find(x => x.id === S.shelf);
+  if (!s) {
+    $('loadBox').innerHTML = '—';
+    $('placementList').innerHTML = '<span class="muted">—</span>';
+    $('clearShelf').disabled = true;
+    return;
+  }
+  $('loadBox').innerHTML = `<input id="loadIn" type="number" step="10" min="1"
+      style="width:72px" value="${lb(s.load_g).toFixed(1)}"> lb
+      <div class="muted" style="margin-top:3px">used ${mass(s.load_used_g)}</div>`;
+  $('loadIn').onchange = async e => {
+    const v = Number(e.target.value);
+    if (!v || v <= 0) return;
+    try { await api(`/shelves/${s.id}`, json('PATCH', {load_g: Math.round(v * LB)})); await refresh(); }
+    catch (err) { alert(`${err.code}: ${err.detail}`); }
+  };
+  $('placementList').innerHTML = s.placements.length ? s.placements.map(p => {
+    const prod = S.byId.get(p.product_id) || {description:'#' + p.product_id, brand:'', category:''};
+    const units = p.facings * p.units_deep * p.stack;
+    const tip = [
+      `${prod.brand} — ${prod.category} — ${prod.description}`,
+      `${p.facings} facing${p.facings > 1 ? 's' : ''} × ${p.units_deep} deep × ${p.stack} high = ${units} unit${units > 1 ? 's' : ''}`,
+    ].join('\n');
+    return `<div class="row"><span class="nm" title="${esc(tip)}"><b>${esc(prod.brand)}</b>${esc(prod.description)}</span>
+      <button data-f="${p.id}" data-d="-1">−</button><span>${p.facings}</span>
+      <button data-f="${p.id}" data-d="1">+</button>
+      <button data-x="${p.id}">×</button></div>`;
+  }).join('') : '<span class="muted">empty</span>';
+
+  $('clearShelf').disabled = !s.placements.length;
+
+  $('placementList').querySelectorAll('[data-f]').forEach(b => b.onclick = async () => {
+    const p = s.placements.find(x => x.id === Number(b.dataset.f));
+    const n = p.facings + Number(b.dataset.d);
+    if (n < 1) return;
+    try { await api(`/placements/${p.id}`, json('PATCH', {facings:n})); await refresh(); }
+    catch (e) { alert(`${e.code}: ${e.detail}`); }
+  });
+  $('placementList').querySelectorAll('[data-x]').forEach(b => b.onclick = async () => {
+    await api(`/placements/${b.dataset.x}`, {method:'DELETE'}); await refresh();
+  });
+}
+
+async function refresh() { await loadLayout(); loadFindings(); }
+
+/* ---------- placement ---------- */
+function stageX(clientX) {
+  const svg = $('stage').querySelector('svg');
+  if (!svg) return null;
+  const r = svg.getBoundingClientRect();
+  return Math.max(0, Math.round((clientX - r.left - 34) / S.scale));
+}
+
+async function placeAt(productId, clientX) {
+  const x = stageX(clientX);
+  if (x === null || !S.shelf) return;
+  try {
+    await api(`/shelves/${S.shelf}/placements`,
+      json('POST', {product_id:productId, x_mm:x, orientation: $('orient').value}));
+    await refresh();
+  } catch (e) { alert(`${e.code}\n\n${e.detail}`); }
+}
+
+let drag = null;
+
+function drawGhost(clientX) {
+  const g = $('stage').querySelector('svg g');
+  if (!g) return;
+  const x = stageX(clientX);
+  if (x === null) return;
+  let ln = g.querySelector('#ghost');
+  if (!ln) {
+    ln = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    ln.id = 'ghost';
+    ln.setAttribute('y1', '0');
+    ln.setAttribute('y2', '2000');
+    ln.setAttribute('stroke', '#f59e0b');
+    ln.setAttribute('stroke-width', '2');
+    ln.setAttribute('stroke-dasharray', '4 3');
+    ln.setAttribute('pointer-events', 'none');
+    g.appendChild(ln);
+  }
+  ln.setAttribute('x1', x);
+  ln.setAttribute('x2', x);
+}
+
+$('stage').addEventListener('pointerdown', e => {
+  const el = e.target.closest('[data-pid]');
+  if (!el) return;
+  drag = {id: Number(el.dataset.pid), startX: e.clientX, moved: false};
+  try { $('stage').setPointerCapture(e.pointerId); } catch {}
+});
+
+$('stage').addEventListener('pointermove', e => {
+  if (!drag) return;
+  if (!drag.moved && Math.abs(e.clientX - drag.startX) > 3) {
+    drag.moved = true;
+    document.body.classList.add('dragging');
+  }
+  if (drag.moved) {
+    drawGhost(e.clientX);
+    const sh = S.layout && S.layout.shelves.find(s => s.id === S.shelf);
+    const hx = stageX(e.clientX);
+    const hit = sh && hx !== null ? spanAt(sh, hx, drag.id) : null;
+    setSwapHighlight(hit ? hit.id : null);
+  }
+});
+
+$('stage').addEventListener('pointerup', async e => {
+  if (!drag) return;
+  const d = drag; drag = null;
+  document.body.classList.remove('dragging');
+  const ln = $('stage').querySelector('#ghost');
+  if (ln) ln.remove();
+  if (!d.moved) return;
+  const x = stageX(e.clientX);
+  if (x === null) return;
+  clearSwapHighlight();
+  const sh = S.layout && S.layout.shelves.find(s => s.id === S.shelf);
+  const hit = sh ? spanAt(sh, x, d.id) : null;
+  try {
+    if (hit) {
+      await api(`/placements/${d.id}/swap`, json('POST', {other_id: hit.id}));
+    } else {
+      const next = sh.placements.filter(p => p.id !== d.id && p.x_mm >= x)
+        .sort((a, b) => a.x_mm - b.x_mm)[0];
+      if (next) await api(`/placements/${d.id}/move`, json('POST', {before_id: next.id}));
+      else await api(`/placements/${d.id}/move`, json('POST', {delta: 999}));
+    }
+    await refresh();
+  } catch (err) { alert(`${err.code}: ${err.detail}`); }
+});
+
+function spanAt(sh, x, excludeId) {
+  for (const p of sh.placements) {
+    if (p.id === excludeId) continue;
+    if (x >= p.x_mm && x < p.x_mm + p.extent_mm) return p;
+  }
+  return null;
+}
+
+let swapHi = null;
+function setSwapHighlight(pid) {
+  const svg = $('stage').querySelector('svg');
+  if (swapHi !== null && svg) {
+    const el = svg.querySelector(`[data-pid="${swapHi}"]`);
+    if (el) { el.setAttribute('stroke', ''); el.removeAttribute('stroke-width'); }
+    swapHi = null;
+  }
+  if (pid !== null && svg) {
+    const el = svg.querySelector(`[data-pid="${pid}"]`);
+    if (el) { el.setAttribute('stroke', '#f59e0b'); el.setAttribute('stroke-width', '3'); }
+    swapHi = pid;
+  }
+}
+
+$('canvasWrap').addEventListener('dragover', e => e.preventDefault());
+$('canvasWrap').addEventListener('drop', e => {
+  e.preventDefault();
+  const id = Number(e.dataTransfer.getData('text/plain'));
+  if (!id) return;
+  if (!S.shelf) return alert('Select a shelf first');
+  placeAt(id, e.clientX);
+});
+$('stage').addEventListener('dblclick', e => {
+  if (!S.armed || !S.shelf) return;
+  placeAt(S.armed, e.clientX);
+});
+
+/* ---------- findings ---------- */
+async function loadFindings() {
+  if (!S.shelf) return;
+  try {
+    const f = await api(`/shelves/${S.shelf}/findings`);
+    $('findingsBar').innerHTML = f.length
+      ? f.map(x => `<div class="${x.severity}">${esc(x.message)}</div>`).join('')
+      : '<span class="ok">No findings.</span>';
+  } catch (e) {
+    $('findingsBar').innerHTML = `<span class="hard">${esc(e.code)}: ${esc(e.detail)}</span>`;
+  }
+}
+
+/* ---------- toolbar ---------- */
+$('fixtureSel').onchange = e => selectFixture(Number(e.target.value));
+$('newLayout').onclick = () => newLayout();
+$('addShelf').onclick = async () => {
+  const top = Math.max(0, ...S.layout.shelves.map(s => inch(s.elevation_mm)));
+  const v = prompt('Shelf elevation (in)', Math.min(top + 14, inch(S.layout.fixture.height_mm) - 2).toFixed(1));
+  if (v === null) return;
+  try { await api(`/fixtures/${S.fixtureId}/shelves`, json('POST', {elevation_mm: mmOf(Number(v))}));
+        await loadLayout(); }
+  catch (e) { alert(`${e.code}: ${e.detail}`); }
+};
+$('delShelf').onclick = async () => {
+  if (!confirm('Delete this shelf and its placements?')) return;
+  await api(`/shelves/${S.shelf}`, {method:'DELETE'});
+  S.shelf = null; await loadLayout();
+  $('shelfInfo').textContent = 'Click a shelf band in the elevation.';
+  $('findingsBar').innerHTML = '<span class="muted">No shelf selected.</span>';
+};
+$('addGap').onclick = async () => {
+  if (!S.shelf) return;
+  const gap = S.catalogue.find(p => p.code === 'GAP1');
+  if (!gap) return alert('Gap spacer missing from the catalogue — run the seed');
+  try {
+    await api(`/shelves/${S.shelf}/placements`, json('POST',
+      {product_id: gap.id, x_mm: S.layout.fixture.width_mm}));
+    await refresh();
+  } catch (e) { alert(`${e.code}\n\n${e.detail}`); }
+};
+$('clearShelf').onclick = async () => {
+  if (!S.shelf) return;
+  const n = (S.layout.shelves.find(x => x.id === S.shelf) || {placements: []}).placements.length;
+  if (!n || !confirm(`Remove all ${n} placements from this shelf?`)) return;
+  await api(`/shelves/${S.shelf}/placements`, {method:'DELETE'});
+  await refresh();
+};
+$('autofill').onclick = async () => {
+  const q = new URLSearchParams({randomness: $('rnd').value});
+  if (S.brand) q.set('brand', S.brand);
+  if (S.cat) q.set('category', S.cat);
+  const scope = [S.brand, S.cat].filter(Boolean).join(' / ') || 'all products';
+  const prop = await api(`/shelves/${S.shelf}/autofill?${q}`, {method:'POST'});
+  if (!confirm(`${prop.items.length} proposed for ${scope}, ${prop.rejected.length} rejected. Apply?`)) return;
+  await api(`/proposals/${prop.proposal_id}/apply`, json('POST', {accept:null}));
+  await refresh();
+};
+$('autoSpace').onclick = async () => {
+  if (!S.shelf) return;
+  try { await api(`/shelves/${S.shelf}/auto-space`, {method:'POST'}); await refresh(); }
+  catch (e) { alert(`${e.code}: ${e.detail}`); }
+};
+$('approve').onclick = async () => {
+  try { await api(`/fixtures/${S.fixtureId}/approve`, {method:'POST'}); alert('Approved'); }
+  catch (e) { alert(`${e.code}: ${e.detail}`); }
+};
+$('exportCsv').onclick = () => location.href = `/api/v1/fixtures/${S.fixtureId}/export.csv`;
+$('exportPack').onclick = () => window.open(`/api/v1/fixtures/${S.fixtureId}/pack.html`, '_blank');
+$('q').oninput = filterList;
+$('brandSel').onchange = e => { S.brand = e.target.value; filterList(); };
+$('catSel').onchange = e => { S.cat = e.target.value; filterList(); };
+addEventListener('resize', () => S.layout && render());
+addEventListener('keydown', e => {
+  if (e.target.matches('input,select,textarea')) return;
+  if (!S.shelf) return;
+  if (e.key === 'Delete') $('clearShelf').onclick();
+  if (e.key === 'g') $('addGap').onclick();
+});
+
+boot().catch(e => alert(`${e.code}: ${e.detail}`));
+
+/* ---------- measure queue ---------- */
+let MQ = [];
+let MQsel = null;
+
+async function measureLoad() {
+  try { MQ = await api('/products/pending-measurements'); }
+  catch (e) { alert(`${e.code}: ${e.detail}`); return; }
+  MQsel = null;
+  measurePaint();
+}
+
+function measurePaint() {
+  const box = $('measureBox');
+  if (!MQ.length) {
+    box.innerHTML = '<span class="ok">Everything is measured.</span>';
+    return;
+  }
+  const items = S.brand ? MQ.filter(p => p.brand === S.brand) : MQ;
+  const head = `<div class="muted" style="margin-bottom:4px">${items.length} pending${S.brand ? ` in ${esc(S.brand)}` : ''}</div>`;
+  if (MQsel) { box.innerHTML = head + measureForm(); wireMeasure(); return; }
+  box.innerHTML = head + items.slice(0, 60).map(p =>
+    `<div class="row mq-row" data-id="${p.id}"><span class="nm" title="${esc(p.description)}"><b>${esc(p.brand)}</b>${esc(p.description)} <span style="float:right;color:var(--dim)">${(p.width_mm/25.4).toFixed(1)}×${(p.height_mm/25.4).toFixed(1)}in · ${(p.weight_g/453.59237).toFixed(1)}lb</span></span></div>`).join('') +
+    (items.length > 60 ? `<div class="muted">…${items.length - 60} more — filter by brand</div>` : '');
+  box.querySelectorAll('.mq-row').forEach(el => el.onclick = () => {
+    MQsel = MQ.find(x => x.id === Number(el.dataset.id));
+    measurePaint();
+  });
+}
+
+function measureForm() {
+  const p = MQsel;
+  const toIn = mm => (mm / 25.4).toFixed(2);
+  const toOz = g => g < 453.6 ? (g / 28.35).toFixed(1) : (g / 453.6).toFixed(2) + ' lb';
+  const num = (k, v) => `<input class="mnum" id="m_${k}" type="number" step="0.1" min="0" value="${v}">`;
+  return `<div class="row"><span class="nm"><b>${esc(p.brand)}</b>${esc(p.description)}</span></div>
+    <div class="row">${num('w_in', toIn(p.width_mm))}<span class="muted">in w</span>
+      ${num('h_in', toIn(p.height_mm))}<span class="muted">in h</span></div>
+    <div class="row">${num('d_in', toIn(p.depth_mm))}<span class="muted">in d</span>
+      ${num('wt_lb', +(p.weight_g / 453.59237).toFixed(2))}<span class="muted">lb</span></div>
+    <div class="row"><button id="m_save" class="primary">Save — verify</button>
+      <button id="m_back">back</button></div>`;
+}
+
+function wireMeasure() {
+  $('m_back').onclick = () => { MQsel = null; measurePaint(); };
+  $('m_save').onclick = async () => {
+    const body = {};
+    const wIn = Number($('m_w_in').value);
+    const hIn = Number($('m_h_in').value);
+    const dIn = Number($('m_d_in').value);
+    const wtLb = Number($('m_wt_lb').value);
+    if (wIn) body.width_mm = Math.round(wIn * 25.4);
+    if (hIn) body.height_mm = Math.round(hIn * 25.4);
+    if (dIn) body.depth_mm = Math.round(dIn * 25.4);
+    if (wtLb) body.weight_g = Math.round(wtLb * 453.59237);
+    try {
+      await api(`/products/${MQsel.id}/measurements`, json('PATCH', body));
+      MQ = MQ.filter(x => x.id !== MQsel.id);
+      MQsel = null;
+      await loadCatalogue();
+      await refresh();
+      measurePaint();
+    } catch (e) { alert(`${e.code}: ${e.detail}`); }
+  };
+}
+
+$('measureLoad').onclick = measureLoad;
+measureLoad();
+
+/* --- end measure queue --- */
+
+
+/* --- shelf rearrange --- */
+let mvBusy = false;
+
+function mvDecorate() {
+  if (mvBusy) return;
+  mvBusy = true;
+  try {
+    const list = $('placementList');
+    if (!list) return;
+    [...list.children].forEach(row => {
+      if (row.querySelector('.mv')) return;
+      const xb = row.querySelector('[data-x]');
+      const id = xb && Number(xb.dataset.x);
+      if (!id) return;
+      [-1, 1].forEach(d => {
+        const b = document.createElement('button');
+        b.className = 'mv';
+        b.textContent = d < 0 ? '\u2191' : '\u2193';
+        b.title = d < 0 ? 'move left' : 'move right';
+        b.onclick = async ev => {
+          ev.stopPropagation();
+          try { await api(`/placements/${id}/move`, json('POST', {delta: d})); await refresh(); }
+          catch (e) { alert(`${e.code}: ${e.detail}`); }
+        };
+        row.appendChild(b);
+      });
+    });
+  } finally { setTimeout(() => { mvBusy = false; }, 0); }
+}
+
+(function mvHook() {
+  const list = $('placementList');
+  if (!list) return setTimeout(mvHook, 100);
+  new MutationObserver(mvDecorate).observe(list, {childList: true, subtree: true});
+  mvDecorate();
+})();
+
+function placementAt(clientX) {
+  const svg = $('stage').querySelector('svg');
+  const sh = S.layout && S.layout.shelves.find(x => x.id === S.shelf);
+  if (!svg || !sh || !sh.placements.length) return null;
+  const groups = [...svg.querySelectorAll('g')].filter(g => g.querySelector('image, use'));
+  if (!groups.length) return null;
+  if (groups.length === sh.placements.length) {
+    for (let i = 0; i < groups.length; i++) {
+      const b = groups[i].getBoundingClientRect();
+      if (b.width && clientX >= b.left && clientX <= b.right) return sh.placements[i];
+    }
+    return null;
+  }
+  let best = null, bestD = Infinity;
+  for (const g of groups) {
+    const b = g.getBoundingClientRect();
+    if (!b.width) continue;
+    const d = Math.abs((b.left + b.right) / 2 - clientX);
+    if (d < bestD) { bestD = d; best = g; }
+  }
+  return best ? sh.placements[groups.indexOf(best)] || null : null;
+}
+
+(function fixtureDelButton() {
+  const sel = $('fixtureSel');
+  if (!sel) return;
+  const b = document.createElement('button');
+  b.id = 'fixtureDel';
+  b.textContent = '\u2212';
+  b.title = 'delete this gondola';
+  b.style.marginLeft = '6px';
+  b.onclick = async () => {
+    const id = S.fixtureId;
+    if (!id) return;
+    const f = S.layout && S.layout.fixture;
+    const n = S.layout ? S.layout.shelves.length : 0;
+    if (!confirm(`Delete ${f ? f.name : 'gondola #' + id} and its ${n} shelf/shelves?`)) return;
+    try {
+      await api(`/fixtures/${id}`, {method: 'DELETE'});
+      const list = await api('/fixtures');
+      paintFixtureOptions(list);
+      if (list.length) { await selectFixture(list[0].id); }
+      else {
+        S.fixtureId = null; S.layout = null; S.shelf = null;
+        localStorage.removeItem('fixtureId');
+        $('selInfo').textContent = 'No shelf selected';
+        $('stage').innerHTML = '';
+        $('placementList').innerHTML = '';
+      }
+    } catch (e) { alert(`${e.code}: ${e.detail}`); }
+  };
+  sel.parentNode.insertBefore(b, sel.nextSibling);
+})();
+</script>
 </body>
 </html>

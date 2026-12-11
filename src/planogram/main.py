@@ -16,12 +16,12 @@ from typing import Annotated
 from fastapi import Depends, FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, Field
 from sqlalchemy import Engine
 from sqlalchemy.exc import IntegrityError
 from sqlmodel import Session, SQLModel, create_engine, select
 
 from planogram.api import editor
+from planogram.api.schemas import MeasurementIn
 from planogram.errors import Problem, problem_handler
 from planogram.models import Product, RuleRow
 from planogram.rules import default_rules
@@ -33,13 +33,6 @@ UPC_INDEX_SQL = (
 RULE_INDEX_SQL = (
     "CREATE UNIQUE INDEX IF NOT EXISTS ux_rulerow_kind ON rulerow (kind);"
 )
-
-
-class MeasurementIn(BaseModel):
-    width_mm: int = Field(ge=1, le=10_000)
-    height_mm: int = Field(ge=1, le=10_000)
-    depth_mm: int = Field(ge=1, le=10_000)
-    weight_g: int = Field(ge=1, le=1_000_000)
 
 
 def create_engine_for(db_path: Path) -> Engine:
