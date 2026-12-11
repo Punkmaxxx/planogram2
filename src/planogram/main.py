@@ -89,15 +89,6 @@ def create_app(db_path: Path | None = None) -> FastAPI:
     def health() -> dict[str, str]:
         return {"status": "ok"}
 
-    @app.get("/api/v1/catalogue")
-    def catalogue(
-        session: SessionDep, limit: int = 100, offset: int = 0
-    ) -> dict[str, object]:
-        rows = session.exec(select(Product)).all()
-        total = len(rows)
-        page = rows[offset : offset + limit]
-        return {"total": total, "items": [p.model_dump() for p in page]}
-
     @app.get("/api/v1/products/{code}")
     def get_product(code: str, session: SessionDep) -> Product:
         product = session.exec(select(Product).where(Product.code == code)).first()

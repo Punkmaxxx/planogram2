@@ -197,3 +197,25 @@ def test_index_is_served(tmp_path: Path) -> None:
     response = client.get("/")
     assert response.status_code == 200
     assert "Planogram" in response.text
+
+
+def test_fixtures_are_listed(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_with_shelf(client)
+    assert len(client.get("/api/v1/fixtures").json()) == 1
+
+
+def test_catalogue_filters_and_marks_placeable(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    body = client.get("/api/v1/catalogue?q=D").json()
+    by_code = {item["code"]: item for item in body["items"]}
+    assert by_code["A1"]["placeable"] is True
+    assert by_code["A2"]["placeable"] is False
+    assert client.get("/api/v1/catalogue?brand=Nobody").json()["items"] == []
+
+
+def test_facets_exclude_blanks(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    body = client.get("/api/v1/facets").json()
+    assert body["brands"] == ["B"]
+    assert body["categories"] == ["C"]

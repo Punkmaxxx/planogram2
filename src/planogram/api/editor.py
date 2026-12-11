@@ -12,7 +12,7 @@ from datetime import UTC, datetime
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Response, status
-from sqlmodel import Session, select
+from sqlmodel import Session, col, select
 
 from planogram import autofill as autofill_mod
 from planogram import layout, units
@@ -21,6 +21,9 @@ from planogram.api.schemas import (
     ApplyIn,
     ApplyOut,
     AutofillIn,
+    CatalogueItem,
+    CataloguePage,
+    Facets,
     FindingOut,
     FixtureIn,
     FixtureOut,
@@ -111,6 +114,58 @@ def shelf_out(session: Session, shelf: Shelf) -> ShelfOut:
 def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
     router = APIRouter(prefix="/api/v1")
     SessionDep = Annotated[Session, Depends(session_dep)]
+
+    @router.get("/fixtures")
+    def list_fixtures(session: SessionDep) -> list[FixtureOut]:
+        rows = session.exec(select(Fixture).order_by("name")).all()
+        return [FixtureOut.model_validate(row, from_attributes=True) for row in rows]
+
+    @router.get("/catalogue")
+    def catalogue(
+        session: SessionDep,
+        q: str = "",
+        brand: str = "",
+        category: str = "",
+        limit: int = 60,
+        offset: int = 0,
+    ) -> CataloguePage:
+        statement = select(Product)
+        if q:
+            statement = statement.where(col(Product.description).contains(q))
+        if brand:
+            statement = statement.where(Product.brand == brand)
+        if category:
+            statement = statement.where(Product.category == category)
+        rows = session.exec(statement.order_by("brand", "description")).all()
+        page = rows[offset : offset + limit]
+        return CataloguePage(
+            total=len(rows),
+            items=[
+                CatalogueItem(
+                    code=row.code,
+                    brand=row.brand,
+                    category=row.category,
+                    description=row.description,
+                    width_mm=row.width_mm,
+                    height_mm=row.height_mm,
+                    depth_mm=row.depth_mm,
+                    weight_g=row.weight_g,
+                    velocity=row.velocity,
+                    placeable=units.placeable(row.width_mm, row.height_mm, row.depth_mm),
+                )
+                for row in page
+            ],
+        )
+
+    @router.get("/facets")
+    def facets(session: SessionDep) -> Facets:
+        brands = sorted(
+            {row[0] for row in session.exec(select(Product.brand).distinct()).all() if row[0]}
+        )
+        categories = sorted(
+            {row[0] for row in session.exec(select(Product.category).distinct()).all() if row[0]}
+        )
+        return Facets(brands=brands, categories=categories)
 
     @router.post("/fixtures", status_code=status.HTTP_201_CREATED)
     def create_fixture(payload: FixtureIn, session: SessionDep) -> FixtureOut:

@@ -189,3 +189,26 @@ class ApplyOut(BaseModel):
     applied: int
     skipped: list[SkipOut]
     shelf: ShelfOut
+
+
+class CatalogueItem(BaseModel):
+    code: str
+    brand: str
+    category: str
+    description: str
+    width_mm: int | None
+    height_mm: int | None
+    depth_mm: int | None
+    weight_g: int | None
+    velocity: float | None
+    placeable: bool
+
+
+class CataloguePage(BaseModel):
+    total: int
+    items: list[CatalogueItem]
+
+
+class Facets(BaseModel):
+    brands: list[str]
+    categories: list[str]

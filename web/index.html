@@ -8,39 +8,72 @@
 <body>
 <header>
   <h1>Planogram</h1>
-  <button id="new-fixture">New fixture</button>
+  <select id="fixture-select"><option value="">— layout —</option></select>
+  <button id="zoom-out">−</button>
+  <button id="zoom-in">+</button>
+  <button id="new-fixture">New layout</button>
+  <button id="add-shelf">Add shelf</button>
+  <button id="delete-shelf">Delete shelf</button>
+  <button id="autofill">autofill</button>
+  <select id="randomness">
+    <option value="0">steady</option>
+    <option value="0.3">varied</option>
+    <option value="0.7">loose</option>
+  </select>
+  <select id="orientation">
+    <option value="front">front</option>
+    <option value="side">side</option>
+    <option value="top_stack">top stack</option>
+  </select>
   <button id="approve">Approve</button>
   <span id="status" class="badge">draft</span>
 </header>
+
 <main>
-  <section id="elevation" aria-label="fixture elevation"></section>
-  <aside>
-    <div class="panel">
-      <h2>Shelves</h2>
-      <form id="shelf-form">
-        <label>Elevation mm <input type="number" id="shelf-elevation" value="1200" min="0" required></label>
-        <button>Add shelf</button>
-      </form>
+  <aside class="rail left">
+    <h2>Filter brand</h2>
+    <select id="filter-brand"><option value="">All brands</option></select>
+    <h2>Filter category</h2>
+    <select id="filter-category"><option value="">All categories</option></select>
+    <h2>Filter products</h2>
+    <input type="search" id="filter-text" placeholder="description…">
+    <h2>Catalogue (<span id="catalogue-total">0</span>)</h2>
+    <div id="catalogue"></div>
+  </aside>
+
+  <section id="stage">
+    <div id="elevation">
+      <div class="ticks" id="ticks"></div>
+      <div id="bands"></div>
+      <div class="ruler" id="ruler"></div>
     </div>
-    <div class="panel">
-      <h2>Inspector</h2>
-      <div id="inspector">select a placement</div>
-    </div>
-    <div class="panel">
-      <h2>Measure queue</h2>
-      <button id="load-queue">Load queue</button>
-      <div id="queue"></div>
-    </div>
-    <div class="panel">
-      <h2>Rules</h2>
-      <div id="rules"></div>
-    </div>
-    <div class="panel">
-      <h2>Findings</h2>
-      <div id="findings"></div>
-    </div>
+  </section>
+
+  <aside class="rail right">
+    <h2>Terms</h2>
+    <div class="finding">depth is capacity, never drawn</div>
+    <div class="finding">units = facings × deep × stack</div>
+    <div class="finding">a hard finding blocks approval</div>
+
+    <h2>Rating</h2>
+    <div class="meter"><i id="load-bar" style="width:0"></i></div>
+    <div class="finding" id="load-text">no shelf selected</div>
+    <button id="clear-shelf">clear</button>
+
+    <h2>Placements</h2>
+    <div id="placements">none selected</div>
+
+    <h2>Measure</h2>
+    <div class="finding">pending: <span id="pending-count">…</span></div>
+    <button id="load-queue">Queue</button>
+    <div id="queue"></div>
+
+    <h2>Rules</h2>
+    <div id="rules"></div>
   </aside>
 </main>
+
+<footer id="statusline">No shelf selected.</footer>
 <script src="/static/app.js"></script>
 </body>
 </html>
