@@ -1,0 +1,132 @@
+"""API tests for the editor surface."""
+
+from __future__ import annotations
+
+import sqlite3
+from pathlib import Path
+
+from fastapi.testclient import TestClient
+
+from planogram.main import create_app
+
+PRODUCT_SQL = (
+    "insert into product (code, upc, brand, description, category, format,"
+    " source_url, width_mm, height_mm, depth_mm, weight_g, verified, needs_barcode)"
+    " values (?, '', 'B', 'D', 'C', '', '', ?, ?, ?, ?, ?, 0)"
+)
+
+
+def client_for(tmp_path: Path) -> TestClient:
+    path = tmp_path / "t.db"
+    app = create_app(path)
+    conn = sqlite3.connect(path)
+    conn.execute(PRODUCT_SQL, ("A1", 100, 200, 50, 500, 0))
+    conn.execute(PRODUCT_SQL, ("A2", None, None, None, None, 1))
+    conn.commit()
+    conn.close()
+    return TestClient(app)
+
+
+def fixture_with_shelf(client: TestClient) -> tuple[int, int]:
+    fixture = client.post(
+        "/api/v1/fixtures", json={"name": "F", "width_mm": 1000, "height_mm": 2000}
+    )
+    assert fixture.status_code == 201
+    fixture_id = fixture.json()["id"]
+    shelf = client.post(f"/api/v1/fixtures/{fixture_id}/shelves", json={"elevation_mm": 1200})
+    assert shelf.status_code == 201
+    return fixture_id, shelf.json()["id"]
+
+
+def test_create_fixture_and_read_layout(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, _ = fixture_with_shelf(client)
+    body = client.get(f"/api/v1/fixtures/{fixture_id}").json()
+    assert body["fixture"]["status"] == "draft"
+    assert body["shelves"][0]["placements"] == []
+
+
+def test_placement_reports_units(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    response = client.post(
+        f"/api/v1/shelves/{shelf_id}/placements",
+        json={"product_code": "A1", "x_mm": 0, "facings": 2},
+    )
+    assert response.status_code == 201
+    body = response.json()
+    assert body["extent_mm"] == 100
+    assert body["units_deep"] == 12
+    assert body["total_units"] == 24
+
+
+def test_overlap_is_problem_json(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    client.post(f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1", "x_mm": 0})
+    response = client.post(
+        f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1", "x_mm": 50}
+    )
+    assert response.status_code == 409
+    assert response.headers["content-type"].startswith("application/problem+json")
+    assert response.json()["code"] == "PLACEMENT_OVERLAP"
+
+
+def test_dimless_product_rejected(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    response = client.post(
+        f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A2"}
+    )
+    assert response.status_code == 422
+    assert response.json()["code"] == "INVALID_MEASUREMENT"
+
+
+def test_approve_blocked_by_hard_rule(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    client.post("/api/v1/rules", json={"kind": "max_facings", "severity": "hard", "param": 1})
+    client.post(f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1", "facings": 3})
+    response = client.post(f"/api/v1/fixtures/{fixture_id}/approve")
+    assert response.status_code == 409
+    assert response.json()["code"] == "RULE_BLOCKED"
+
+
+def test_approve_passes_with_soft_rule(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    client.post("/api/v1/rules", json={"kind": "max_facings", "severity": "soft", "param": 1})
+    client.post(f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1", "facings": 3})
+    response = client.post(f"/api/v1/fixtures/{fixture_id}/approve")
+    assert response.status_code == 200
+    assert response.json()["status"] == "approved"
+
+
+def test_edit_demotes_approved_fixture(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    assert client.post(f"/api/v1/fixtures/{fixture_id}/approve").json()["status"] == "approved"
+    client.patch(f"/api/v1/shelves/{shelf_id}", json={"depth_mm": 500})
+    assert client.get(f"/api/v1/fixtures/{fixture_id}").json()["fixture"]["status"] == "draft"
+
+
+def test_delete_placement(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    placement_id = client.post(
+        f"/api/v1/shelves/{shelf_id}/placements", json={"product_code": "A1"}
+    ).json()["id"]
+    assert client.delete(f"/api/v1/placements/{placement_id}").status_code == 204
+    body = client.get(f"/api/v1/fixtures/{fixture_id}").json()
+    assert body["shelves"][0]["placements"] == []
+
+
+def test_rule_param_bounds(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    assert client.post("/api/v1/rules", json={"kind": "max_facings", "param": 9}).status_code == 422
+
+
+def test_pending_measurements_excludes_verified(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    rows = client.get("/api/v1/products/pending-measurements").json()
+    assert [row["code"] for row in rows] == ["A1"]

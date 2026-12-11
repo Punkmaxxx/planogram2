@@ -20,6 +20,7 @@ from sqlalchemy import Engine
 from sqlalchemy.exc import IntegrityError
 from sqlmodel import Session, SQLModel, create_engine, select
 
+from planogram.api import editor
 from planogram.errors import Problem, problem_handler
 from planogram.models import Product
 
@@ -57,6 +58,7 @@ def create_app(db_path: Path | None = None) -> FastAPI:
             yield session
 
     app = FastAPI(title="Planogram 2.0")
+    app.include_router(editor.build(get_session))
     SessionDep = Annotated[Session, Depends(get_session)]
 
     @app.exception_handler(Problem)
