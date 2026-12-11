@@ -250,3 +250,28 @@ many vendors; overlap merges into listings, never a second row.
 - 1.0 is read-only reference at ~/Documents/planogram. Its models.py, rules.py,
   geometry.py and autofill.py are the port sources; README documents the
   invariants (depth is capacity, autofill never mutates).
+
+## Editor slice landed (2026-12-10)
+
+Vertical slice complete: Fixture/Shelf/Placement/RuleRow/ProposalRow tables,
+geometry.py and rules.py ported, layout.py bridge, api/ package with the
+fixture, shelf, placement, rule, approval and measurement-queue routes.
+
+Invariants now enforced in code and pinned by tests:
+
+- a product with no dimensions cannot be placed (INVALID_MEASUREMENT)
+- overlapping placements are rejected (PLACEMENT_OVERLAP, problem+json)
+- hard findings block approve (RULE_BLOCKED)
+- any edit to an approved fixture returns it to draft
+- blank velocity coerces to 0.0 in layout.views only
+
+Two traps worth remembering:
+
+1. `from __future__ import annotations` in a module that defines a local
+   `SessionDep` alias breaks FastAPI: the annotation becomes a string that
+   `get_type_hints` cannot resolve from module globals, so `session` is
+   demoted to a required request field and every POST 422s. `api/editor.py`
+   therefore has no future import.
+2. mypy caches module attributes; after adding a module that another module
+   already imports, `rm -rf .mypy_cache` before believing an attr-defined
+   error.
