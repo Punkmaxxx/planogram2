@@ -190,3 +190,10 @@ def test_apply_revalidates_against_current_shelf(tmp_path: Path) -> None:
     response = client.post(f"/api/v1/proposals/{proposal['proposal_id']}/apply", json={})
     skipped = {entry["code"] for entry in response.json()["skipped"]}
     assert "A1" in skipped
+
+
+def test_index_is_served(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    response = client.get("/")
+    assert response.status_code == 200
+    assert "Planogram" in response.text

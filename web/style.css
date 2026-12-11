@@ -1,0 +1,18 @@
+:root { --line: #ccc; --ink: #111; --soft: #f4f4f4; --hard: #b3261e; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.4 system-ui, sans-serif; color: var(--ink); }
+header { display: flex; gap: .5rem; align-items: center; padding: .5rem .75rem; border-bottom: 1px solid var(--line); }
+h1 { font-size: 1rem; margin: 0 1rem 0 0; }
+main { display: grid; grid-template-columns: 1fr 320px; gap: .75rem; padding: .75rem; }
+#elevation { border: 1px solid var(--line); background: var(--soft); overflow-x: auto; min-height: 320px; }
+.shelf { position: relative; border-bottom: 2px solid #888; margin-top: 1.2rem; }
+.shelf-label { position: absolute; left: 2px; top: -1.1rem; font-size: 11px; color: #555; }
+.slot { position: absolute; bottom: 0; border: 1px solid #444; background: #fff; font-size: 10px; overflow: hidden; cursor: pointer; }
+.slot.sel { outline: 2px solid #1668c1; }
+.panel { border: 1px solid var(--line); padding: .5rem; margin-bottom: .75rem; }
+.panel h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .4rem; color: #555; }
+.badge { padding: .1rem .4rem; border: 1px solid var(--line); font-size: 11px; text-transform: uppercase; }
+.badge.approved { border-color: #2e7d32; color: #2e7d32; }
+.finding { font-size: 12px; padding: .15rem 0; border-top: 1px solid var(--soft); }
+.finding.hard { color: var(--hard); }
+input[type=number] { width: 5.5rem; }

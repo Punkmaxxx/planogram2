@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Planogram</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Planogram</h1>
+  <button id="new-fixture">New fixture</button>
+  <button id="approve">Approve</button>
+  <span id="status" class="badge">draft</span>
+</header>
+<main>
+  <section id="elevation" aria-label="fixture elevation"></section>
+  <aside>
+    <div class="panel">
+      <h2>Shelves</h2>
+      <form id="shelf-form">
+        <label>Elevation mm <input type="number" id="shelf-elevation" value="1200" min="0" required></label>
+        <button>Add shelf</button>
+      </form>
+    </div>
+    <div class="panel">
+      <h2>Inspector</h2>
+      <div id="inspector">select a placement</div>
+    </div>
+    <div class="panel">
+      <h2>Measure queue</h2>
+      <button id="load-queue">Load queue</button>
+      <div id="queue"></div>
+    </div>
+    <div class="panel">
+      <h2>Rules</h2>
+      <div id="rules"></div>
+    </div>
+    <div class="panel">
+      <h2>Findings</h2>
+      <div id="findings"></div>
+    </div>
+  </aside>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -14,7 +14,8 @@ from pathlib import Path
 from typing import Annotated
 
 from fastapi import Depends, FastAPI, Request
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from sqlalchemy import Engine
 from sqlalchemy.exc import IntegrityError
@@ -125,6 +126,14 @@ def create_app(db_path: Path | None = None) -> FastAPI:
             session.rollback()
             raise Problem(409, "DUPLICATE_BARCODE", "unique UPC violated") from exc
         return product
+
+    web = Path("web")
+    if web.is_dir():
+        app.mount("/static", StaticFiles(directory=str(web)), name="static")
+
+        @app.get("/", include_in_schema=False)
+        def index() -> FileResponse:
+            return FileResponse(web / "index.html")
 
     return app
 
