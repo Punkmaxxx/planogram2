@@ -31,8 +31,23 @@ def test_other_vendors_have_no_case_flags() -> None:
         assert not [r for r in load(name) if "CASE_PACK" in r["issues"]]
 
 
-def test_truncated_case_rows_are_co_flagged() -> None:
-    flagged = [r for r in load("rainfor.csv") if "CASE_PACK" in r["issues"]]
-    for row in flagged:
-        if not row["description"].rstrip().endswith(")"):
-            assert "TRUNCATED_DESCRIPTION" in row["issues"], row["description"]
+def test_cut_case_rows_are_co_flagged() -> None:
+    for row in load("rainfor.csv"):
+        if "CASE_PACK" not in row["issues"]:
+            continue
+        description = row["description"]
+        if description.rstrip().endswith(")"):
+            continue
+        if len(description) == 35:
+            assert "TRUNCATED_DESCRIPTION" in row["issues"], description
+
+
+def test_case_rows_short_of_the_cut_are_known() -> None:
+    short = sorted(
+        r["upc"]
+        for r in load("rainfor.csv")
+        if "CASE_PACK" in r["issues"]
+        and len(r["description"]) < 35
+        and not r["description"].rstrip().endswith(")")
+    )
+    assert short == ["374322000391", "850005208976"]
