@@ -64,3 +64,56 @@ class VendorListing(SQLModel, table=True):
     location: str | None = Field(default=None, max_length=64)
     vendor_description: str | None = Field(default=None, max_length=256)
     vendor_brand: str | None = Field(default=None, max_length=64)
+
+
+class Fixture(SQLModel, table=True):
+    __tablename__ = "fixture"
+
+    id: int | None = Field(default=None, primary_key=True)
+    name: str = Field(max_length=120)
+    width_mm: int
+    height_mm: int
+    status: str = Field(default="draft", max_length=16)
+
+
+class Shelf(SQLModel, table=True):
+    __tablename__ = "shelf"
+
+    id: int | None = Field(default=None, primary_key=True)
+    fixture_id: int = Field(foreign_key="fixture.id", index=True)
+    elevation_mm: int
+    depth_mm: int = 600
+    load_g: int = 150_000
+
+
+class Placement(SQLModel, table=True):
+    __tablename__ = "placement"
+
+    id: int | None = Field(default=None, primary_key=True)
+    shelf_id: int = Field(foreign_key="shelf.id", index=True)
+    product_id: int = Field(foreign_key="product.id", index=True)
+    x_mm: int = 0
+    facings: int = 1
+    stack: int = 1
+    orientation: str = Field(default="front", max_length=16)
+    locked: bool = False
+
+
+class RuleRow(SQLModel, table=True):
+    __tablename__ = "rulerow"
+
+    id: int | None = Field(default=None, primary_key=True)
+    kind: str = Field(max_length=32)
+    severity: str = Field(default="soft", max_length=8)
+    param: int = 0
+    enabled: bool = True
+
+
+class ProposalRow(SQLModel, table=True):
+    __tablename__ = "proposalrow"
+
+    id: int | None = Field(default=None, primary_key=True)
+    shelf_id: int = Field(foreign_key="shelf.id", index=True)
+    payload: str
+    created_at: datetime
+    applied_at: datetime | None = None

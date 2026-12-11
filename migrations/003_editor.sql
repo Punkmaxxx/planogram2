@@ -1,0 +1,8 @@
+-- 003_editor: fixture, shelf, placement, rulerow, proposalrow
+-- Provenance record only; the tables are built by SQLModel.metadata.create_all
+-- at startup, matching 002.
+--
+-- Depth is capacity, never a rendered axis. A placement stores facings and
+-- stack; total units derive as facings * floor(usable_depth / product_depth)
+-- * stack in planogram.units. Dimensions come from formats.csv presets or the
+-- measurement endpoint only, so a placement requires all three dimensions.
