@@ -345,3 +345,18 @@ velocity.
   35 chars, so the case count is not parseable from staging. Follow-up work
   is a `case_pack` integer populated at import from the workbook, which is
   the only place the full string survives.
+
+## Velocity pass 1 (2026-12-09)
+
+- `tools/apply_velocity.py` joins the SPINS movement workbook
+  (`~/Documents/Lovettsville Item Movement Through 100526.xlsx`, sheet
+  `LVTSvsMA_itemvt`, header row 3, key `UPC EAN13` col C, units col L) on
+  EAN13 and writes `velocity = units / 52` only where NULL.
+- 31 store-level values written, including one measured zero (KEH0903).
+  1.63% coverage. Regional-only items stay NULL by design.
+- The not-sold workbook (`~/Documents/Lovettsville SPINS Items Not Sold 52
+  weeks.xlsx`, header row 2, UPC col E, 12-digit EAN prefix missing the check
+  digit) yields 23 prune candidates. 7 conflict with measured units.
+- Both source workbooks live outside the repo and are NOT committed.
+- Overlap is poor because both exports are HBC-only: 87 of 1907 items appear
+  in movement at all. Grocery has no velocity source yet.

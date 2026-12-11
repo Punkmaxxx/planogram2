@@ -181,3 +181,16 @@ legacy file remains `verified = 0`.
     pattern sits past the cut, so `CASE_PACK` and `TRUNCATED_DESCRIPTION` are
     expected to co-occur. Until a `case_pack` field exists, quantity is only
     recoverable from the vendor workbook, not from the staging CSV.
+
+## Velocity (rule 21-23)
+
+21. `velocity` comes ONLY from real movement data. Store units over the
+    window divided by the window length, rounded to 3dp. NULL means unknown;
+    `0.0` is a measured zero and is written.
+22. Regional-only figures are NOT written to `velocity`. In the 2026-10-05
+    SPINS export only 880 of 40,538 rows carry a Lovettsville column; the rest
+    are Mid-Atlantic totals across hundreds of stores and would silently mean
+    something different.
+23. The not-sold workbook produces a prune list, not an action. It conflicts
+    with measured units on 7 of its 23 overlaps (same window, same end date),
+    so conflicts are marked and a human decides.

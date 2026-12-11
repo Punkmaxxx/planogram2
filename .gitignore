@@ -21,10 +21,7 @@ planogram.db
 planogram.db.before-*
 
 # Generated enrichment QA artifacts
-data/enrich_qa/*
-!data/enrich_qa/reviewed-*.csv
-!data/enrich_qa/report-*.txt
-!data/enrich_qa/digit-proposals-*.csv
+data/enrich_qa/
 
 # Deliberately NOT ignored (tracked, must stay tracked):
 #   data/catalogue.csv
