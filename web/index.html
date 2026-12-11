@@ -63,7 +63,7 @@
   #measureBox .mq-row:hover{border-color:var(--acc)}
   #measureBox input{padding:2px 4px;font-size:10px}
   #measureBox .sel-row{background:#1e293b;border-color:var(--acc)}
-.p.bad{opacity:.45}.p.bad img{filter:grayscale(1)}</style>
+.p.bad{opacity:.45}.p.bad img{filter:grayscale(1)}.only{display:flex;gap:.35rem;align-items:center;font-size:11px;margin:.2rem 0}</style>
 </head>
 <body>
 
@@ -102,6 +102,7 @@
     <div class="hdr">Filter category</div>
     <select id="catSel" class="sel"><option value="">All categories</option></select>
     <input id="q" placeholder="filter products" style="width:100%;margin:6px 0">
+    <label class="only"><input type="checkbox" id="onlyPlaceable" checked> placeable only</label>
     <div class="hdr">Catalogue <span id="count" class="muted"></span></div>
     <div id="list"></div>
   </aside>
@@ -200,6 +201,7 @@ function filterList() {
   $('list').innerHTML = S.catalogue
     .filter(p => (!S.brand || p.brand === S.brand)
               && (!S.cat || (p.category || '') === S.cat)
+              && (!$('onlyPlaceable').checked || (p.width_mm && p.height_mm && p.depth_mm))
               && p.description.toLowerCase().includes(q))
     .map(p => `<div class="p${p.width_mm && p.height_mm && p.depth_mm ? '' : ' bad'}" draggable="${Boolean(p.width_mm && p.height_mm && p.depth_mm)}" data-id="${p.id}">${
         hasSprite(p.code) ? `<img src="/static/sprites/${esc(p.code)}.webp" alt="">` : ''}
@@ -572,6 +574,7 @@ $('approve').onclick = async () => {
 $('exportCsv').onclick = () => location.href = `/api/v1/fixtures/${S.fixtureId}/export.csv`;
 $('exportPack').onclick = () => window.open(`/api/v1/fixtures/${S.fixtureId}/pack.html`, '_blank');
 $('q').oninput = filterList;
+$('onlyPlaceable').onchange = filterList;
 $('brandSel').onchange = e => { S.brand = e.target.value; filterList(); };
 $('catSel').onchange = e => { S.cat = e.target.value; filterList(); };
 addEventListener('resize', () => S.layout && render());
