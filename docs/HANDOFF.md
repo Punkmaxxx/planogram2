@@ -334,3 +334,14 @@ velocity.
   missed by the `N x size` regex.
 - STILL QUEUED: 12 Rainforest rows (4 checksum, 6 length, 2 pita dupes), 40
   KEHE, 4 LIPARI.
+
+## D4 case packs (2026-12-09, closed)
+
+- Keep all 67, flagged. Zero false positives; pruning would remove ~62
+  products for the sake of 5 redundant unit twins.
+- Consequence recorded: case rows are not shelf units. A planogram must not
+  treat a 12-pack as one facing.
+- Gap: truncation eats the quantity on the rows where the pattern falls past
+  35 chars, so the case count is not parseable from staging. Follow-up work
+  is a `case_pack` integer populated at import from the workbook, which is
+  the only place the full string survives.
