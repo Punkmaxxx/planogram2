@@ -1,0 +1,11 @@
+plan generated 20261211-171041
+products in db: 0
+candidate rows: 0
+products matched: 0 (0.00%)
+rows by match key: {}
+brand disagreements: 0
+format rows to confirm: 0
+source_url: not available in legacy CSV
+
+Review the candidates CSV: delete rows, clear bad fill_format values,
+resolve REVIEW rows, then commit with --commit --from <that file>.

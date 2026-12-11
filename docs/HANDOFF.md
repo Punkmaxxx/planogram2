@@ -305,3 +305,16 @@ inspector survives a nudge that gets rejected, and the queue form on a phone.
 Known sparse-by-data: 23 placeable products means autofill fills ~9 and
 rejects the rest, and every block reads 0/wk because no placeable product has
 velocity.
+
+## State as of 2026-12-08
+
+- Build artefacts untracked (`planogram.db`, `.before-*` copies, `.pyc`,
+  egg-info) and `.gitignore` committed; the DB is rebuilt by `make seed`.
+- Enrichment pass 1 applied to 23 products from `data/legacy/catalogue_v1.csv`
+  (category + format only). Brand was left alone: it agreed on just 3 of 22
+  candidates, so legacy brand is advisory.
+- `tools/enrich_legacy.py` is two-phase (`--plan` then `--commit --from`),
+  blank-only, and never touches verified/measured_at/dims/weight.
+- Coverage reality: the legacy and vendor assortments are near-disjoint.
+  GTIN overlap is 2 rows; unique description-prefix matching adds 18. Any
+  future enrichment needs a real UPC lookup, not this file.

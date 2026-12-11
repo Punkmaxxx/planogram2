@@ -24,10 +24,6 @@ planogram.db.before-*
 data/enrich_qa/*
 !data/enrich_qa/reviewed-*.csv
 !data/enrich_qa/report-*.txt
-!data/enrich_qa/digit-proposals-*.csv
-!data/enrich_qa/velocity-*.csv
-!data/enrich_qa/velocity-report-*.txt
-!data/enrich_qa/prune-candidates-*.csv
 
 # Deliberately NOT ignored (tracked, must stay tracked):
 #   data/catalogue.csv

@@ -26,7 +26,6 @@ import csv
 import re
 import shutil
 import sqlite3
-from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -107,6 +106,7 @@ def read_legacy(path: Path) -> list[dict[str, str]]:
     with path.open(newline="", encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
         needed = {"upc", "description", "brand", "category", "format"}
+        missing = needed - set(reader.fieldnames or [])
         missing = needed - set(reader.fieldnames or [])
         if missing:
             raise SystemExit(f"{path}: missing columns {sorted(missing)}")
