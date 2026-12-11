@@ -130,3 +130,19 @@ def test_pending_measurements_excludes_verified(tmp_path: Path) -> None:
     client = client_for(tmp_path)
     rows = client.get("/api/v1/products/pending-measurements").json()
     assert [row["code"] for row in rows] == ["A1"]
+
+
+def test_default_rules_are_seeded(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    kinds = [rule["kind"] for rule in client.get("/api/v1/rules").json()]
+    assert len(kinds) == 7
+    assert len(set(kinds)) == 7
+
+
+def test_post_rule_upserts_by_kind(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    client.post("/api/v1/rules", json={"kind": "max_facings", "severity": "hard", "param": 2})
+    rules = [r for r in client.get("/api/v1/rules").json() if r["kind"] == "max_facings"]
+    assert len(rules) == 1
+    assert rules[0]["param"] == 2
+    assert rules[0]["severity"] == "hard"

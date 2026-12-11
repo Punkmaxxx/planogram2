@@ -243,12 +243,13 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
 
     @router.post("/rules", status_code=status.HTTP_201_CREATED)
     def create_rule(payload: RuleIn, session: SessionDep) -> RuleOut:
-        row = RuleRow(
-            kind=payload.kind,
-            severity=payload.severity,
-            param=payload.param,
-            enabled=payload.enabled,
-        )
+        """Upsert by kind: the evaluator only reads the first rule of a kind."""
+        row = session.exec(select(RuleRow).where(RuleRow.kind == payload.kind)).first()
+        if row is None:
+            row = RuleRow(kind=payload.kind)
+        row.severity = payload.severity
+        row.param = payload.param
+        row.enabled = payload.enabled
         session.add(row)
         session.commit()
         session.refresh(row)

@@ -22,11 +22,15 @@ from sqlmodel import Session, SQLModel, create_engine, select
 
 from planogram.api import editor
 from planogram.errors import Problem, problem_handler
-from planogram.models import Product
+from planogram.models import Product, RuleRow
+from planogram.rules import default_rules
 
 UPC_INDEX_SQL = (
     "CREATE UNIQUE INDEX IF NOT EXISTS ux_product_upc "
     "ON product (upc) WHERE upc != '';"
+)
+RULE_INDEX_SQL = (
+    "CREATE UNIQUE INDEX IF NOT EXISTS ux_rulerow_kind ON rulerow (kind);"
 )
 
 
@@ -44,8 +48,21 @@ def create_engine_for(db_path: Path) -> Engine:
     SQLModel.metadata.create_all(engine)
     with engine.connect() as conn:
         conn.exec_driver_sql(UPC_INDEX_SQL)
+        conn.exec_driver_sql(RULE_INDEX_SQL)
         conn.commit()
     return engine
+
+
+def seed_default_rules(engine: Engine) -> None:
+    """Insert the default rule set once, when the table is empty."""
+    with Session(engine) as session:
+        if session.exec(select(RuleRow)).first() is not None:
+            return
+        for rule in default_rules():
+            session.add(
+                RuleRow(kind=rule.type, severity=rule.severity, param=rule.param)
+            )
+        session.commit()
 
 
 def create_app(db_path: Path | None = None) -> FastAPI:
@@ -56,6 +73,8 @@ def create_app(db_path: Path | None = None) -> FastAPI:
     def get_session() -> Iterator[Session]:
         with Session(engine) as session:
             yield session
+
+    seed_default_rules(engine)
 
     app = FastAPI(title="Planogram 2.0")
     app.include_router(editor.build(get_session))
