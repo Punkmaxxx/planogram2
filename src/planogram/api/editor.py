@@ -5,15 +5,22 @@ through `layout.place`, so dimension and overlap gating cannot be bypassed.
 """
 
 
+import json
 from collections.abc import Callable, Iterator
+from dataclasses import asdict
+from datetime import UTC, datetime
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Response, status
 from sqlmodel import Session, select
 
+from planogram import autofill as autofill_mod
 from planogram import layout, units
 from planogram.api.schemas import (
     PARAM_BOUNDS,
+    ApplyIn,
+    ApplyOut,
+    AutofillIn,
     FindingOut,
     FixtureIn,
     FixtureOut,
@@ -22,18 +29,22 @@ from planogram.api.schemas import (
     PlacementOut,
     PlacementPatch,
     ProductOut,
+    ProposalItemOut,
+    ProposalOut,
+    RejectionOut,
     RuleIn,
     RuleOut,
     RulePatch,
     ShelfIn,
     ShelfOut,
     ShelfPatch,
+    SkipOut,
 )
 from planogram.errors import Problem
-from planogram.models import Fixture, Placement, Product, RuleRow, Shelf
+from planogram.models import Fixture, Placement, Product, ProposalRow, RuleRow, Shelf
 
 
-def _get[T: (Fixture, Shelf, Placement, Product, RuleRow)](
+def _get[T: (Fixture, Shelf, Placement, Product, ProposalRow, RuleRow)](
     session: Session, model: type[T], identifier: int, label: str
 ) -> T:
     row = session.get(model, identifier)
@@ -314,4 +325,99 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
         rows = session.exec(select(Product).where(Product.verified == False).limit(limit)).all()  # noqa: E712
         return [ProductOut.model_validate(row, from_attributes=True) for row in rows]
 
+    attach_proposals(router, session_dep)
     return router
+
+
+def attach_proposals(router: APIRouter, session_dep: Callable[[], Iterator[Session]]) -> None:
+    """Proposal routes, kept in their own function to stay readable."""
+    SessionDep = Annotated[Session, Depends(session_dep)]
+
+    @router.post("/shelves/{shelf_id}/autofill", status_code=status.HTTP_201_CREATED)
+    def autofill(shelf_id: int, payload: AutofillIn, session: SessionDep) -> ProposalOut:
+        shelf = _get(session, Shelf, shelf_id, "shelf")
+        fixture = _fixture_of(session, shelf)
+        _, load_g = layout.views(session, shelf)
+        proposal = autofill_mod.propose(
+            shelf_width_mm=fixture.width_mm,
+            shelf_depth_mm=shelf.depth_mm,
+            band_mm=layout.band_mm(session, shelf, fixture),
+            load_headroom_g=max(0, shelf.load_g - load_g),
+            existing=layout.spans(session, shelf_id),
+            candidates=layout.candidates(session, shelf_id),
+            rules=layout.rule_set(session),
+            brand_widths=layout.brand_widths(session, shelf_id),
+            randomness=payload.randomness,
+            seed=payload.seed,
+        )
+        row = ProposalRow(
+            shelf_id=shelf_id,
+            payload=json.dumps(
+                {
+                    "items": [asdict(item) for item in proposal.items],
+                    "rejected": [asdict(entry) for entry in proposal.rejected],
+                }
+            ),
+            created_at=datetime.now(UTC),
+        )
+        session.add(row)
+        session.commit()
+        session.refresh(row)
+        return ProposalOut(
+            proposal_id=row.id or 0,
+            shelf_id=shelf_id,
+            items=[ProposalItemOut(**asdict(item)) for item in proposal.items],
+            rejected=[RejectionOut(**asdict(entry)) for entry in proposal.rejected],
+        )
+
+    @router.post("/proposals/{proposal_id}/apply")
+    def apply_proposal(
+        proposal_id: int, payload: ApplyIn, session: SessionDep
+    ) -> ApplyOut:
+        row = _get(session, ProposalRow, proposal_id, "proposal")
+        if row.applied_at is not None:
+            raise Problem(409, "RULE_BLOCKED", "proposal already applied")
+        data = json.loads(row.payload)
+        accepted = set(payload.accept) if payload.accept is not None else None
+        shelf = _get(session, Shelf, row.shelf_id, "shelf")
+        applied = 0
+        skipped: list[SkipOut] = []
+        for item in data["items"]:
+            if accepted is not None and item["code"] not in accepted:
+                continue
+            product = session.exec(
+                select(Product).where(Product.code == item["code"])
+            ).first()
+            if product is None:
+                skipped.append(SkipOut(code=item["code"], reason="product gone"))
+                continue
+            _, load_g = layout.views(session, shelf)
+            need_g = (product.weight_g or 0) * max(
+                1,
+                units.units_deep(
+                    shelf.depth_mm,
+                    units.depth_used("front", product.width_mm, product.depth_mm),
+                ),
+            ) * int(item["facings"]) * int(item["stack"])
+            if load_g + need_g > shelf.load_g:
+                skipped.append(SkipOut(code=item["code"], reason="no load headroom"))
+                continue
+            try:
+                layout.place(
+                    session,
+                    shelf,
+                    product,
+                    x_mm=int(item["x_mm"]),
+                    facings=int(item["facings"]),
+                    stack=int(item["stack"]),
+                    orientation="front",
+                )
+            except Problem as exc:
+                skipped.append(SkipOut(code=item["code"], reason=exc.detail))
+                continue
+            applied += 1
+        row.applied_at = datetime.now(UTC)
+        session.add(row)
+        _demote(session, _fixture_of(session, shelf))
+        session.commit()
+        return ApplyOut(applied=applied, skipped=skipped, shelf=shelf_out(session, shelf))

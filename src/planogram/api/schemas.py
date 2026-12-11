@@ -147,3 +147,45 @@ class ProductOut(BaseModel):
     weight_g: int | None
     velocity: float | None
     verified: bool
+
+
+class AutofillIn(BaseModel):
+    randomness: float = Field(default=0.0, ge=0.0, le=1.0)
+    seed: int | None = None
+
+
+class ProposalItemOut(BaseModel):
+    product_id: int
+    code: str
+    x_mm: int
+    facings: int
+    stack: int
+    reason: str
+
+
+class RejectionOut(BaseModel):
+    product_id: int
+    code: str
+    reason: str
+
+
+class ProposalOut(BaseModel):
+    proposal_id: int
+    shelf_id: int
+    items: list[ProposalItemOut]
+    rejected: list[RejectionOut]
+
+
+class ApplyIn(BaseModel):
+    accept: list[str] | None = None
+
+
+class SkipOut(BaseModel):
+    code: str
+    reason: str
+
+
+class ApplyOut(BaseModel):
+    applied: int
+    skipped: list[SkipOut]
+    shelf: ShelfOut

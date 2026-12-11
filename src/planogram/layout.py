@@ -12,9 +12,12 @@ Three jobs live here rather than in the routes:
 
 from __future__ import annotations
 
+import csv
+from pathlib import Path
+
 from sqlmodel import Session, select
 
-from planogram import geometry, units
+from planogram import autofill, geometry, units
 from planogram.errors import Problem
 from planogram.models import Fixture, Placement, Product, RuleRow, Shelf
 from planogram.rules import Finding, PlacementView, Rule, evaluate
@@ -138,3 +141,67 @@ def place(
     )
     session.add(placement)
     return placement
+
+
+def read_stack_max(path: Path = Path("data/formats.csv")) -> dict[str, int]:
+    """stack_max per format code; missing file or value means 1."""
+    out: dict[str, int] = {}
+    if not path.exists():
+        return out
+    with path.open(newline="", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            code = (row.get("code") or "").strip()
+            if not code:
+                continue
+            try:
+                out[code] = max(1, int(row.get("stack_max") or 1))
+            except ValueError:
+                continue
+    return out
+
+
+def candidates(session: Session, shelf_id: int) -> list[autofill.Candidate]:
+    """Placeable products not already on this shelf."""
+    stacks = read_stack_max()
+    placed = {placement.product_id for placement, _ in shelf_placements(session, shelf_id)}
+    out: list[autofill.Candidate] = []
+    for product in session.exec(select(Product)).all():
+        if product.id in placed:
+            continue
+        if not units.placeable(product.width_mm, product.height_mm, product.depth_mm):
+            continue
+        out.append(
+            autofill.Candidate(
+                id=product.id or 0,
+                code=product.code,
+                brand=product.brand,
+                width_mm=product.width_mm or 0,
+                height_mm=product.height_mm or 0,
+                depth_mm=product.depth_mm or 0,
+                weight_g=product.weight_g or 0,
+                velocity=product.velocity if product.velocity is not None else 0.0,
+                margin=product.margin if product.margin is not None else 0.0,
+                stack_max=stacks.get(product.format, 1),
+            )
+        )
+    return out
+
+
+def band_mm(session: Session, shelf: Shelf, fixture: Fixture) -> int:
+    """Vertical clearance above this shelf: to the next shelf, else the top."""
+    above = session.exec(
+        select(Shelf)
+        .where(Shelf.fixture_id == shelf.fixture_id)
+        .where(Shelf.elevation_mm > shelf.elevation_mm)
+        .order_by("elevation_mm")
+    ).first()
+    ceiling = above.elevation_mm if above is not None else fixture.height_mm
+    return max(1, ceiling - shelf.elevation_mm)
+
+
+def brand_widths(session: Session, shelf_id: int) -> dict[str, int]:
+    used: dict[str, int] = {}
+    for placement, product in shelf_placements(session, shelf_id):
+        extent_mm = units.extent(placement.orientation, product.width_mm, product.depth_mm)
+        used[product.brand] = used.get(product.brand, 0) + extent_mm * placement.facings
+    return used

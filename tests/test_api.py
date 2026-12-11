@@ -146,3 +146,47 @@ def test_post_rule_upserts_by_kind(tmp_path: Path) -> None:
     assert len(rules) == 1
     assert rules[0]["param"] == 2
     assert rules[0]["severity"] == "hard"
+
+
+def test_autofill_excludes_dimless_and_stores_proposal(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    response = client.post(f"/api/v1/shelves/{shelf_id}/autofill", json={"seed": 1})
+    assert response.status_code == 201
+    codes = [item["code"] for item in response.json()["items"]]
+    assert "A1" in codes
+    assert "A2" not in codes
+
+
+def test_apply_creates_placements(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    fixture_id, shelf_id = fixture_with_shelf(client)
+    proposal = client.post(f"/api/v1/shelves/{shelf_id}/autofill", json={"seed": 1}).json()
+    response = client.post(f"/api/v1/proposals/{proposal['proposal_id']}/apply", json={})
+    assert response.status_code == 200
+    assert response.json()["applied"] == len(proposal["items"])
+    body = client.get(f"/api/v1/fixtures/{fixture_id}").json()
+    assert body["shelves"][0]["placements"]
+
+
+def test_apply_twice_is_rejected(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    proposal = client.post(f"/api/v1/shelves/{shelf_id}/autofill", json={"seed": 1}).json()
+    client.post(f"/api/v1/proposals/{proposal['proposal_id']}/apply", json={})
+    again = client.post(f"/api/v1/proposals/{proposal['proposal_id']}/apply", json={})
+    assert again.status_code == 409
+
+
+def test_apply_revalidates_against_current_shelf(tmp_path: Path) -> None:
+    client = client_for(tmp_path)
+    _, shelf_id = fixture_with_shelf(client)
+    proposal = client.post(f"/api/v1/shelves/{shelf_id}/autofill", json={"seed": 1}).json()
+    first = proposal["items"][0]
+    client.post(
+        f"/api/v1/shelves/{shelf_id}/placements",
+        json={"product_code": "A1", "x_mm": first["x_mm"]},
+    )
+    response = client.post(f"/api/v1/proposals/{proposal['proposal_id']}/apply", json={})
+    skipped = {entry["code"] for entry in response.json()["skipped"]}
+    assert "A1" in skipped
