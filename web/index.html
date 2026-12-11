@@ -63,7 +63,7 @@
   #measureBox .mq-row:hover{border-color:var(--acc)}
   #measureBox input{padding:2px 4px;font-size:10px}
   #measureBox .sel-row{background:#1e293b;border-color:var(--acc)}
-</style>
+.p.bad{opacity:.45}.p.bad img{filter:grayscale(1)}</style>
 </head>
 <body>
 
@@ -132,10 +132,10 @@
 <script>
 const MM = 25.4, OZ = 28.349523125, LB = 453.59237;
 const inch = mm => mm / MM;
-const fmtIn = mm => (mm / MM).toFixed(1) + 'in';
+const fmtIn = mm => (mm == null ? '—' : (mm / MM).toFixed(1) + 'in');
 const mmOf = v => Math.round(v * MM);
 const lb = g => g / LB;
-const mass = g => g >= LB ? (g / LB).toFixed(2) + 'lb' : (g / OZ).toFixed(1) + 'oz';
+const mass = g => (g == null ? '—' : g >= LB ? (g / LB).toFixed(2) + 'lb' : (g / OZ).toFixed(1) + 'oz');
 const isGap = p => p.brand === 'Gap';
 
 const S = {fixtureId:null, layout:null, shelf:null, catalogue:[], byId:new Map(),
@@ -188,7 +188,7 @@ async function loadCatalogue() {
   S.byId = new Map(S.catalogue.map(p => [p.id, p]));
   $('count').textContent = `(${S.catalogue.length})`;
   const opt = (v, label) => `<option value="${esc(v)}">${esc(label)}</option>`;
-  const brands = [...new Set(S.catalogue.map(p => p.brand))].sort();
+  const brands = [...new Set(S.catalogue.map(p => p.brand).filter(Boolean))].sort();
   const cats = [...new Set(S.catalogue.map(p => p.category || '').filter(Boolean))].sort();
   $('brandSel').innerHTML = opt('', 'All brands') + brands.map(b => opt(b, b)).join('');
   $('catSel').innerHTML = opt('', 'All categories') + cats.map(c => opt(c, c)).join('');
@@ -201,7 +201,7 @@ function filterList() {
     .filter(p => (!S.brand || p.brand === S.brand)
               && (!S.cat || (p.category || '') === S.cat)
               && p.description.toLowerCase().includes(q))
-    .map(p => `<div class="p" draggable="true" data-id="${p.id}">${
+    .map(p => `<div class="p${p.width_mm && p.height_mm && p.depth_mm ? '' : ' bad'}" draggable="${Boolean(p.width_mm && p.height_mm && p.depth_mm)}" data-id="${p.id}">${
         hasSprite(p.code) ? `<img src="/static/sprites/${esc(p.code)}.webp" alt="">` : ''}
         <b>${esc(p.brand)}</b>${esc(p.description)}
         <i>${fmtIn(p.width_mm)}×${fmtIn(p.height_mm)} · ${mass(p.weight_g)}</i></div>`).join('');
