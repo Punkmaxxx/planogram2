@@ -1,7 +1,8 @@
 """RFC 9457 problem+json errors with stable codes.
 
 Every code gets a test before it is raised (same discipline as repo 1.0).
-Registered codes: NOT_FOUND, DUPLICATE_BARCODE, INVALID_MEASUREMENT.
+Registered codes: NOT_FOUND, DUPLICATE_BARCODE, INVALID_MEASUREMENT,
+PLACEMENT_OVERLAP, RULE_BLOCKED.
 """
 
 from __future__ import annotations
