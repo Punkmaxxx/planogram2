@@ -275,3 +275,17 @@ Two traps worth remembering:
 2. mypy caches module attributes; after adding a module that another module
    already imports, `rm -rf .mypy_cache` before believing an attr-defined
    error.
+
+## Autofill landed (2026-12-10)
+
+Autofill is proposal-only: `POST /api/v1/shelves/{id}/autofill` writes a
+ProposalRow and never mutates. `POST /api/v1/proposals/{id}/apply` re-validates
+every accepted item against the shelf as it now is, re-checks load headroom,
+refuses a second apply, and demotes the fixture to draft.
+
+Rejection vocabulary is carried from 1.0 unchanged: "too tall", "too deep",
+"<brand> at N% cap", "skipped", "no width or load headroom". None of it is new.
+
+NEXT: the web UI (elevation render, inspector, measure panel, rule panel).
+After that, the dimension gap is the thing that limits the whole app: only 23
+products are placeable, so autofill has a 23-SKU universe.
