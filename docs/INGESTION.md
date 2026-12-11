@@ -194,3 +194,17 @@ legacy file remains `verified = 0`.
 23. The not-sold workbook produces a prune list, not an action. It conflicts
     with measured units on 7 of its 23 overlaps (same window, same end date),
     so conflicts are marked and a human decides.
+
+## Enrichment rules (pass 1, legacy)
+
+11. Enrichment writes ONLY blank `category`, `format`, `brand`. It never
+    writes `verified`, `measured_at`, dimensions, weight, velocity or margin.
+12. Legacy brand is advisory, not authoritative: it agreed on 3 of 22
+    candidates. Never overwrite a populated brand from legacy.
+13. `format` is confirmed by a human during review. A wrong format is worse
+    than a blank one because formats resolve to dimension presets.
+14. Matching is GTIN first, then a unique 35-character description prefix.
+    Multiple prefix hits emit REVIEW rows that must be resolved by hand.
+15. `source_url` is not available from the legacy CSV and stays blank.
+16. Every commit backs up the DB to `planogram.db.before-enrich-<ts>` and
+    writes `data/recovery-pre-enrich-<ts>.csv` before writing.

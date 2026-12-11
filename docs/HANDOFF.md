@@ -360,3 +360,16 @@ velocity.
 - Both source workbooks live outside the repo and are NOT committed.
 - Overlap is poor because both exports are HBC-only: 87 of 1907 items appear
   in movement at all. Grocery has no velocity source yet.
+
+## State as of 2026-12-08
+
+- Build artefacts untracked (`planogram.db`, `.before-*` copies, `.pyc`,
+  egg-info) and `.gitignore` committed; the DB is rebuilt by `make seed`.
+- Enrichment pass 1 applied to 23 products from `data/legacy/catalogue_v1.csv`
+  (category + format only). Brand was left alone: it agreed on just 3 of 22
+  candidates, so legacy brand is advisory.
+- `tools/enrich_legacy.py` is two-phase (`--plan` then `--commit --from`),
+  blank-only, and never touches verified/measured_at/dims/weight.
+- Coverage reality: the legacy and vendor assortments are near-disjoint.
+  GTIN overlap is 2 rows; unique description-prefix matching adds 18. Any
+  future enrichment needs a real UPC lookup, not this file.
