@@ -289,3 +289,19 @@ Rejection vocabulary is carried from 1.0 unchanged: "too tall", "too deep",
 NEXT: the web UI (elevation render, inspector, measure panel, rule panel).
 After that, the dimension gap is the thing that limits the whole app: only 23
 products are placeable, so autofill has a 23-SKU universe.
+
+## Editor UI landed (2026-12-10)
+
+web/ served at / with a /static mount. Single page, no build step: elevation
+to scale, inspector with x/facings nudges through the gated PATCH, per-shelf
+autofill applying its own proposal, measure queue, rule panel, findings with
+hard ones in red.
+
+NOT visually verified by an agent - only that / serves 200 and that every
+endpoint the page calls is covered by an API test. First human pass should
+check: block widths against mm labels, autofill button placement, that the
+inspector survives a nudge that gets rejected, and the queue form on a phone.
+
+Known sparse-by-data: 23 placeable products means autofill fills ~9 and
+rejects the rest, and every block reads 0/wk because no placeable product has
+velocity.
