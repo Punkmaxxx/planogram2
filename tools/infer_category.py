@@ -38,6 +38,8 @@ FMT_SUPPORT = 15
 FMT_PURITY = 0.65
 PAIR_SUPPORT = 5
 PAIR_PURITY = 0.9
+WORD_SUPPORT = 3
+WORD_PURITY = 0.3
 BLOCK = frozenset({"strawberry"})
 FIELDS = (
     "action", "code", "description", "token", "category", "format",
@@ -49,9 +51,29 @@ STOP = frozenset(
     " plus all one two from made".split()
 )
 SIZE_RE = re.compile(
-    r"\b\d+(?:\.\d+)?\s*(?:fl\.?\s*oz|oz|ml|kg|lbs|lb|g|l|ct|pk|pack|count"
-    r"|gal|qt|pt)\b"
+    r"\b(\d+(?:\.\d+)?)\s*(fl\.?\s*oz|oz|ml|kg|lbs|lb|g|l|ct|pk|pack"
+    r"|count|gal|qt|pt)\b"
 )
+UNIT_OZ = {
+    "oz": 1.0, "fl oz": 1.0, "fl. oz": 1.0, "ml": 1 / 29.5735,
+    "l": 33.814, "gal": 128.0, "qt": 32.0, "pt": 16.0,
+}
+UNIT_LB = {"lb": 1.0, "lbs": 1.0, "g": 1 / 453.6, "kg": 2.2046}
+DEFAULT_FORMAT: dict[str, str] = {
+    "Grocery": "box12", "Beverages": "bottle17", "Snacks": "bagChip5",
+    "Confectionery": "bag7", "Baking": "box14", "Condiments": "bottle8",
+    "Pasta": "box12", "Cookies": "boxCookie", "Soups": "cartonSoup",
+    "Sauces": "jar16", "Frozen Desserts": "tub12",
+    "Nuts & Seeds": "pouch8", "Canned Goods": "can15", "Frozen": "fbag12",
+    "Frozen Meals": "fbox10", "Frozen Entrees": "fbox12",
+    "Frozen Vegetables": "fveg12", "Frozen Fruit": "fbag12",
+    "Frozen Pizza": "fbox10", "Cereal": "cereal12",
+    "Crackers": "boxCracker", "Dried Fruit": "pouch6",
+    "Preserves": "jar8", "Rice & Grains": "bag7", "Spices": "spice",
+    "Household": "box12", "Personal Care": "bottle8", "Salsas": "jar16",
+    "Nut Butters": "jar12", "Fruit Cups": "cup4", "Pasta Sauce": "jar24",
+    "Grills": "box16", "Spacer": "gap1",
+}
 PHRASES: dict[str, str] = {
     "peanut butter": "Nut Butters",
     "almond butter": "Nut Butters",
@@ -148,9 +170,32 @@ HEAD_CATEGORY: dict[str, str] = {
     "creamer": "Beverages", "dough": "Grocery", "beer": "Beverages",
     "pan": "Household", "pans": "Household", "bagel": "Grocery",
     "crispbread": "Crackers", "cheese": "Grocery", "ravioli": "Pasta",
+    "hummus": "Grocery", "icecream": "Frozen Desserts", "guac": "Grocery",
+    "guacamole": "Grocery", "wafers": "Cookies", "yogurt": "Grocery",
+    "bitters": "Beverages", "punch": "Beverages", "cream": "Grocery",
+    "dip": "Grocery", "tortellini": "Pasta", "pie": "Baking",
     "honey": "Grocery", "syrup": "Grocery", "milk": "Grocery",
     "butter": "Grocery", "bread": "Grocery", "tortillas": "Grocery",
 }
+
+
+def nearest(
+    default: str, qty: float, unit: str, buckets: dict[str, int]
+) -> str:
+    """Closest size bucket in the default code's family, by unit."""
+    family = re.sub(r"\d+$", "", default)
+    cands = [
+        (code, size) for code, size in buckets.items()
+        if re.sub(r"\d+$", "", code) == family
+    ]
+    if not cands:
+        return default
+    scale = UNIT_LB if family.startswith(("flour", "bagBulk")) else UNIT_OZ
+    factor = scale.get(unit)
+    if factor is None:
+        return default
+    target = qty * factor
+    return min(cands, key=lambda pair: abs(pair[1] - target))[0]
 
 
 def tokens(text: str) -> list[str]:
@@ -166,6 +211,7 @@ def learn(
     dict[str, tuple[str, str, int, float, float]],
     dict[str, str],
     dict[str, tuple[str, float]],
+    dict[str, tuple[str, int, float]],
 ]:
     rows = list(csv.DictReader(legacy.open(newline="", encoding="utf-8")))
     by_cat: dict[str, Counter[str]] = defaultdict(Counter)
@@ -192,6 +238,14 @@ def learn(
         fmt, fmt_hits = by_fmt[token].most_common(1)[0]
         table[token] = (category, fmt, support, purity, fmt_hits / support)
     formats = {cat: counts.most_common(1)[0][0] for cat, counts in cat_fmt.items()}
+    fmts: dict[str, tuple[str, int, float]] = {}
+    for token, counts in by_fmt.items():
+        support = sum(counts.values())
+        if support < WORD_SUPPORT:
+            continue
+        fmt, hits = counts.most_common(1)[0]
+        if hits / support >= WORD_PURITY:
+            fmts[token] = (fmt, support, hits / support)
     pairs: dict[str, tuple[str, float]] = {}
     for pair, counts in by_pair.items():
         support = sum(counts.values())
@@ -200,7 +254,7 @@ def learn(
         category, hits = counts.most_common(1)[0]
         if hits / support >= PAIR_PURITY:
             pairs[pair] = (category, hits / support)
-    return table, formats, pairs
+    return table, formats, pairs, fmts
 
 
 def decide(
@@ -270,6 +324,8 @@ def plan(
     table: dict[str, tuple[str, str, int, float, float]],
     formats: dict[str, str],
     pairs: dict[str, tuple[str, float]],
+    buckets: dict[str, int],
+    fmts: dict[str, tuple[str, int, float]],
 ) -> tuple[list[dict[str, str]], Counter[str]]:
     rows = conn.execute(
         "select code, description, category, format from product"
@@ -285,6 +341,8 @@ def plan(
         rule = ""
         new_category, rule = decide(low, found, pairs)
         if not new_category:
+            new_category, rule = decide(low.replace(",", " "), found, pairs)
+        if not new_category:
             new_category, rule = vote(found, table)
         effective = category or new_category
         if not effective:
@@ -294,17 +352,25 @@ def plan(
         entry = table.get(key) or table.get(
             key.rpartition(" ")[2], ("", "", 0, 0.0, 0.0)
         )
+        word_fmt = fmts.get(key) or fmts.get(key.rpartition(" ")[2])
         new_format = ""
+        default = DEFAULT_FORMAT.get(effective) or formats.get(effective, "")
+        sized = low.replace("half gallon", "64 oz").replace("gallon", "128 oz")
+        match = SIZE_RE.search(sized)
         if fmt:
             note = ""
-        elif SIZE_RE.search(low):
-            new_format = formats.get(effective, "")
-            note = "size in description, verify format"
+        elif match and default:
+            new_format = nearest(default, float(match[1]), match[2], buckets)
+            note = f"size '{match[0]}' mapped onto {new_format}"
             stats["format from size"] += 1
-        elif entry[4] >= FMT_PURITY and entry[2] >= FMT_SUPPORT:
-            new_format = entry[1]
-            note = f"format near-certain for this word ({entry[4]:.2f})"
+        elif word_fmt and rule[:4] in ("head", "pair"):
+            new_format = word_fmt[0]
+            note = f"word format, {word_fmt[2]:.2f} purity over {word_fmt[1]}"
             stats["format from word"] += 1
+        elif default:
+            new_format = default
+            note = "category default, verify format"
+            stats["format from default"] += 1
         else:
             note = "format blank, no size in description"
             stats["format blanked"] += 1
@@ -410,9 +476,15 @@ def main(argv: list[str] | None = None) -> int:
                 parser.error("--commit requires --from")
             apply(conn, args.source, args.db)
             return 0
-        table, formats, pairs = learn(args.legacy)
+        table, formats, pairs, fmts = learn(args.legacy)
+        preset = Path("data/formats.csv")
+        buckets = {
+            row["code"]: int(found[1])
+            for row in csv.DictReader(preset.open(encoding="utf-8"))
+            if (found := re.search(r"(\d+)$", row["code"]))
+        }
         print(f"table: {len(table)} tokens, {len(pairs)} pairs")
-        rows, stats = plan(conn, table, formats, pairs)
+        rows, stats = plan(conn, table, formats, pairs, buckets, fmts)
         if args.report:
             report(rows)
         elif args.summary:
