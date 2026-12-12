@@ -45,6 +45,7 @@ class Product(SQLModel, table=True):
     depth_mm: int | None = None
     weight_g: int | None = None
     case_pack: int | None = None
+    dim_source: str | None = Field(default=None, max_length=16)
     velocity: float | None = None
     margin: float | None = None
     verified: bool = False
@@ -52,6 +53,7 @@ class Product(SQLModel, table=True):
     vendor: str | None = Field(default=None, max_length=32)
     vendor_code: str | None = Field(default=None, max_length=64)
     needs_barcode: bool = False
+
 
 
 class VendorListing(SQLModel, table=True):

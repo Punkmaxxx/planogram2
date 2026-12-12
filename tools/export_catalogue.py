@@ -24,7 +24,7 @@ from planogram.reseed import reseed_problems
 
 EXPORT_COLUMNS = (
     "code", "upc", "brand", "description", "category", "format", "source_url",
-    "width_mm", "height_mm", "depth_mm", "weight_g", "case_pack",
+    "width_mm", "height_mm", "depth_mm", "weight_g", "case_pack", "dim_source",
     "velocity", "margin",
     "verified", "measured_at", "vendor", "vendor_code", "needs_barcode",
 )
@@ -65,6 +65,7 @@ def export(db_path: Path, out_path: Path) -> int:
                     "" if product.depth_mm is None else product.depth_mm,
                     "" if product.weight_g is None else product.weight_g,
                     "" if product.case_pack is None else product.case_pack,
+                    "" if product.dim_source is None else product.dim_source,
                     "" if product.velocity is None else product.velocity,
                     "" if product.margin is None else product.margin,
                     int(product.verified),
@@ -74,7 +75,6 @@ def export(db_path: Path, out_path: Path) -> int:
                     int(product.needs_barcode),
                 ]
             )
-    print(f"exported {len(products)} rows to {out_path}")
     return 0
 
 

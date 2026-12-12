@@ -423,3 +423,67 @@ velocity.
   wrong upstream; it stays queued rather than being rewritten.
 - Vendor queue stands at 59: 39 internal 3-6 digit SKUs, 15 unresolvable
   checksums, 3 duplicates, 2 mixed. Nothing mechanically decidable remains.
+
+## 2026-12-12 — OFF search tool and the 122-row residual
+
+`tools/search_off.py` joins `tools/lookup_upc.py`. It searches OFF by product
+name, ranks candidate hits by token overlap, and caches every query under
+`data/off_search/` (empty result set cached too). 28 rows were recovered from
+the cache after live runs became impractical on 503s; the merge was rebuilt
+from disk rather than the network.
+
+Coverage after that pass: 122 products with no category, 121 with no
+dimensions, 1,787 categorised and sized of 1,909.
+
+### Dimension provenance is now three tiers of falling quality
+
+Nothing distinguishes them in the data yet, so the measure queue cannot sort by
+confidence:
+
+1. `measured` — width/height read from an OFF product record
+2. `word` — a word or size token in the description mapped through
+   `data/formats.csv` (`bottle24`, `box12`, …)
+3. `default` — a per-category DEFAULT_FORMAT applied because neither of the
+   above fired
+
+The 122 residual will add a fourth, `manual`. Adding `dim_source` (migration
+006) is the prerequisite for both honest triage and for manual entry not being
+indistinguishable from a measured size.
+
+### Residual
+
+No barcode hit and no usable OFF search result. Needs manual entry from the
+vendor spec sheets, or a different source. Export with
+`tools/export_residual.py`, fill the cells, then `tools/apply_manual.py` — blank cells are left untouched.
+
+## 2026-12-12 — OFF search tool and the 122-row residual
+
+`tools/search_off.py` joins `tools/lookup_upc.py`. It searches OFF by product
+name, ranks candidate hits by token overlap, and caches every query under
+`data/off_search/` (empty result set cached too). 28 rows were recovered from
+the cache after live runs became impractical on 503s; the merge was rebuilt
+from disk rather than the network.
+
+Coverage after that pass: 122 products with no category, 121 with no
+dimensions, 1,787 categorised and sized of 1,909.
+
+### Dimension provenance is now three tiers of falling quality
+
+Nothing distinguishes them in the data yet, so the measure queue cannot sort by
+confidence:
+
+1. `measured` — width/height read from an OFF product record
+2. `word` — a word or size token in the description mapped through
+   `data/formats.csv` (`bottle24`, `box12`, …)
+3. `default` — a per-category DEFAULT_FORMAT applied because neither of the
+   above fired
+
+The 122 residual will add a fourth, `manual`. Adding `dim_source` (migration
+006) is the prerequisite for both honest triage and for manual entry not being
+indistinguishable from a measured size.
+
+### Residual
+
+No barcode hit and no usable OFF search result. Needs manual entry from the
+vendor spec sheets, or a different source. Export with
+`tools/export_residual.py`, fill the cells, then `tools/apply_manual.py` — blank cells are left untouched.

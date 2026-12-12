@@ -52,7 +52,7 @@ def _row_to_product(row: dict[str, str]) -> Product:
         depth_mm=_int("depth_mm"),
         weight_g=_int("weight_g"),
         case_pack=_int("case_pack"),
-        velocity=_float("velocity"),
+        dim_source=_opt_str("dim_source"),
         margin=_float("margin"),
         verified=row.get("verified", "") in {"1", "true"},
         measured_at=_datetime("measured_at"),
