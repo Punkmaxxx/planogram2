@@ -28,6 +28,8 @@ from datetime import UTC, datetime
 from itertools import pairwise
 from pathlib import Path
 
+from planogram.pack import DEFAULT_FORMAT, SIZE_RE, nearest
+
 DEFAULT_DB = Path("planogram.db")
 DEFAULT_LEGACY = Path("data/legacy/catalogue_v1.csv")
 DEFAULT_OUT = Path("data/enrich_qa")
@@ -50,30 +52,6 @@ STOP = frozenset(
     "and the with free new for per pack style count size case plastic zero"
     " plus all one two from made".split()
 )
-SIZE_RE = re.compile(
-    r"\b(\d+(?:\.\d+)?)\s*(fl\.?\s*oz|oz|ml|kg|lbs|lb|g|l|ct|pk|pack"
-    r"|count|gal|qt|pt)\b"
-)
-UNIT_OZ = {
-    "oz": 1.0, "fl oz": 1.0, "fl. oz": 1.0, "ml": 1 / 29.5735,
-    "l": 33.814, "gal": 128.0, "qt": 32.0, "pt": 16.0,
-}
-UNIT_LB = {"lb": 1.0, "lbs": 1.0, "g": 1 / 453.6, "kg": 2.2046}
-DEFAULT_FORMAT: dict[str, str] = {
-    "Grocery": "box12", "Beverages": "bottle17", "Snacks": "bagChip5",
-    "Confectionery": "bag7", "Baking": "box14", "Condiments": "bottle8",
-    "Pasta": "box12", "Cookies": "boxCookie", "Soups": "cartonSoup",
-    "Sauces": "jar16", "Frozen Desserts": "tub12",
-    "Nuts & Seeds": "pouch8", "Canned Goods": "can15", "Frozen": "fbag12",
-    "Frozen Meals": "fbox10", "Frozen Entrees": "fbox12",
-    "Frozen Vegetables": "fveg12", "Frozen Fruit": "fbag12",
-    "Frozen Pizza": "fbox10", "Cereal": "cereal12",
-    "Crackers": "boxCracker", "Dried Fruit": "pouch6",
-    "Preserves": "jar8", "Rice & Grains": "bag7", "Spices": "spice",
-    "Household": "box12", "Personal Care": "bottle8", "Salsas": "jar16",
-    "Nut Butters": "jar12", "Fruit Cups": "cup4", "Pasta Sauce": "jar24",
-    "Grills": "box16", "Spacer": "gap1",
-}
 PHRASES: dict[str, str] = {
     "peanut butter": "Nut Butters",
     "almond butter": "Nut Butters",
@@ -177,25 +155,6 @@ HEAD_CATEGORY: dict[str, str] = {
     "honey": "Grocery", "syrup": "Grocery", "milk": "Grocery",
     "butter": "Grocery", "bread": "Grocery", "tortillas": "Grocery",
 }
-
-
-def nearest(
-    default: str, qty: float, unit: str, buckets: dict[str, int]
-) -> str:
-    """Closest size bucket in the default code's family, by unit."""
-    family = re.sub(r"\d+$", "", default)
-    cands = [
-        (code, size) for code, size in buckets.items()
-        if re.sub(r"\d+$", "", code) == family
-    ]
-    if not cands:
-        return default
-    scale = UNIT_LB if family.startswith(("flour", "bagBulk")) else UNIT_OZ
-    factor = scale.get(unit)
-    if factor is None:
-        return default
-    target = qty * factor
-    return min(cands, key=lambda pair: abs(pair[1] - target))[0]
 
 
 def tokens(text: str) -> list[str]:
