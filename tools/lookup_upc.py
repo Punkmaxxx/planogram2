@@ -88,14 +88,20 @@ def fetch(upc: str, cache: Path) -> dict[str, Any] | None:
     body: dict[str, Any] | None = None
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(request, timeout=20) as response:
+            with urllib.request.urlopen(request, timeout=8) as response:
                 body = json.loads(response.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as error:
+            if error.code == 404:
+                cache.mkdir(parents=True, exist_ok=True)
+                path.write_text('{"status": 0}', encoding="utf-8")
+                return {"status": 0}
             if error.code != 429:
                 print(f"  {upc}: {error}", file=sys.stderr)
                 return None
-            time.sleep(2**attempt)
+            wait = error.headers.get("Retry-After")
+            delay = float(wait) if wait and wait.isdigit() else 5 * (attempt + 1)
+            time.sleep(delay)
         except (urllib.error.URLError, TimeoutError) as error:
             print(f"  {upc}: {error}", file=sys.stderr)
             return None
@@ -126,6 +132,7 @@ def plan(
     cache: Path,
     buckets: dict[str, int],
     limit: int,
+    offset: int,
     delay: float,
 ) -> tuple[list[dict[str, str]], Counter[str]]:
     rows = conn.execute(
@@ -136,9 +143,10 @@ def plan(
     ).fetchall()
     out: list[dict[str, str]] = []
     stats: Counter[str] = Counter()
-    for index, (code, upc, description, category, fmt) in enumerate(rows[:limit]):
+    for index, (code, upc, description, category, fmt) in enumerate(rows[offset : offset + limit]):
+        hit = (cache / f"{upc.strip()}.json").exists()
         body = fetch(upc.strip(), cache)
-        if index + 1 < limit:
+        if not hit and index + 1 < limit:
             time.sleep(delay)
         if not body or body.get("status") != 1:
             stats["not found"] += 1
@@ -212,6 +220,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--limit", type=int, default=50)
+    parser.add_argument("--offset", type=int, default=0)
     parser.add_argument("--delay", type=float, default=1.0)
     parser.add_argument("--commit", action="store_true")
     parser.add_argument("--from", dest="source", type=Path)
@@ -231,9 +240,9 @@ def main(argv: list[str] | None = None) -> int:
             for row in csv.DictReader(preset.open(encoding="utf-8"))
             if (found := re.search(r"(\d+)$", row["code"]))
         }
-        rows, stats = plan(conn, args.cache, buckets, args.limit, args.delay)
+        rows, stats = plan(conn, args.cache, buckets, args.limit, args.offset, args.delay)
         args.out.mkdir(parents=True, exist_ok=True)
-        path = args.out / f"upc-{datetime.now(UTC).strftime('%Y%m%d-%H%M%S')}.csv"
+        path = args.out / f"upc-{datetime.now(UTC).strftime('%Y%m%d-%H%M%S')}-{args.offset}.csv"
         write_csv(path, rows)
         print(f"plan: {path}")
         print(f"rows: {len(rows)}")
