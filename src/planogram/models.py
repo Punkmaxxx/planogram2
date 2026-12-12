@@ -44,6 +44,7 @@ class Product(SQLModel, table=True):
     height_mm: int | None = None
     depth_mm: int | None = None
     weight_g: int | None = None
+    case_pack: int | None = None
     velocity: float | None = None
     margin: float | None = None
     verified: bool = False

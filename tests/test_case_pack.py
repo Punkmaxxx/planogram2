@@ -1,10 +1,12 @@
-"""Pin case-pack flagging against the real staging data."""
+"""Case-pack flagging against real staging data, plus ingest extraction."""
 
 from __future__ import annotations
 
 import csv
 import re
 from pathlib import Path
+
+from planogram.vendor_ingest import ingest_file
 
 STAGING = Path(__file__).resolve().parents[1] / "data" / "vendor_staging"
 CASE = re.compile(r"\d+\s*x\s*[\d.]+", re.IGNORECASE)
@@ -13,6 +15,15 @@ CASE = re.compile(r"\d+\s*x\s*[\d.]+", re.IGNORECASE)
 def load(name: str) -> list[dict[str, str]]:
     with (STAGING / name).open(newline="", encoding="utf-8") as handle:
         return list(csv.DictReader(handle))
+
+
+def _ingest(tmp_path: Path, description: str):
+    path = tmp_path / "list.csv"
+    path.write_text(
+        f'UPC,Description,Brand\n012345678905,"{description}",Acme\n',
+        encoding="utf-8",
+    )
+    return ingest_file(path, "KEHE", set()).rows[0]
 
 
 def test_rainforest_case_count_is_pinned() -> None:
@@ -51,3 +62,19 @@ def test_case_rows_short_of_the_cut_are_known() -> None:
         and not r["description"].rstrip().endswith(")")
     )
     assert short == ["374322000391", "850005208976"]
+
+
+def test_bracketed_case_pack_is_parsed(tmp_path: Path) -> None:
+    assert _ingest(tmp_path, "Eggnog, Plastic (12 x 12oz)").case_pack == 12
+
+
+def test_bare_case_pack_is_parsed(tmp_path: Path) -> None:
+    assert _ingest(tmp_path, "Pangoa, Peru 6 x 12oz").case_pack == 6
+
+
+def test_single_item_has_no_case_pack(tmp_path: Path) -> None:
+    assert _ingest(tmp_path, "Plain Sourdough Bread").case_pack is None
+
+
+def test_case_pack_still_raises_the_issue(tmp_path: Path) -> None:
+    assert "CASE_PACK" in _ingest(tmp_path, "Eggnog (12 x 12oz)").issue_codes()

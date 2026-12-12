@@ -51,6 +51,7 @@ def _row_to_product(row: dict[str, str]) -> Product:
         height_mm=_int("height_mm"),
         depth_mm=_int("depth_mm"),
         weight_g=_int("weight_g"),
+        case_pack=_int("case_pack"),
         velocity=_float("velocity"),
         margin=_float("margin"),
         verified=row.get("verified", "") in {"1", "true"},

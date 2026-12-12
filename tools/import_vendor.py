@@ -55,6 +55,8 @@ def take_backup(db_path: Path, data_dir: Path) -> Path:
                 [
                     "code", "upc", "brand", "description", "category", "format",
                     "source_url", "width_mm", "height_mm", "depth_mm", "weight_g",
+                    "case_pack",
+                    "case_pack",
                     "velocity", "margin", "verified", "measured_at",
                 ]
             )
@@ -66,6 +68,8 @@ def take_backup(db_path: Path, data_dir: Path) -> Path:
                         product.source_url,
                         product.width_mm or "", product.height_mm or "",
                         product.depth_mm or "", product.weight_g or "",
+                        product.case_pack or "",
+                        product.case_pack or "",
                         product.velocity or "", product.margin or "",
                         int(product.verified),
                         product.measured_at.isoformat() if product.measured_at else "",
@@ -133,6 +137,7 @@ def commit_rows(
                     vendor=row.vendor,
                     vendor_code=row.vendor_code or None,
                     needs_barcode=row.needs_barcode,
+                    case_pack=row.case_pack,
                 )
                 session.add(product)
                 session.flush()  # assigns product.id for the listing

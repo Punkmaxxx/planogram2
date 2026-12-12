@@ -43,8 +43,8 @@ _UNKNOWN_DIGIT = "?"
 _MAX_UNTRUNCATED_LEN = 35  # rainforest descriptions are clipped at 35 chars
 
 _CASE_PACK_RE = re.compile(
-    r"\(\s*\d{1,3}\s*[x×]\s*\d+\b"
-    r"|\b\d{1,3}\s*[x×]\s*\d{1,3}\s*(?:oz|ml|g)\b",
+    r"\(\s*(\d{1,3})\s*[x×]\s*\d+\b"
+    r"|\b(\d{1,3})\s*[x×]\s*\d{1,3}\s*(?:oz|ml|g)\b",
     re.IGNORECASE,
 )
 
@@ -82,6 +82,7 @@ class VendorRow:
     description: str
     brand_hint: str
     location: str
+    case_pack: int | None = None
     issues: list[Issue] = field(default_factory=list)
 
     @property
@@ -281,7 +282,9 @@ def ingest_file(
             row.issues.append(
                 Issue("BLANK_BRAND", Severity.WARN, "no brand in source; needs lookup")
             )
-        if _CASE_PACK_RE.search(description):
+        case = _CASE_PACK_RE.search(description)
+        if case:
+            row.case_pack = int(case.group(1) or case.group(2))
             row.issues.append(
                 Issue(
                     "CASE_PACK",
