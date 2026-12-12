@@ -123,20 +123,3 @@ def test_apply_unwraps_formula_cells(tmp_path: Path) -> None:
     assert check.active.cell(row=2, column=1).value == BASE
 
 
-def test_apply_unwraps_formula_cells(tmp_path: Path) -> None:
-    workbook = Workbook()
-    sheet = workbook.active
-    sheet.cell(row=1, column=1, value='="UPC"')
-    sheet.cell(row=2, column=1, value='="?036000291452"')
-    xlsx = tmp_path / "vendor.xlsx"
-    workbook.save(xlsx)
-
-    source = tmp_path / "proposals.csv"
-    write_proposal(source, "2")
-    solver.apply_proposals(source, xlsx)
-
-    reopened = load_workbook(xlsx)
-    assert reopened.active.cell(row=1, column=1).value == "UPC"
-    assert reopened.active.cell(row=2, column=1).value == BASE
-    check = load_workbook(xlsx, data_only=True)
-    assert check.active.cell(row=2, column=1).value == BASE

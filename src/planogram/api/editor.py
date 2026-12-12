@@ -163,10 +163,12 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
     @router.get("/facets")
     def facets(session: SessionDep) -> Facets:
         brands = sorted(
-            {row[0] for row in session.exec(select(Product.brand).distinct()).all() if row[0]}
+            row for row in session.exec(select(Product.brand).distinct()).all() if row
         )
         categories = sorted(
-            {row[0] for row in session.exec(select(Product.category).distinct()).all() if row[0]}
+            row
+            for row in session.exec(select(Product.category).distinct()).all()
+            if row
         )
         return Facets(brands=brands, categories=categories)
 
