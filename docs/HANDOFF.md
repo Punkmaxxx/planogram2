@@ -398,3 +398,28 @@ velocity.
   wrong upstream; it stays queued rather than being rewritten.
 - Vendor queue stands at 59: 39 internal 3-6 digit SKUs, 15 unresolvable
   checksums, 3 duplicates, 2 mixed. Nothing mechanically decidable remains.
+
+## Format inference, UPC lookup and case packs (2026-12-12)
+
+- `tools/infer_category.py` proposes category and format from a curated
+  head-noun table learned from 1.0, head-final within the first comma
+  segment, with a learned bigram tier. 1,043 categories written (1,159
+  total). Formats come mostly from a per-category default: a keyword cannot
+  see pack size, so those dims are plausible, not measured.
+- `src/planogram/pack.py` holds the shared size tables and `nearest()`.
+  Format codes carry their size as an ounce suffix, except flour and bulk
+  which are pounds.
+- `tools/lookup_upc.py` queries Open Food Facts per GTIN and caches every
+  response, 404s included, under `data/upc_cache/`. OFF taxonomy tags are
+  matched by specificity, not order. 609 of 748 dimension-less GTINs are
+  fetched; 139 remain. Re-run `--limit 748` and the cache makes resume free.
+- OFF results are NOT in the catalogue yet; only the cached responses are
+  committed, so a later pass costs nothing.
+- `case_pack` is a product column (migration 005), parsed from
+  `(12 x 12oz)`-style descriptions at import and backfilled on 67 rows.
+  Recovery CSVs carry it.
+- Two check-digit barcodes repaired and confirmed against OFF (RAINFOR 521,
+  KEHE 470). LIPARI 188 (`02502409`) is a real product whose check digit is
+  wrong upstream; it stays queued rather than being rewritten.
+- Vendor queue stands at 59: 39 internal 3-6 digit SKUs, 15 unresolvable
+  checksums, 3 duplicates, 2 mixed. Nothing mechanically decidable remains.
