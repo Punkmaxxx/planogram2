@@ -399,31 +399,6 @@ velocity.
 - Vendor queue stands at 59: 39 internal 3-6 digit SKUs, 15 unresolvable
   checksums, 3 duplicates, 2 mixed. Nothing mechanically decidable remains.
 
-## Format inference, UPC lookup and case packs (2026-12-12)
-
-- `tools/infer_category.py` proposes category and format from a curated
-  head-noun table learned from 1.0, head-final within the first comma
-  segment, with a learned bigram tier. 1,043 categories written (1,159
-  total). Formats come mostly from a per-category default: a keyword cannot
-  see pack size, so those dims are plausible, not measured.
-- `src/planogram/pack.py` holds the shared size tables and `nearest()`.
-  Format codes carry their size as an ounce suffix, except flour and bulk
-  which are pounds.
-- `tools/lookup_upc.py` queries Open Food Facts per GTIN and caches every
-  response, 404s included, under `data/upc_cache/`. OFF taxonomy tags are
-  matched by specificity, not order. 609 of 748 dimension-less GTINs are
-  fetched; 139 remain. Re-run `--limit 748` and the cache makes resume free.
-- OFF results are NOT in the catalogue yet; only the cached responses are
-  committed, so a later pass costs nothing.
-- `case_pack` is a product column (migration 005), parsed from
-  `(12 x 12oz)`-style descriptions at import and backfilled on 67 rows.
-  Recovery CSVs carry it.
-- Two check-digit barcodes repaired and confirmed against OFF (RAINFOR 521,
-  KEHE 470). LIPARI 188 (`02502409`) is a real product whose check digit is
-  wrong upstream; it stays queued rather than being rewritten.
-- Vendor queue stands at 59: 39 internal 3-6 digit SKUs, 15 unresolvable
-  checksums, 3 duplicates, 2 mixed. Nothing mechanically decidable remains.
-
 ## 2026-12-12 — OFF search tool and the 122-row residual
 
 `tools/search_off.py` joins `tools/lookup_upc.py`. It searches OFF by product
@@ -435,55 +410,28 @@ from disk rather than the network.
 Coverage after that pass: 122 products with no category, 121 with no
 dimensions, 1,787 categorised and sized of 1,909.
 
-### Dimension provenance is now three tiers of falling quality
+### Dimension provenance
 
-Nothing distinguishes them in the data yet, so the measure queue cannot sort by
-confidence:
+`dim_source` (migration 006) records where each product's dimensions came from,
+in falling order of trust:
 
-1. `measured` — width/height read from an OFF product record
-2. `word` — a word or size token in the description mapped through
-   `data/formats.csv` (`bottle24`, `box12`, …)
-3. `default` — a per-category DEFAULT_FORMAT applied because neither of the
-   above fired
+1. `measured` — read from an OFF product record, or entered through
+   `PATCH /products/{id}/measurements`, which stamps it
+2. `manual` — hand-entered through `tools/apply_manual.py`, which stamps it
+   whenever a sheet supplies any dimension
+3. `word` — a word or size token in the description mapped via `data/formats.csv`
+4. `default` — a per-category DEFAULT_FORMAT applied because neither fired
+5. `unknown` — filled before this column existed; provenance genuinely lost
+6. NULL — no dimensions at all
 
-The 122 residual will add a fourth, `manual`. Adding `dim_source` (migration
-006) is the prerequisite for both honest triage and for manual entry not being
-indistinguishable from a measured size.
-
-### Residual
-
-No barcode hit and no usable OFF search result. Needs manual entry from the
-vendor spec sheets, or a different source. Export with
-`tools/export_residual.py`, fill the cells, then `tools/apply_manual.py` — blank cells are left untouched.
-
-## 2026-12-12 — OFF search tool and the 122-row residual
-
-`tools/search_off.py` joins `tools/lookup_upc.py`. It searches OFF by product
-name, ranks candidate hits by token overlap, and caches every query under
-`data/off_search/` (empty result set cached too). 28 rows were recovered from
-the cache after live runs became impractical on 503s; the merge was rebuilt
-from disk rather than the network.
-
-Coverage after that pass: 122 products with no category, 121 with no
-dimensions, 1,787 categorised and sized of 1,909.
-
-### Dimension provenance is now three tiers of falling quality
-
-Nothing distinguishes them in the data yet, so the measure queue cannot sort by
-confidence:
-
-1. `measured` — width/height read from an OFF product record
-2. `word` — a word or size token in the description mapped through
-   `data/formats.csv` (`bottle24`, `box12`, …)
-3. `default` — a per-category DEFAULT_FORMAT applied because neither of the
-   above fired
-
-The 122 residual will add a fourth, `manual`. Adding `dim_source` (migration
-006) is the prerequisite for both honest triage and for manual entry not being
-indistinguishable from a measured size.
+`GET /products/pending-measurements` puts formatted rows first, then sorts by
+that rank worst-first, so `default` and `word` guesses surface before anything
+measured. `unknown` sits below `word` but above `manual`: those 1,788 rows came
+from three mixed waves and cannot be trusted as measured.
 
 ### Residual
 
 No barcode hit and no usable OFF search result. Needs manual entry from the
 vendor spec sheets, or a different source. Export with
 `tools/export_residual.py`, fill the cells, then `tools/apply_manual.py` — blank cells are left untouched.
+

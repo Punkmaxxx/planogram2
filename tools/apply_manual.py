@@ -10,8 +10,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 DEFAULT_DB = Path("planogram.db")
-TEXT_FIELDS = ("category", "format")
+TEXT_FIELDS = ("category", "format", "dim_source")
 INT_FIELDS = ("width_mm", "height_mm", "depth_mm", "weight_g", "case_pack")
+MEASURED = ("width_mm", "height_mm", "depth_mm", "weight_g")
 FIELDS = (*TEXT_FIELDS, *INT_FIELDS)
 
 
@@ -28,6 +29,8 @@ def read_sheet(path: Path) -> list[dict[str, str]]:
                 if raw:
                     fills[field] = str(int(float(raw)))
             fills = {f: v for f, v in fills.items() if v}
+            if fills and "dim_source" not in fills and any(f in fills for f in MEASURED):
+                fills["dim_source"] = "manual"
             if fills:
                 changes.append({"code": code, **fills})
     return changes

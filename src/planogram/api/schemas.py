@@ -149,6 +149,7 @@ class ProductOut(BaseModel):
     weight_g: int | None
     velocity: float | None
     verified: bool
+    dim_source: str | None = None
 
 
 class AutofillIn(BaseModel):

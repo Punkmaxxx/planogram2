@@ -382,10 +382,13 @@ def build(session_dep: Callable[[], Iterator[Session]]) -> APIRouter:
         session.refresh(fixture)
         return FixtureOut.model_validate(fixture, from_attributes=True)
 
+    DIM_RANK = {"default": 0, "word": 1, "unknown": 2, "manual": 3, "measured": 4}
     @router.get("/products/pending-measurements")
     def pending_measurements(session: SessionDep, limit: int = 50) -> list[ProductOut]:
         rows = list(session.exec(select(Product).where(Product.verified == False)).all())  # noqa: E712
-        rows.sort(key=lambda row: (not row.format, row.code))
+        rows.sort(
+            key=lambda row: (not row.format, DIM_RANK.get(row.dim_source or "", -1), row.code)
+        )
         return [ProductOut.model_validate(row, from_attributes=True) for row in rows[:limit]]
 
     attach_proposals(router, session_dep)
@@ -608,6 +611,7 @@ def attach_compat(router: APIRouter, session_dep: Callable[[], Iterator[Session]
         product.depth_mm = payload.depth_mm
         product.weight_g = payload.weight_g
         product.verified = True
+        product.dim_source = "measured"
         product.measured_at = datetime.now(UTC)
         session.add(product)
         session.commit()

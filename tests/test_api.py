@@ -10,8 +10,8 @@ from fastapi.testclient import TestClient
 from planogram.main import create_app
 
 PRODUCT_SQL = (
-    "insert into product (code, upc, brand, description, category, format,"
-    " source_url, width_mm, height_mm, depth_mm, weight_g, verified, needs_barcode)"
+    "insert into product (code, upc, brand, description, category, format, source_url,"
+    " width_mm, height_mm, depth_mm, weight_g, verified, needs_barcode)"
     " values (?, '', 'B', 'D', 'C', '', '', ?, ?, ?, ?, ?, 0)"
 )
 
@@ -317,3 +317,24 @@ def test_exports(tmp_path: Path) -> None:
     pack = client.get(f"/api/v1/fixtures/{fixture_id}/pack.html")
     assert pack.status_code == 200
     assert "A1" in pack.text
+
+
+def test_pending_measurements_orders_estimates_first(tmp_path: Path) -> None:
+    path = tmp_path / "t.db"
+    app = create_app(path)
+    conn = sqlite3.connect(path)
+    sql = (
+        "insert into product (code, upc, brand, description, category, format, source_url,"
+        " width_mm, height_mm, depth_mm, weight_g, verified, needs_barcode, dim_source)"
+        " values (?, '', 'B', 'D', 'C', ?, '', 100, 200, 50, 500, 0, 0, ?)"
+    )
+    conn.execute(sql, ("M1", "box12", "measured"))
+    conn.execute(sql, ("D1", "box12", "default"))
+    conn.execute(sql, ("W1", "box12", "word"))
+    conn.execute(sql, ("U1", "box12", "unknown"))
+    conn.execute(PRODUCT_SQL, ("A1", 100, 200, 50, 500, 0))
+    conn.commit()
+    conn.close()
+    client = TestClient(app)
+    codes = [row["code"] for row in client.get("/api/v1/products/pending-measurements").json()]
+    assert codes == ["D1", "W1", "U1", "M1", "A1"]
