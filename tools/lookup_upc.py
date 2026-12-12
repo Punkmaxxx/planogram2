@@ -55,10 +55,12 @@ TAGS: dict[str, str] = {
     "pizzas": "Frozen Pizza", "frozen-foods": "Frozen",
     "spices": "Spices", "seasonings": "Spices", "household": "Household",
     "personal-care": "Personal Care", "canned": "Canned Goods",
-    "cereals-and-potatoes": "Rice & Grains",
     "biscuits-and-cakes": "Cookies",
     "biscuits-and-crackers": "Crackers",
     "sweet-snacks": "Confectionery",
+    "crisps-and-fries": "Snacks",
+    "salty-snacks": "Snacks",
+    "cakes": "Baking",
 }
 OZ_PER = {"g": 1 / 28.3495, "kg": 35.274, "ml": 1 / 29.5735, "l": 33.814,
           "oz": 1.0, "lb": 16.0}
