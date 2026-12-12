@@ -34,6 +34,10 @@ def export(db_path: Path, out_path: Path) -> int:
     with Session(engine) as session:
         products = list(session.exec(select(Product)).all())
 
+    if not products:
+        print("export refused: no products", file=sys.stderr)
+        return 1
+
     problems = reseed_problems(products)
     if problems:
         print("export refused: this data would not reseed", file=sys.stderr)
